@@ -3,40 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261128175901 +0100" channel="tv3uhd.cat" stop="20261128200504 +0100">
-    <title>Tarda de cine</title>
-    <sub-title>- Remant com un sol home</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261128220544 +0100" channel="tv3uhd.cat" stop="20261129001415 +0100">
+    <title>Col·lapse</title>
+    <desc>El multipremiat actor català David Verdaguer visita el plató de 'Col·lapse' per parlar, entre altres coses, de la nova pel·lícula que protagonitza, 'El director', on es posa a la pell de qui va ser el director del diari El Mundo durant 14 mesos i 366 portades, David Jiménez. També repassarem la seva trajectòria televisiva, que en pocs anys acumula una llista d'èxits.La Pepita Bernat, una de les catalanes més longeves, ha mantingut una conversa amb Jordi Gonzalez des d'una de les sales de festa que més freqüentava de joventut; la Paloma. Allà han parlat de vellesa i bellesa, del sentit de la vida i de la mort, de feminisme, del paper de la dona en la societat actual i del pas del temps. Un testimoni que destaca per la seva experiència vital i la seva tendresa. La periodista Mayka Navarro ens actualitzarà el cas Andic i altres successos que han passat a Catalunya l'última setmana. L'Àngel Llàcer torna al programa a capitanejar la seva secció com a defensor de l'espectador de 'Col·lapse'. Ens traslladarà neguits de l'audiència, que mirarem de resoldre i respondre amb esportivitat.L'Anna Callís s'enfronta al repte de ballar l'anomenada 'sardana satànica'. El professor Frederic Vincent ens explica qui i com han resolt 'la hipòtesi de Riemann', el problema matemàtic irresoluble de fa més de 160 anys que es premiava amb 1 milió de dòlars.I afegirem un punt d'emoció a tota aquesta traca tan variada de convidats amb una actuació de luxe. L'actriu i cantant Mariona Escoda ens interpretarà 'La rosa' del musical 'El Petit Príncep'.Tot això a 'Col·lapse', dissabte a les 22.10, amb Jordi González.</desc>
+    <category>TALK-SHOW</category>
   </programme>
-  <programme start="20261128200504 +0100" channel="tv3uhd.cat" stop="20261128201006 +0100">
-    <title>Atrapa'm si pots. Els millors moments.</title>
-    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <category>CONCURS</category>
+  <programme start="20261129001415 +0100" channel="tv3uhd.cat" stop="20261129003402 +0100">
+    <title>Marcians</title>
+    <sub-title>Tocats per Kiefer</sub-title>
+    <desc>Anselm Kiefer és reconegut com un dels artistes contemporanis vius més influents i rellevants. El seu art, que està carregat de simbolisme i barreja moltes tècniques, es caracteritza sovint per la monumentalitat. Les seves obres aclaparen i commouen, com reconeix Manuel Forcano, hebraista, poeta, traductor i estudiós de l'obra de Kiefer. Amb ell visitem Planta, el projecte museístic que la Fundació Sorigué gestiona al complex industrial La Plana del Corb, a la Noguera. Un espai on Forcano va descobrir l'obra d'Anselm Kiefer dedicada a la creació del món segons una teoria molt antiga vinculada al judaisme. Kiefer, que va néixer el 1945, deixa molta constància de la destrucció de la guerra i l'holocaust en tota la seva obra. Per a Txell Miras, com a ésser humà et pots sentir molt petit al costat d'aquest art immens, però no exclòs dels temes que planteja, relacionats amb la història, la memòria i la reconstrucció. La dissenyadora de moda segueix el rastre de Kiefer des que estudiava Belles Arts als anys 90 i en les seves col·leccions reivindica, com ell, la natura com a eix central de la vida. L'artista Jordi Diaz Alamà reconeix la seva influència sobretot en l'obra a partir de la 'Divina comèdia', de Dante Alighieri, on fa servir tècniques pictòriques pròpies de l'artista alemany. La Fundació La Pedrera de Barcelona ha dedicat la primera exposició monogràfica a Catalunya d'Anselm Kiefer: 'La vida secreta de les plantes', que es pot veure fins al 24 de gener.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261128180448 +0100" channel="tvi.cat" stop="20261128183120 +0100">
-    <title>Jet lag</title>
-    <sub-title>Sinceri...què</sub-title>
-    <desc>Una fuita en una canonada deixa sense aigua el pis de les noies durant uns quants dies. La Carla i la Sílvia no poden acostumar-se a viure sense aigua..., però ho hauran de fer. La Diana i la Mariona s'enamoren les dues de l'operari que ve a solucionar la fuita. Però l'operari en qüestió no s'enamora de qui precisament totes poden pensar.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261128220544 +0100" channel="tvi.cat" stop="20261129001354 +0100">
+    <title>Col·lapse</title>
+    <desc>El multipremiat actor català David Verdaguer visita el plató de 'Col·lapse' per parlar, entre altres coses, de la nova pel·lícula que protagonitza, 'El director', on es posa a la pell de qui va ser el director del diari El Mundo durant 14 mesos i 366 portades, David Jiménez. També repassarem la seva trajectòria televisiva, que en pocs anys acumula una llista d'èxits.La Pepita Bernat, una de les catalanes més longeves, ha mantingut una conversa amb Jordi Gonzalez des d'una de les sales de festa que més freqüentava de joventut; la Paloma. Allà han parlat de vellesa i bellesa, del sentit de la vida i de la mort, de feminisme, del paper de la dona en la societat actual i del pas del temps. Un testimoni que destaca per la seva experiència vital i la seva tendresa. La periodista Mayka Navarro ens actualitzarà el cas Andic i altres successos que han passat a Catalunya l'última setmana. L'Àngel Llàcer torna al programa a capitanejar la seva secció com a defensor de l'espectador de 'Col·lapse'. Ens traslladarà neguits de l'audiència, que mirarem de resoldre i respondre amb esportivitat.L'Anna Callís s'enfronta al repte de ballar l'anomenada 'sardana satànica'. El professor Frederic Vincent ens explica qui i com han resolt 'la hipòtesi de Riemann', el problema matemàtic irresoluble de fa més de 160 anys que es premiava amb 1 milió de dòlars.I afegirem un punt d'emoció a tota aquesta traca tan variada de convidats amb una actuació de luxe. L'actriu i cantant Mariona Escoda ens interpretarà 'La rosa' del musical 'El Petit Príncep'.Tot això a 'Col·lapse', dissabte a les 22.10, amb Jordi González.</desc>
+    <category>TALK-SHOW</category>
   </programme>
-  <programme start="20261128183120 +0100" channel="tvi.cat" stop="20261128190019 +0100">
-    <title>Jet lag</title>
-    <sub-title>MAL DE VENTRE</sub-title>
-    <desc>La Carla i la Sílvia tenen cagarrines per culpa d'una cosa en mal estat que van menjar. Estan convençudes que la culpa és del Mario, que cada cop té el bar més brut i decideixen denunciar-lo a sanitat. La Diana, per la seva banda, continua el seu idi·li amb el Margalef.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261129001354 +0100" channel="tvi.cat" stop="20261129003342 +0100">
+    <title>Marcians</title>
+    <sub-title>Tocats per Kiefer</sub-title>
+    <desc>Anselm Kiefer és reconegut com un dels artistes contemporanis vius més influents i rellevants. El seu art, que està carregat de simbolisme i barreja moltes tècniques, es caracteritza sovint per la monumentalitat. Les seves obres aclaparen i commouen, com reconeix Manuel Forcano, hebraista, poeta, traductor i estudiós de l'obra de Kiefer. Amb ell visitem Planta, el projecte museístic que la Fundació Sorigué gestiona al complex industrial La Plana del Corb, a la Noguera. Un espai on Forcano va descobrir l'obra d'Anselm Kiefer dedicada a la creació del món segons una teoria molt antiga vinculada al judaisme. Kiefer, que va néixer el 1945, deixa molta constància de la destrucció de la guerra i l'holocaust en tota la seva obra. Per a Txell Miras, com a ésser humà et pots sentir molt petit al costat d'aquest art immens, però no exclòs dels temes que planteja, relacionats amb la història, la memòria i la reconstrucció. La dissenyadora de moda segueix el rastre de Kiefer des que estudiava Belles Arts als anys 90 i en les seves col·leccions reivindica, com ell, la natura com a eix central de la vida. L'artista Jordi Diaz Alamà reconeix la seva influència sobretot en l'obra a partir de la 'Divina comèdia', de Dante Alighieri, on fa servir tècniques pictòriques pròpies de l'artista alemany. La Fundació La Pedrera de Barcelona ha dedicat la primera exposició monogràfica a Catalunya d'Anselm Kiefer: 'La vida secreta de les plantes', que es pot veure fins al 24 de gener.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261128163000 +0100" channel="324.cat" stop="20261128183000 +0100">
+  <programme start="20261128230000 +0100" channel="324.cat" stop="20261129003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261128183000 +0100" channel="324.cat" stop="20261128200000 +0100">
+  <programme start="20261129003000 +0100" channel="324.cat" stop="20261129010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,46 +44,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261128181810 +0100" channel="esport3.cat" stop="20261128183020 +0100">
-    <title>Esport Club Cap de Setmana</title>
-    <sub-title>Esport Club</sub-title>
-    <desc>Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261128225500 +0100" channel="esport3.cat" stop="20261129003113 +0100">
+    <title>Gol a gol</title>
+    <sub-title>Anàlisi de la jornada / J14 / Dissabte</sub-title>
+    <desc>'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <category>MAGAZINE</category>
   </programme>
-  <programme start="20261128183020 +0100" channel="esport3.cat" stop="20261128192600 +0100">
-    <title>Futbol</title>
-    <sub-title>Barça Atlètic-Terrassa FC / Segona Federació / J13</sub-title>
-    <desc>Primer contra segon, i el liderat en joc, en el partit més destacat de la 13a jornada. Els blaugranes tenen 26 punts i els vallesans, 24.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261129003113 +0100" channel="esport3.cat" stop="20261129004732 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261128182455 +0100" channel="sx3.cat" stop="20261128183135 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Potes a la moda</sub-title>
-    <desc>En Shaun, sense voler, fica la pota dins una galleda de pintura vermella, descobreix que li agrada com li queda i comença a desfilar per la granja com per una passarel·la. Les altres ovelles, admirades, fan el mateix i s'aficionen a la moda. A partir d'aquí, comença una cursa esbojarrada per veure qui és més original i excèntric a l'hora d'instaurar una moda, fins que en Shaun decideix que potser és millor tornar a la normalitat.</desc>
+  <programme start="20261128235233 +0100" channel="sx3.cat" stop="20261129000252 +0100">
+    <title>La gateta Arc iris papallona unicorn</title>
+    <sub-title>L'aprenent d'Anubis</sub-title>
+    <desc>El Miguel aconsegueix entrar a l'inframon dels egipcis, on haurà de passar unes proves molt exigents per convertir-se en governant Anubis. La Felicity vol ajudar sigui com sigui el seu amic a fer realitat aquest somni, però acaba fent més nosa que servei.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261128183135 +0100" channel="sx3.cat" stop="20261128183735 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Unes bales que belen</sub-title>
-    <desc>En Bitzer rep l'encàrrec de fer i apilar bales de palla però, com sempre, la colla d'ovelles i xais decideixen fer-li la vida impossible. S'amaguen dins les bales i els donen vida pròpia, amunt i avall, fent parar boig el gos, que acaba tirant a terra totes les piles per trobar les ovelles, just quan arriba el Pagès, que s'enfurisma davant l'embolic de bales. Però potser al final les nostres protagonistes veuran que n'han fet un gra massa i l'ajudaran.</desc>
+  <programme start="20261129000252 +0100" channel="sx3.cat" stop="20261129001311 +0100">
+    <title>La gateta Arc iris papallona unicorn</title>
+    <sub-title>Gatlantic City</sub-title>
+    <desc>La Felicity veu per la tele un anunci de Gatlantic City, un paradís pels gats, i convenç el Miguel perquè l'hi acompanyi disfressat de gat. Els dos amics descobreixen que l'origen de l'odi als gossos que tenen a Gatlantic City és un conflicte amb el regne de Nova Gossilàndia.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261128182407 +0100" channel="c33.cat" stop="20261128185001 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>Les illes Eòlies. De l'infern al paradís</sub-title>
-    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Itàlia, a les illes Eòlies. Entre d'altres coses, l'acompanyarem en la seva visita a Stromboli, on hi ha el volcà del mateix nom, amb la famosa Sciara del Fuoco, i on es manté viu el record de la famosa pel·lícula que hi van rodar Ingrid Bergman i Roberto Rossellini. També l'acompanyarem a l'illa de Lipari, on hi ha el volcà Vulcano i on veurem com es va explotar durant molt de temps la pedra tosca del Monte Pelato i el sofre del Vulcano en unes condicions molt dramàtiques. </desc>
+  <programme start="20261128233255 +0100" channel="c33.cat" stop="20261129002655 +0100">
+    <title>60 minuts</title>
+    <sub-title>Ucraïna: la infància robada</sub-title>
+    <desc>Al bell mig d'Europa té lloc un conflicte alhora hipertecnològic i bàrbar. La guerra a Ucraïna ens mostra imatges de míssils hipersònics i de trinxeres entollades. Anuncis de milers de milions d'euros en armes lliurades en secret i descobertes de fosses comunes. En aquesta guerra que s'allarga des de fa tres anys, hi ha una víctima silenciosa i gairebé invisible... la infància. Uns infants traumatitzats, amputats, deportats de qui no es parla pràcticament. I, tanmateix, és el futur del país. El futur del meu país. Em dic Tetiana Pryimachuk i vaig néixer a Ucraïna. Vaig deixar Kíiv per anar a França el 2005, però tota la meva família s'hi va quedar. El meu pare és cirurgià, la meva mare pediatra, i el meu germà petit també és cirurgià, en un hospital de campanya al front. Ucraïna té 7,5 milions de menors. Més de 4 milions han estat desplaçats des de la invasió russa. Un infant de cada cinc presenta signes d'estrès posttraumàtic. Aquesta guerra ha destruït les seves famílies. Ha capgirat les seves vides. Ha marcat per sempre la seva carn o la seva ànima. Aquests menors necessiten ser atesos. Però aquest país, el meu país, pot cuidar bé els seus infants quan la prioritat és salvar vides i fer retrocedir l'enemic? He anat a trobar aquests menors traumatitzats i els adults que els ajuden a reconstruir-se. Vull explicar-vos la seva història amb la meva mirada: la d'una periodista, però també la d'una ucraïnesa i d'una mare.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261128185001 +0100" channel="c33.cat" stop="20261128191611 +0100">
+  <programme start="20261129002655 +0100" channel="c33.cat" stop="20261129005234 +0100">
     <title>Volcans i homes</title>
-    <sub-title>L'illa de la Reunió. Al cor dels volcans</sub-title>
-    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'illa de la Reunió. Entre d'altres coses, l'acompanyarem en la seva visita als dos grans volcans de l'illa, el vell i suposadament apagat Piton des Neiges i el jove volcà Piton de la Fournaise, que manté una activitat constant. També veurem la seva incursió espeleològica en un túnel creat per la lava i l'acompanyarem en la seva visita al circ geològic de Mafate, al Piton des Neiges, i a la remota comunitat de Marla, que viu gairebé en l'autarquia. </desc>
+    <sub-title>Les illes Canàries. Els prodigis de l'enginy</sub-title>
+    <desc>A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
