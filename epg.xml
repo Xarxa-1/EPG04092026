@@ -3,40 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261128100000 +0100" channel="tv3uhd.cat" stop="20261128114527 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261128175901 +0100" channel="tv3uhd.cat" stop="20261128200504 +0100">
+    <title>Tarda de cine</title>
+    <sub-title>- Remant com un sol home</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261128114527 +0100" channel="tv3uhd.cat" stop="20261128135942 +0100">
-    <title>Futbol</title>
-    <sub-title>Catalunya-Corea del Sud / Partit internacional amistós</sub-title>
-    <desc>La selecció catalana femenina de futbol té una bona oportunitat per demostrar el seu nivell competitiu. Les sud-coreanes ocupen la 17a posició al rànquing i s'han classificat per al Mundial de l'any que ve. </desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261128200504 +0100" channel="tv3uhd.cat" stop="20261128201006 +0100">
+    <title>Atrapa'm si pots. Els millors moments.</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261128100000 +0100" channel="tvi.cat" stop="20261128114527 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261128180448 +0100" channel="tvi.cat" stop="20261128183120 +0100">
+    <title>Jet lag</title>
+    <sub-title>Sinceri...què</sub-title>
+    <desc>Una fuita en una canonada deixa sense aigua el pis de les noies durant uns quants dies. La Carla i la Sílvia no poden acostumar-se a viure sense aigua..., però ho hauran de fer. La Diana i la Mariona s'enamoren les dues de l'operari que ve a solucionar la fuita. Però l'operari en qüestió no s'enamora de qui precisament totes poden pensar.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261128114527 +0100" channel="tvi.cat" stop="20261128135942 +0100">
-    <title>Futbol</title>
-    <sub-title>Catalunya-Corea del Sud / Partit internacional amistós</sub-title>
-    <desc>La selecció catalana femenina de futbol té una bona oportunitat per demostrar el seu nivell competitiu. Les sud-coreanes ocupen la 17a posició al rànquing i s'han classificat per al Mundial de l'any que ve. </desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261128183120 +0100" channel="tvi.cat" stop="20261128190019 +0100">
+    <title>Jet lag</title>
+    <sub-title>MAL DE VENTRE</sub-title>
+    <desc>La Carla i la Sílvia tenen cagarrines per culpa d'una cosa en mal estat que van menjar. Estan convençudes que la culpa és del Mario, que cada cop té el bar més brut i decideixen denunciar-lo a sanitat. La Diana, per la seva banda, continua el seu idi·li amb el Margalef.</desc>
+    <category>TELESÈRIE</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261128100000 +0100" channel="324.cat" stop="20261128120000 +0100">
+  <programme start="20261128163000 +0100" channel="324.cat" stop="20261128183000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261128120000 +0100" channel="324.cat" stop="20261128143000 +0100">
+  <programme start="20261128183000 +0100" channel="324.cat" stop="20261128200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,44 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261128094115 +0100" channel="esport3.cat" stop="20261128112126 +0100">
-    <title>Futbol</title>
-    <sub-title>CD Leganés-CE Sabadell / Lliga Hypermotion / J16</sub-title>
-    <desc>Els arlequinats sumen 6 jornades sense guanyar, tenen 19 punts i ocupen la 14a posició. Els madrilenys són 15ns, amb un punt menys, i han guanyat a les dues últimes jornades.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261128181810 +0100" channel="esport3.cat" stop="20261128183020 +0100">
+    <title>Esport Club Cap de Setmana</title>
+    <sub-title>Esport Club</sub-title>
+    <desc>Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261128112126 +0100" channel="esport3.cat" stop="20261128125500 +0100">
-    <title>Onze</title>
-    <sub-title>Marc Márquez, el comiat del G.O.A.T.; Delmàs i Nin</sub-title>
-    <desc>Viatgem fins a Xest per a repassar amb Xavi Guillén l'històric comiat de Marc Márquez de MotoGP. Repassem la seva trajectòria i escoltem protagonistes. A la segona part del programa fem tertúlia amb Santi Ovalle, Carme Lluveras, Juli Garcia i Francesc Garriga. Àlex Delmàs ens porta la clau del Depor-Barça i acabem amb les golfes d'Òscar Nin.   </desc>
-    <category>MAGAZINE</category>
+  <programme start="20261128183020 +0100" channel="esport3.cat" stop="20261128192600 +0100">
+    <title>Futbol</title>
+    <sub-title>Barça Atlètic-Terrassa FC / Segona Federació / J13</sub-title>
+    <desc>Primer contra segon, i el liderat en joc, en el partit més destacat de la 13a jornada. Els blaugranes tenen 26 punts i els vallesans, 24.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261128100234 +0100" channel="sx3.cat" stop="20261128101417 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>- La Patrulla salva una gallina subterrània</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261128182455 +0100" channel="sx3.cat" stop="20261128183135 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Potes a la moda</sub-title>
+    <desc>En Shaun, sense voler, fica la pota dins una galleda de pintura vermella, descobreix que li agrada com li queda i comença a desfilar per la granja com per una passarel·la. Les altres ovelles, admirades, fan el mateix i s'aficionen a la moda. A partir d'aquí, comença una cursa esbojarrada per veure qui és més original i excèntric a l'hora d'instaurar una moda, fins que en Shaun decideix que potser és millor tornar a la normalitat.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261128101417 +0100" channel="sx3.cat" stop="20261128102529 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>- La Patrulla salva el llibremòbil</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261128183135 +0100" channel="sx3.cat" stop="20261128183735 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Unes bales que belen</sub-title>
+    <desc>En Bitzer rep l'encàrrec de fer i apilar bales de palla però, com sempre, la colla d'ovelles i xais decideixen fer-li la vida impossible. S'amaguen dins les bales i els donen vida pròpia, amunt i avall, fent parar boig el gos, que acaba tirant a terra totes les piles per trobar les ovelles, just quan arriba el Pagès, que s'enfurisma davant l'embolic de bales. Però potser al final les nostres protagonistes veuran que n'han fet un gra massa i l'ajudaran.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261128094159 +0100" channel="c33.cat" stop="20261128102827 +0100">
-    <title>Batalla monumental</title>
-    <sub-title>Batalla de la fe: Santa Maria de Ripoll-Cartoixa d'Escaladei</sub-title>
-    <desc>Aquesta 'Batalla monumental' es lliura entre dos dels monestirs més emblemàtics i bells de Catalunya: el de Santa Maria de Ripoll, bressol de Catalunya, i la cartoixa d'Escaladei, una joia amagada al mig del Priorat. Estem parlant d'una autèntica 'batalla de la fe'!Com a cada programa, Laia Fontàn i Candela Figueras buscaran els millors arguments i els testimonis més convincents per aconseguir que el seu sigui el monument guanyador del capítol. Totes dues estan disposades a donar-ho tot per decantar la balança a favor del seu monument. Aquesta vegada, la Laia buscarà respostes al mite de Guifré el Pilós i la Candela aprendrà a viure com un autèntic monjo cartoixà de l'època.En aquesta batalla medieval, les ajudaran a convèncer a l'audiència l'actor Lluís Soler, que ha interpretat centenars de vegades el comte Arnau, i la popular cuinera Gessamí Caramés, que podem veure cada setmana al programa 'Cuines' de TV3, que ensenyarà a la Candela una de les receptes més preuades dels monjos cartoixans: el menjar blanc.Roger de Gràcia és el mestre de cerimònies d'una nova batalla singular de monuments on, com sempre, serà l'audiència la que decidirà el guanyador d'aquest duel entre monestirs votant a les xarxes socials del programa, a @BatallaTV3.</desc>
-    <category>ALTRES</category>
+  <programme start="20261128182407 +0100" channel="c33.cat" stop="20261128185001 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Les illes Eòlies. De l'infern al paradís</sub-title>
+    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Itàlia, a les illes Eòlies. Entre d'altres coses, l'acompanyarem en la seva visita a Stromboli, on hi ha el volcà del mateix nom, amb la famosa Sciara del Fuoco, i on es manté viu el record de la famosa pel·lícula que hi van rodar Ingrid Bergman i Roberto Rossellini. També l'acompanyarem a l'illa de Lipari, on hi ha el volcà Vulcano i on veurem com es va explotar durant molt de temps la pedra tosca del Monte Pelato i el sofre del Vulcano en unes condicions molt dramàtiques. </desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261128102827 +0100" channel="c33.cat" stop="20261128110353 +0100">
-    <title>GR Pirineus</title>
-    <sub-title>La gran àgora</sub-title>
-    <desc>En aquest nou viatge ens centrarem a conèixer Vic i una mica els seus voltants.Així que començarem, a la Plaça Major, eix comercial de la ciutat, seu d'un mercat on podem comprar de tot, sobretot els millors productes. I havent comprat, ens acostarem fins a Calldetenes, a un restaurant de renom internacional, on aprendrem que l'alta gastronomia és més accessible del que sembla. Des d'aquí anirem a Folgueroles, el poble de mossèn Cinto Verdaguer, i a peu tornarem a Vic pel camí del Bisbe i Abat Oliba i farem nit al seu alberg.L'endemà matinarem per fer una bona passejada pel casc antic, amb un segway i amb una audioguia molt especial! La visita ens descobrirà places i placetes precioses, ja ho veureu! Després anirem a fer l'embotit més representatiu d'aquesta ciutat: la llonganissa. I, per acabar, jugarem un partidet de rugbi amb els Crancs.En total, uns 15 quilòmetres, repartits en dues jornades, fets a peu i amb segway!</desc>
+  <programme start="20261128185001 +0100" channel="c33.cat" stop="20261128191611 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>L'illa de la Reunió. Al cor dels volcans</sub-title>
+    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'illa de la Reunió. Entre d'altres coses, l'acompanyarem en la seva visita als dos grans volcans de l'illa, el vell i suposadament apagat Piton des Neiges i el jove volcà Piton de la Fournaise, que manté una activitat constant. També veurem la seva incursió espeleològica en un túnel creat per la lava i l'acompanyarem en la seva visita al circ geològic de Mafate, al Piton des Neiges, i a la remota comunitat de Marla, que viu gairebé en l'autarquia. </desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
