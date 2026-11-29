@@ -3,82 +3,84 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261129085008 +0100" channel="tv3uhd.cat" stop="20261129143000 +0100">
+  <programme start="20261129210000 +0100" channel="tv3uhd.cat" stop="20261129223000 +0100">
     <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Les votacions</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+    <sub-title>- E29N: Els resultats</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261129143000 +0100" channel="tv3uhd.cat" stop="20261129154925 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261129223000 +0100" channel="tv3uhd.cat" stop="20261130000000 +0100">
+    <title>Eleccions Generals 2026 29N</title>
+    <sub-title>- E29N: Les reaccions</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261129085008 +0100" channel="tvi.cat" stop="20261129143000 +0100">
+  <programme start="20261129205349 +0100" channel="tvi.cat" stop="20261129223000 +0100">
     <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Les votacions</sub-title>
+    <sub-title>E29N: Els resultats</sub-title>
     <category>ESPECIALS INFORMATIUS</category>
   </programme>
-  <programme start="20261129143000 +0100" channel="tvi.cat" stop="20261129154925 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261129223000 +0100" channel="tvi.cat" stop="20261130000000 +0100">
+    <title>Eleccions Generals 2026 29N</title>
+    <sub-title>E29N: Les reaccions</sub-title>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261129085000 +0100" channel="324.cat" stop="20261129143000 +0100">
+  <programme start="20261129210000 +0100" channel="324.cat" stop="20261129223000 +0100">
     <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Les votacions</sub-title>
+    <sub-title>E29N: Els resultats</sub-title>
     <category>ESPECIALS INFORMATIUS</category>
   </programme>
-  <programme start="20261129143000 +0100" channel="324.cat" stop="20261129153000 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261129223000 +0100" channel="324.cat" stop="20261130010000 +0100">
+    <title>Eleccions Generals 2026 29N</title>
+    <sub-title>E29N: Les reaccions</sub-title>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261129122009 +0100" channel="esport3.cat" stop="20261129143435 +0100">
-    <title>Hoquei patins</title>
-    <sub-title>Igualada HC-HC Liceo / OK Lliga / J5</sub-title>
-    <desc>L'Igualada Rigat HC, campió vigent, només ha pogut guanyat 1 partit dels 4 disputats. Els gallecs, finalistes el curs passat, tenen 2 punts més que els de l'Anoia gràcies a 2 victòries.</desc>
+  <programme start="20261129213609 +0100" channel="esport3.cat" stop="20261129223355 +0100">
+    <title>Futbol</title>
+    <sub-title>Reial Múrcia-UE Sant Andreu / Primera Federació / J14</sub-title>
+    <desc>Els quadribarrats, que tenen 16 punts, visiten un dels conjunts més ben posicionats per disputar el play-off d'ascens. Els murcians sumen 23 punts.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261129143435 +0100" channel="esport3.cat" stop="20261129145554 +0100">
-    <title>Sala de Premsa</title>
-    <sub-title>Eder Sarabia / Prèvia Espanyol-Getafe / J14</sub-title>
-    <desc>Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261129223355 +0100" channel="esport3.cat" stop="20261129230000 +0100">
+    <title>Espòiler</title>
+    <desc>'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
+    <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261129130809 +0100" channel="sx3.cat" stop="20261129132956 +0100">
+  <programme start="20261129214111 +0100" channel="sx3.cat" stop="20261129220150 +0100">
     <title>Els germans Kratt</title>
-    <sub-title>L'odissea dels mussols</sub-title>
-    <desc>Els germans Kratt, l'Aviva i la Koki tenen un accident amb la càpsula i van a parar a un lloc remot, des d'allà hauran de viure tota una odissea per tornar a casa. Pel camí descobreixen un munt d'espècies de la família dels mussols, amb unes quantes característiques comunes però cada espècie amb les seves singularitats. Això inspira l'Aviva per fer un vestit de poder animal per tornar a casa.</desc>
+    <sub-title>El misteri dels pingüins del Pol Nord?</sub-title>
+    <desc>Els germans Kratt són al pol sud, on aprenen coses dels pingüins i els seus poders. Llavors, reben un missatge de la Nua, que és al pol nord: hi ha trobat tres pingüins. Això, als germans Kratt els estranya i els preocupa, perquè de pingüins només n'hi ha al pol sud i no estan acostumats als depredadors que hi ha al pol nord. L'equip es posa a investigar el misteri i mira de tornar els pingüins cap a casa.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261129132956 +0100" channel="sx3.cat" stop="20261129135127 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>Un cursa a la muntanya de la Cabra</sub-title>
-    <desc>L'equip Kratt explora la zona de les muntanyes Rocoses i coneix un animal molt especial, el mufló. Però descobreixen que la Paisley Paviment també volta per la zona amb un projecte sinistre: asfaltar i urbanitzar la muntanya de la Cabra. Per salvar la muntanya, els Kratt li proposen fer una cursa fins al cim i qui guanyi decidirà el futur de la muntanya. La Paisley, com sempre, farà trampes, i també com sempre, els germans Kratt hauran de buscar el poder d'algun animal.</desc>
+  <programme start="20261129220150 +0100" channel="sx3.cat" stop="20261129221246 +0100">
+    <title>Les filles del Dad</title>
+    <sub-title>L'ull del puma</sub-title>
+    <desc>Quan la Roxane observa que el seu pare és incapaç de fer-se respectar peruna parella de joves al parc, decideix que ha de fer el que calgui perquè el seupare recuperi l'autoritat. Però serà una tasca difícil amb algú tan amable com elDad. I quan ja sembla que tota esperança està perduda, el Dad finalmenttraurà les dents per defensar una de les seves filles.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261129131134 +0100" channel="c33.cat" stop="20261129135922 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La paella</sub-title>
-    <desc>Quina paella és la correcta si cuines amb vitroceràmica? I si tens cuina de foc? I si fas uns ous ferrats o un peix es fa servir la mateixa paella? Teniu una paella destinada únicament a fer truites? Dediquem aquest capítol a la paella. Rebem en David Repullés, cantant del Cirque du Soleil! Va canviar la feina de dissenyador gràfic per viatjar al Canadà en menys de 20 dies. Savi o boig? Sortim a passejar amb la Tempesta, una gossa de Klosterneuburg (Àustria) per la primera defenestració de Praga, el 1419.</desc>
-    <category>ALTRES</category>
-  </programme>
-  <programme start="20261129135922 +0100" channel="c33.cat" stop="20261129142902 +0100">
+  <programme start="20261129213407 +0100" channel="c33.cat" stop="20261129220159 +0100">
     <title>Quèquicom</title>
-    <sub-title>La vida privada de les bèsties</sub-title>
-    <desc>'Quèquicom' mostrarà imatges de la vida 'privada' dels animals. Amb el títol 'La vida privada de les bèsties', el programa científic del 33 oferirà un reportatge de Sam Vall i Dani Vallvé sobre la manera quotidiana d'actuar de diverses espècies. El naturalista Jaume Sañé ofereix unes imatges espectaculars del tiberi d'uns voltors. Gràcies a una càmera col·locada a l'interior d'un cérvol mort, es veuen aquestes aus necròfagues arrencant amb el seu poderós bec la carn de l'animal mort. 'Quèquicom' explica també com es fa per fotografiar animals i la invenció del velcro, un dels lligams més clars entre natura i tecnologia.Per poder aconseguir unes imatges des del punt de vista de l'animal, Jaume Sañé ha hagut d'estudiar la natura i inventar-se ginys de tota mena. És autor de la majoria de les imatges del programa 'Bèsties' de TV3. Només casa seva ja és un ecoplató ple d'històries. Viu en una masia del segle XIII i allí a la primavera grava la puput quan torna de l'Àfrica i nia sota la teulada. Té gravat el naixement dels polls i 'Quèquicom' té les imatges de com s'ho fa el Jaume per poder gravar dins el niu sense destorbar els animals. La caseta de la piscina l'ha transformat en un 'bloc de pisos' on fan niu diferents espècies d'ocells. Hi fa forats per facilitar la vida de la fauna autòctona.Sañé també ha recuperat l'antiga bassa de la masia. Allí hi viuen un gran nombre d'espècies aquàtiques que hi han arribat, algunes caminant, com la tortuga autòctona d'aigua, o bé enganxades a les potes dels ànecs, com els ous de l'espinós, un peix autòcton molt petit.L'home ha aprofitat el que li dóna la natura per treure'n profit. Amb la simple observació de la ploma d'un ocell i d'una llavor que s'enganxa al pèl dels animals es va inventar el velcro. El presentador Jaume Vilalta explica la història de l'enginyer suís George de Mestral que es va fer milionari amb el velcro, un invent que se li va acudir mentre treia les llavors que hi havia enganxades </desc>
+    <sub-title>QQC i...L'entrenament</sub-title>
+    <desc>Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.</desc>
     <category>MAGAZINE ESPECIALITZAT</category>
+  </programme>
+  <programme start="20261129220159 +0100" channel="c33.cat" stop="20261129230021 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Bordeus</sub-title>
+    <desc>En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
