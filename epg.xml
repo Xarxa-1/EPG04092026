@@ -3,84 +3,87 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261129210000 +0100" channel="tv3uhd.cat" stop="20261129223000 +0100">
-    <title>Eleccions Generals 2026 29N</title>
-    <sub-title>- E29N: Els resultats</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261130011414 +0100" channel="tv3uhd.cat" stop="20261130040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261129223000 +0100" channel="tv3uhd.cat" stop="20261130000000 +0100">
-    <title>Eleccions Generals 2026 29N</title>
-    <sub-title>- E29N: Les reaccions</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261130040000 +0100" channel="tv3uhd.cat" stop="20261130050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Biel &amp; Randy</sub-title>
+    <desc>Biel Ballester i Randy Greer. Dos grans intèrprets, que uneixen forces per acostar-nos al seu univers de música d'arrel i amb cert regust dels anys 50. Aquests dos creadors, defineixen l'estil del seu projecte comú com un blues primitiu i pantanós, barrejat amb el Rockabilly i el country més primari.Acompanyen Biel and Randy, dos dels músics més actius i carismàtics del panorama del Rhythm'n'blues a Catalunya: Anton Jarl, a la bateria, i Ivan Kovacevic, al contrabaix.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261129205349 +0100" channel="tvi.cat" stop="20261129223000 +0100">
-    <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Els resultats</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261130011413 +0100" channel="tvi.cat" stop="20261130040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261129223000 +0100" channel="tvi.cat" stop="20261130000000 +0100">
-    <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Les reaccions</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261130040000 +0100" channel="tvi.cat" stop="20261130050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Biel &amp; Randy</sub-title>
+    <desc>Biel Ballester i Randy Greer. Dos grans intèrprets, que uneixen forces per acostar-nos al seu univers de música d'arrel i amb cert regust dels anys 50. Aquests dos creadors, defineixen l'estil del seu projecte comú com un blues primitiu i pantanós, barrejat amb el Rockabilly i el country més primari.Acompanyen Biel and Randy, dos dels músics més actius i carismàtics del panorama del Rhythm'n'blues a Catalunya: Anton Jarl, a la bateria, i Ivan Kovacevic, al contrabaix.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261129210000 +0100" channel="324.cat" stop="20261129223000 +0100">
-    <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Els resultats</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261130010000 +0100" channel="324.cat" stop="20261130060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261129223000 +0100" channel="324.cat" stop="20261130010000 +0100">
-    <title>Eleccions Generals 2026 29N</title>
-    <sub-title>E29N: Les reaccions</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261130060000 +0100" channel="324.cat" stop="20261130080000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261129213609 +0100" channel="esport3.cat" stop="20261129223355 +0100">
-    <title>Futbol</title>
-    <sub-title>Reial Múrcia-UE Sant Andreu / Primera Federació / J14</sub-title>
-    <desc>Els quadribarrats, que tenen 16 punts, visiten un dels conjunts més ben posicionats per disputar el play-off d'ascens. Els murcians sumen 23 punts.</desc>
+  <programme start="20261130024332 +0100" channel="esport3.cat" stop="20261130040424 +0100">
+    <title>Gales esportives</title>
+    <sub-title>Gala MotoGP 2026</sub-title>
+    <desc>Lliurament dels premis del Mundial de motociclisme, després de l'últim gran premi a Xest, amb Marc Márquez com a gran protagonista.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261129223355 +0100" channel="esport3.cat" stop="20261129230000 +0100">
-    <title>Espòiler</title>
-    <desc>'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261130040424 +0100" channel="esport3.cat" stop="20261130045936 +0100">
+    <title>Trial</title>
+    <sub-title>Trial Indoor de Madrid / Campionat del Món FIM X-Trial 2026</sub-title>
+    <desc>Primera prova del Campionat del Món. Comença un nou repte per a Toni Bou, el gran dominador històric del trial.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261129214111 +0100" channel="sx3.cat" stop="20261129220150 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>El misteri dels pingüins del Pol Nord?</sub-title>
-    <desc>Els germans Kratt són al pol sud, on aprenen coses dels pingüins i els seus poders. Llavors, reben un missatge de la Nua, que és al pol nord: hi ha trobat tres pingüins. Això, als germans Kratt els estranya i els preocupa, perquè de pingüins només n'hi ha al pol sud i no estan acostumats als depredadors que hi ha al pol nord. L'equip es posa a investigar el misteri i mira de tornar els pingüins cap a casa.</desc>
+  <programme start="20261130031316 +0100" channel="sx3.cat" stop="20261130032316 +0100">
+    <title>Pop, la ciutat de paper</title>
+    <sub-title>El pastís del Hooper</sub-title>
+    <desc>En l'aventura poptàstica d'avui, els amics competeixen per veure qui fa el plat del dia del cafè de Pop, la ciutat de paper. El Hooper ha decidit fer, ajudat per la Fly, un pastís de gelatina espectacular, però el vol fer massa de pressa. Aguantarà bé, el pastís?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261129220150 +0100" channel="sx3.cat" stop="20261129221246 +0100">
-    <title>Les filles del Dad</title>
-    <sub-title>L'ull del puma</sub-title>
-    <desc>Quan la Roxane observa que el seu pare és incapaç de fer-se respectar peruna parella de joves al parc, decideix que ha de fer el que calgui perquè el seupare recuperi l'autoritat. Però serà una tasca difícil amb algú tan amable com elDad. I quan ja sembla que tota esperança està perduda, el Dad finalmenttraurà les dents per defensar una de les seves filles.</desc>
+  <programme start="20261130032316 +0100" channel="sx3.cat" stop="20261130033316 +0100">
+    <title>Pop, la ciutat de paper</title>
+    <sub-title>La llista dels sís</sub-title>
+    <desc>En l'aventura poptàstica d'avui, és l'aniversari del Plom! Per celebrar-ho, els seus amics li han promès que faran realitat tot el que desitgi durant tot el dia. Però el Plom té unes expectatives una mica altes. Els amics podran fer-li la celebració que vol?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261129213407 +0100" channel="c33.cat" stop="20261129220159 +0100">
-    <title>Quèquicom</title>
-    <sub-title>QQC i...L'entrenament</sub-title>
-    <desc>Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261130025708 +0100" channel="c33.cat" stop="20261130033820 +0100">
+    <title>Benvinguts a la família</title>
+    <sub-title>L'estafa</sub-title>
+    <desc>La Teresa torna a casa de la família assegurant que el Manu l'ha deixat plantada a l'altar per quedar-se l'anell. Aquest cop, de debò. Convençuda que passarà per casa a buscar la documentació falsa que amagava en el seu cotxe, demana ajuda a l'Àngela perquè l'ajudin a estafar el Manu i recuperar l'anell d'una vegada per totes. A canvi, els donarà una part del seu valor que, entre altres coses, permetrà a la Victòria i al Raül fugir del país.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261129220159 +0100" channel="c33.cat" stop="20261129230021 +0100">
-    <title>Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title>Bordeus</sub-title>
-    <desc>En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261130033820 +0100" channel="c33.cat" stop="20261130042827 +0100">
+    <title>Benvinguts a la família</title>
+    <sub-title>La boda</sub-title>
+    <desc>La família arriba a un pacte amb la policia. Els perdonaran el que van fer a canvi que ells li entreguin Ramon el Falcó, el Papa, que segueix amagat a l'ambaixada de Krakòzia. La Teresa sap que l'única manera de fer venir el Papa és fingint un casament fals i els candidats perfectes per casar-se sembla que són l'Àlex i el Nil. </desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
 </tv>
