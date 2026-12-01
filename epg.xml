@@ -3,39 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261201005844 +0100" channel="tv3uhd.cat" stop="20261201040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261201164159 +0100" channel="tv3uhd.cat" stop="20261201172751 +0100">
+    <title>El paradís de les senyores</title>
+    <desc>En aquest episodi, entre altres coses, en Ciro segueix indignat amb la seva filla, i també amb la Concetta, perquè no li va dir res del que passava. I, com que ell ha rebutjat la Maria, vol que la Concetta també ho faci perquè la noia es quedi sola i aprengui la lliçó. Aquesta situació posa la Concetta entre l'espasa i la paret. Per dur a terme la recollida de fons per a la zona de jocs per als infants de la residència, al Paradís i a Milà Moda hi ha, com a guardioles, uns preciosos cavalls balancí. Les noies ja han descobert el secret de la Delia i se'ls ha acudit de donar-li una gran sorpresa.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261201040000 +0100" channel="tv3uhd.cat" stop="20261201050026 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Bernat Font Trio</sub-title>
-    <desc>Aquest jove pianista barceloní ha consolidat la seva formació després de la publicació del primer disc. Va rebre el guardó de Millor Nova Proposta de la revista 'Jaç' i no ha parat de tocar per tot l'estat.El repertori d'avui veu dels clàssics i oscil·la entre el blues i el swing. Ivan Kovacevic al contrabaix, Martí Elías a la bateria i el mateix Font al piano: un trio que desprèn una energia càlida i sincera.</desc>
-    <category>ALTRES</category>
+  <programme start="20261201172751 +0100" channel="tv3uhd.cat" stop="20261201192116 +0100">
+    <title>La Selva</title>
+    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261201005844 +0100" channel="tvi.cat" stop="20261201040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261201164158 +0100" channel="tvi.cat" stop="20261201172750 +0100">
+    <title>El paradís de les senyores</title>
+    <desc>En aquest episodi, entre altres coses, en Ciro segueix indignat amb la seva filla, i també amb la Concetta, perquè no li va dir res del que passava. I, com que ell ha rebutjat la Maria, vol que la Concetta també ho faci perquè la noia es quedi sola i aprengui la lliçó. Aquesta situació posa la Concetta entre l'espasa i la paret. Per dur a terme la recollida de fons per a la zona de jocs per als infants de la residència, al Paradís i a Milà Moda hi ha, com a guardioles, uns preciosos cavalls balancí. Les noies ja han descobert el secret de la Delia i se'ls ha acudit de donar-li una gran sorpresa.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261201040000 +0100" channel="tvi.cat" stop="20261201050026 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Bernat Font Trio</sub-title>
-    <desc>Aquest jove pianista barceloní ha consolidat la seva formació després de la publicació del primer disc. Va rebre el guardó de Millor Nova Proposta de la revista 'Jaç' i no ha parat de tocar per tot l'estat.El repertori d'avui veu dels clàssics i oscil·la entre el blues i el swing. Ivan Kovacevic al contrabaix, Martí Elías a la bateria i el mateix Font al piano: un trio que desprèn una energia càlida i sincera.</desc>
-    <category>ALTRES</category>
+  <programme start="20261201172750 +0100" channel="tvi.cat" stop="20261201192116 +0100">
+    <title>La Selva</title>
+    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261201010000 +0100" channel="324.cat" stop="20261201060000 +0100">
+  <programme start="20261201170000 +0100" channel="324.cat" stop="20261201183000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261201060000 +0100" channel="324.cat" stop="20261201080000 +0100">
+  <programme start="20261201183000 +0100" channel="324.cat" stop="20261201200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -43,44 +42,53 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261201004541 +0100" channel="esport3.cat" stop="20261201021701 +0100">
-    <title>Onze</title>
-    <sub-title>Superlíder; Mayola Academy i 'El colegiado'</sub-title>
-    <desc>Carles Fité, Xavi Torres, Aina Cerdà, Jordi Martí i Joaquín Maroto comenten la jornada de lliga. En Marc Mayola analitza tàcticament el partit del Barça i en Joan Fàbregas repassa les jugades polèmiques de la jornada.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261201170433 +0100" channel="esport3.cat" stop="20261201173110 +0100">
+    <title>Top gols La Lliga</title>
+    <sub-title>Jornada 14</sub-title>
+    <desc>'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
+    <category>ESPECIALS</category>
   </programme>
-  <programme start="20261201021701 +0100" channel="esport3.cat" stop="20261201023143 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+  <programme start="20261201173110 +0100" channel="esport3.cat" stop="20261201183500 +0100">
+    <title>Esport Club</title>
+    <sub-title>Hansi Flick, Espanyol-Getafe i entrenaments Moto GP</sub-title>
+    <desc>La roda de premsa de Hansi Flick en la prèvia del Barça-Atlètic de Madrid de demà al Camp Nou. L'Espanyol empata amb el Getafe amb una gran aturada final de Fortuño. En parlem amb Juli Garcia. Els catalans a la Copa, els entrenaments de MotoGP a Xest i tertúlia. Avui ens acompanyen Joan Poquí, Raúl Fuentes i Martí Molina.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261201010650 +0100" channel="sx3.cat" stop="20261201012559 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Quan una casa no és una llar!</sub-title>
-    <desc>El Goh es desperta d'un malson i es troba un Grookey recolzat al braç. Prova de capturar-lo, però el seu SmartRotom li diu que ja té entrenador. L'Ash i el Goh volen saber qui és aquest entrenador i van a buscar el lloc on viu el Grookey. Després de mirar les imatges de la càmera de vigilància d'una botiga, descobreixen que el Grookey va sortir de la màquina del Coet Secret Gran Premi del Team Rocket, i al cap d'un moment arriba aquest equip de malvats.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261201171528 +0100" channel="sx3.cat" stop="20261201172803 +0100">
+    <title>Titó</title>
+    <sub-title>Excursió amb ous de dinosaure</sub-title>
+    <desc>Us agraden els dinosaures? Doncs l'excursió d'avui us encantarà! Veurem ous i nius de dinosaures i visitarem el jaciment on els van trobar els paleontòlegs. Ja sabeu qui farà de paleontòleg, oi? ;)</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261201012559 +0100" channel="sx3.cat" stop="20261201014538 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Més enllà de la cavalleria...aspirant a ser Mestre Porro!</sub-title>
-    <desc>La Sèrie Mundial de Coronació continua a tota marxa i l'Ash s'ha entrenat més que mai. Ell i el Goh fan un combat d'entrenament i se'n van cap al Centre Pokémon, on troben el Rinto, que prèviament havia derrotat l'Ash en un combat i ha ascendit a la classe excel·lent. L'Ash desafia el Rinto a un combat oficial, una revenja entre el Farfetch'd i el Gallade. Al principi, el Farfetch'd està una mica insegur, però l'Ash li fa recordar l'entrenament que va fer amb el Til·leu. Després de canviar d'estratègia, el Farfetch'd evoluciona a Sirfetch'd i derrota el Gallade.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261201172803 +0100" channel="sx3.cat" stop="20261201173952 +0100">
+    <title>A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title>A jugar amb ovelles</sub-title>
+    <desc>En Titó i els Fa La La fan de grangers i… han perdut les ovelles! Per sort, les trobem jugant al tancat dels porcs… tot i que han quedat ben brutes! Seran capaços de netejar tot el ramat a temps? </desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261201003058 +0100" channel="c33.cat" stop="20261201012546 +0100">
-    <title>La ciutat de tothom</title>
-    <desc>'LA CIUTAT DE TOTHOM' (2020). Una producció de ZEBA PRODUCCIONS en coproducció amb la Fundación Esteyco i la col·laboració de TV3, la Cambra Oficial de contractistes d'obres de Catalunya, Ferrocarrils de la Generalitat de Catalunya, l' Ajuntament de Barcelona, el Departament de Cultura i el Ministerio de Transportes Movilidad y Agenda Urbana.A les acaballes del Franquisme, l'estructura social i urbana de Barcelona era complexa. Entre 1950 i 1975, l'arribada de migrants d'altres territoris de l'Estat Espanyol va fer augmentar la població de la ciutat en un 30%. Per encabir els nouvinguts, a la perifèria es van aixecar barris sencers sense cap tipus d'infraestructures ni de lògica urbana. Amb l'arribada de la democràcia, l'Ajuntament de la ciutat va tirar endavant un ambiciós pla urbanístic que havia d'incloure arquitectes, enginyers, urbanistes i uns Jocs Olímpics. Direcció i realització: Zeba ProduccionsGuió i muntatge: Sergi GuixProductor: Sergi Sala CostaMúsica: ARTLIST.IOLingüista: Eulàlia PurtíGrafisme: Eduard MiguelVeu en off: Neus Umbert</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261201165529 +0100" channel="c33.cat" stop="20261201174329 +0100">
+    <title>This Is Art</title>
+    <sub-title>Rebel·lia</sub-title>
+    <desc>En el decurs de la història, els artistes sempre s'han rebel·lat contra els cànons que els han precedit. Aquest és un programa sobre la rebel·lia en l'art, una cosa tan necessària com important, perquè, sense això, no hi ha evolució en la creació. Seguint els principis bàsics de rebel·lia, és a dir, de negació, de bé comú, de trencar les regles, d'estratègia i d'acció, entrevistarem tres artistes que afirmen que són l'únic Bansky, el prolífic artista urbà britànic que fins aquest moment ha amagat la seva identitat real a la premsa internacional. També entrevistarem el director de cinema Julien Temple, que va viure l'època punk al Londres dels 70, i amb qui parlarem de la importància i significat d'aquest moviment.I viatjarem fins a Roma, on durem a terme l'impossible, la més gran de les rebel·lies: filmar l'interior de la Capella Sixtina, una cosa totalment prohibida a qualsevol turista. L'equip de gravació de 'This is Art' demostrarà que pot ser tan rebel com ningú.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261201012546 +0100" channel="c33.cat" stop="20261201021901 +0100">
-    <title>Experiència Catalana</title>
-    <sub-title>Robert Englund</sub-title>
-    <desc>L'actor de Hollywood Robert Englund, el mític Freddy Krueger, visita Catalunya de la mà d''Experiència catalana' i la Ivana Miño. Junts visiten el cementiri de Montjuïc, els banys jueus de Besalú i el Restaurant Hispània d'Arenys. Tot plegat, just abans d'enfrontar-se a una nit d'espant a Mataró.</desc>
-    <category>ALTRES</category>
+  <programme start="20261201174329 +0100" channel="c33.cat" stop="20261201184232 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Bordeus</sub-title>
+    <desc>En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  </programme>
+  <channel id="oca1.cat">
+    <display-name>OCA1</display-name>
+  </channel>
+  <programme start="20261201150000 +0100" channel="oca1.cat" stop="20261201185955 +0100">
+    <title>Ple del Parlament</title>
+    <category>RETRANSMISSIONS ACTUALITAT</category>
   </programme>
 </tv>
