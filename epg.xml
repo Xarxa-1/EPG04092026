@@ -3,92 +3,84 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261201164159 +0100" channel="tv3uhd.cat" stop="20261201172751 +0100">
-    <title>El paradís de les senyores</title>
-    <desc>En aquest episodi, entre altres coses, en Ciro segueix indignat amb la seva filla, i també amb la Concetta, perquè no li va dir res del que passava. I, com que ell ha rebutjat la Maria, vol que la Concetta també ho faci perquè la noia es quedi sola i aprengui la lliçó. Aquesta situació posa la Concetta entre l'espasa i la paret. Per dur a terme la recollida de fons per a la zona de jocs per als infants de la residència, al Paradís i a Milà Moda hi ha, com a guardioles, uns preciosos cavalls balancí. Les noies ja han descobert el secret de la Delia i se'ls ha acudit de donar-li una gran sorpresa.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261202143000 +0100" channel="tv3uhd.cat" stop="20261202153010 +0100">
+    <title>Telenotícies migdia</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261201172751 +0100" channel="tv3uhd.cat" stop="20261201192116 +0100">
-    <title>La Selva</title>
-    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261202153010 +0100" channel="tv3uhd.cat" stop="20261202155054 +0100">
+    <title>Cuines</title>
+    <sub-title>Peus de porc amb torró picant</sub-title>
+    <desc>Els peus de porc són un dels plats més tradicionals de la gastronomia catalana. En Marc Ribas els ha cuinat de moltes maneres, però encara no els havia fet amb torró picant.</desc>
+    <category>CUINA</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261201164158 +0100" channel="tvi.cat" stop="20261201172750 +0100">
-    <title>El paradís de les senyores</title>
-    <desc>En aquest episodi, entre altres coses, en Ciro segueix indignat amb la seva filla, i també amb la Concetta, perquè no li va dir res del que passava. I, com que ell ha rebutjat la Maria, vol que la Concetta també ho faci perquè la noia es quedi sola i aprengui la lliçó. Aquesta situació posa la Concetta entre l'espasa i la paret. Per dur a terme la recollida de fons per a la zona de jocs per als infants de la residència, al Paradís i a Milà Moda hi ha, com a guardioles, uns preciosos cavalls balancí. Les noies ja han descobert el secret de la Delia i se'ls ha acudit de donar-li una gran sorpresa.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261202143000 +0100" channel="tvi.cat" stop="20261202153010 +0100">
+    <title>Telenotícies migdia</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261201172750 +0100" channel="tvi.cat" stop="20261201192116 +0100">
-    <title>La Selva</title>
-    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261202153010 +0100" channel="tvi.cat" stop="20261202155054 +0100">
+    <title>Cuines</title>
+    <sub-title>Peus de porc amb torró picant</sub-title>
+    <desc>Els peus de porc són un dels plats més tradicionals de la gastronomia catalana. En Marc Ribas els ha cuinat de moltes maneres, però encara no els havia fet amb torró picant.</desc>
+    <category>CUINA</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261201170000 +0100" channel="324.cat" stop="20261201183000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261202143000 +0100" channel="324.cat" stop="20261202153000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261201183000 +0100" channel="324.cat" stop="20261201200000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261202153000 +0100" channel="324.cat" stop="20261202160000 +0100">
+    <title>3CatInfo en aranès</title>
+    <desc>Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261201170433 +0100" channel="esport3.cat" stop="20261201173110 +0100">
-    <title>Top gols La Lliga</title>
-    <sub-title>Jornada 14</sub-title>
-    <desc>'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <category>ESPECIALS</category>
-  </programme>
-  <programme start="20261201173110 +0100" channel="esport3.cat" stop="20261201183500 +0100">
+  <programme start="20261202140154 +0100" channel="esport3.cat" stop="20261202160415 +0100">
     <title>Esport Club</title>
-    <sub-title>Hansi Flick, Espanyol-Getafe i entrenaments Moto GP</sub-title>
-    <desc>La roda de premsa de Hansi Flick en la prèvia del Barça-Atlètic de Madrid de demà al Camp Nou. L'Espanyol empata amb el Getafe amb una gran aturada final de Fortuño. En parlem amb Juli Garcia. Els catalans a la Copa, els entrenaments de MotoGP a Xest i tertúlia. Avui ens acompanyen Joan Poquí, Raúl Fuentes i Martí Molina.</desc>
+    <sub-title>Els porters de l'Europa i el Reus, Barça-Atlètic de Madrid i 'Temps de neu'</sub-title>
+    <desc>Nit màgica a la Copa. Entrevistem Lucas Madrigal i Dani Parra, porters del Club Esportiu Europa i del Reus FC Reddis. Última hora del Barça-Atlètic de Madrid, amb Mar Vila i Àlex Delmàs. Les novetats del 'Temps de neu', amb Miquel Ribas i tertúlia. Ens acompanyen Iris Miquel, Edgar Fornós i Dani Senabre. </desc>
     <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261202160415 +0100" channel="esport3.cat" stop="20261202170238 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Bolonya</sub-title>
+    <desc>A Bolonya, en Rick descobreix que els espaguetis a la bolonyesa, que per ell eren el plat bolonyès per excel·lència, allà són considerats gairebé una heretgia. Però aprendrà quina és la versió dels espaguetis que sí que mengen a Bolonya. Allà tastarà, entre altres plats, uns ravionlini deliciosos farcits de ceba dolça, calamarsos farcits, un parmesà madurat tretze anys, conill farcit de truita i pernil de Parma o la famosa mortadel·la. Per als bolonyesos, menjar bé és molt important.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261201171528 +0100" channel="sx3.cat" stop="20261201172803 +0100">
-    <title>Titó</title>
-    <sub-title>Excursió amb ous de dinosaure</sub-title>
-    <desc>Us agraden els dinosaures? Doncs l'excursió d'avui us encantarà! Veurem ous i nius de dinosaures i visitarem el jaciment on els van trobar els paleontòlegs. Ja sabeu qui farà de paleontòleg, oi? ;)</desc>
-    <category>ALTRES</category>
+  <programme start="20261202144800 +0100" channel="sx3.cat" stop="20261202150615 +0100">
+    <title>One piece</title>
+    <sub-title>Trenquem les files enemigues! En Ruffy i en Zoro es llancen al contraatac!</sub-title>
+    <desc>L'acord entre en Doflamingo i en Fujitora de no enfrontar-se l'un a l'altre es manté de moment i ara tots els ulls estan posats sobre la tripulació del Barret de Palla i la resta per reclamar-ne les recompenses!</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261201172803 +0100" channel="sx3.cat" stop="20261201173952 +0100">
-    <title>A jugar! Amb en Titó i els Fa la la</title>
-    <sub-title>A jugar amb ovelles</sub-title>
-    <desc>En Titó i els Fa La La fan de grangers i… han perdut les ovelles! Per sort, les trobem jugant al tancat dels porcs… tot i que han quedat ben brutes! Seran capaços de netejar tot el ramat a temps? </desc>
-    <category>ALTRES</category>
+  <programme start="20261202150615 +0100" channel="sx3.cat" stop="20261202152833 +0100">
+    <title>Bola de drac</title>
+    <sub-title>El tresor existeix</sub-title>
+    <desc>Per culpa de l'engany del general Blue, en Son Goku ha continuat per un camí equivocat i s'ha trobat cara a cara amb un pop gegant que l'ha atacat. Mentrestant, la Bulma i en Krilin, després de moltes peripècies, han aconseguit trobar el tresor. El general Blue, que els estava seguint, ha iniciat un combat amb en Krilin fent servir uns poders increïbles.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261201165529 +0100" channel="c33.cat" stop="20261201174329 +0100">
-    <title>This Is Art</title>
-    <sub-title>Rebel·lia</sub-title>
-    <desc>En el decurs de la història, els artistes sempre s'han rebel·lat contra els cànons que els han precedit. Aquest és un programa sobre la rebel·lia en l'art, una cosa tan necessària com important, perquè, sense això, no hi ha evolució en la creació. Seguint els principis bàsics de rebel·lia, és a dir, de negació, de bé comú, de trencar les regles, d'estratègia i d'acció, entrevistarem tres artistes que afirmen que són l'únic Bansky, el prolífic artista urbà britànic que fins aquest moment ha amagat la seva identitat real a la premsa internacional. També entrevistarem el director de cinema Julien Temple, que va viure l'època punk al Londres dels 70, i amb qui parlarem de la importància i significat d'aquest moviment.I viatjarem fins a Roma, on durem a terme l'impossible, la més gran de les rebel·lies: filmar l'interior de la Capella Sixtina, una cosa totalment prohibida a qualsevol turista. L'equip de gravació de 'This is Art' demostrarà que pot ser tan rebel com ningú.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261202143214 +0100" channel="c33.cat" stop="20261202151924 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La tireta</sub-title>
+    <desc>En un rànquing de mals, en quina posició posaríeu a arrencar-vos una tireta després d'una anàlisi de sang? Pot ser que faci més mal treure la tireta que el mal en si que t'hagis fet? Avui dediquem el capítol a aquesta petita tortura: la tireta. Ens visita un escriptor i guionista que escriu llibres sobre frases que sent pel carrer: l'Enric Gomà. A 'Històries per passejar el gos' sortim amb la Saga, una gossa de Sant Miquel de Balenyà, per la massacre de Múnic del 1972, en plena celebració dels Jocs Olímpics.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261201174329 +0100" channel="c33.cat" stop="20261201184232 +0100">
-    <title>Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title>Bordeus</sub-title>
-    <desc>En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
-  </programme>
-  <channel id="oca1.cat">
-    <display-name>OCA1</display-name>
-  </channel>
-  <programme start="20261201150000 +0100" channel="oca1.cat" stop="20261201185955 +0100">
-    <title>Ple del Parlament</title>
-    <category>RETRANSMISSIONS ACTUALITAT</category>
+  <programme start="20261202151924 +0100" channel="c33.cat" stop="20261202160554 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La mà de morter</sub-title>
+    <desc>Hi ha la possibilitat que abans de Crist ja hi hagués allioli, perquè a l'antic Egipte ja tenien mà de morter. Ara, no hi ha cap mena de debat possible en assegurar que el millor allioli el fem els catalans. Dediquem el capítol a la mà de morter, una eina imprescindible en qualsevol cuina catalana de veritat. Parlem amb la Maria Díaz, la primera dona maquinista del cremallera de Núria. L'únic 'tren' de Catalunya que segurament anava puntual. Sortim a passejar la Kira, una gossa de Reus, pel robatori de la Pedra de Scone del 1950.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
