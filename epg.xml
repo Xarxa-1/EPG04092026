@@ -3,84 +3,101 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261202143000 +0100" channel="tv3uhd.cat" stop="20261202153010 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261203164445 +0100" channel="tv3uhd.cat" stop="20261203173307 +0100">
+    <title>El paradís de les senyores</title>
+    <desc>En aquest episodi, entre altres coses, la Maria convenç la Concetta d'intentar arreglar les coses amb en Ciro. Caldrà que parli amb ell... L'Umberto està decidit a venjar-se d'en Marcello i posa en marxa un pla que ja té preparat. A l'Alfredo li estranyen molt els coneixements de sommelier que les noies diuen que la Irene va mostrar a la festa de la Delia, i sospita més quan ella li diu que se n'haurà d'anar més d'hora perquè està molt cansada... I en Salvatore va a veure la Maria i li explica la història del que va fer ell amb l'Elena i l'Antonio per fer-la sentir menys culpable.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261202153010 +0100" channel="tv3uhd.cat" stop="20261202155054 +0100">
-    <title>Cuines</title>
-    <sub-title>Peus de porc amb torró picant</sub-title>
-    <desc>Els peus de porc són un dels plats més tradicionals de la gastronomia catalana. En Marc Ribas els ha cuinat de moltes maneres, però encara no els havia fet amb torró picant.</desc>
-    <category>CUINA</category>
+  <programme start="20261203173307 +0100" channel="tv3uhd.cat" stop="20261203185700 +0100">
+    <title>La Selva</title>
+    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261202143000 +0100" channel="tvi.cat" stop="20261202153010 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
-  </programme>
-  <programme start="20261202153010 +0100" channel="tvi.cat" stop="20261202155054 +0100">
-    <title>Cuines</title>
-    <sub-title>Peus de porc amb torró picant</sub-title>
-    <desc>Els peus de porc són un dels plats més tradicionals de la gastronomia catalana. En Marc Ribas els ha cuinat de moltes maneres, però encara no els havia fet amb torró picant.</desc>
+  <programme start="20261203172104 +0100" channel="tvi.cat" stop="20261203172901 +0100">
+    <title>CUINES CATALUNYA</title>
+    <sub-title>Guatlla amb maionesa de cítrics</sub-title>
+    <desc>Si et menges una guatlla no hauràs d'escollir entre pit o cuixa, perquè ho tens tot. Fem una guatlla a l'air fryer.</desc>
     <category>CUINA</category>
+  </programme>
+  <programme start="20261203172901 +0100" channel="tvi.cat" stop="20261203173309 +0100">
+    <title>Connectats</title>
+    <sub-title>- Donar aire per donar vida</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261202143000 +0100" channel="324.cat" stop="20261202153000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261203170000 +0100" channel="324.cat" stop="20261203183000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261202153000 +0100" channel="324.cat" stop="20261202160000 +0100">
-    <title>3CatInfo en aranès</title>
-    <desc>Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
+  <programme start="20261203183000 +0100" channel="324.cat" stop="20261203190000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261202140154 +0100" channel="esport3.cat" stop="20261202160415 +0100">
-    <title>Esport Club</title>
-    <sub-title>Els porters de l'Europa i el Reus, Barça-Atlètic de Madrid i 'Temps de neu'</sub-title>
-    <desc>Nit màgica a la Copa. Entrevistem Lucas Madrigal i Dani Parra, porters del Club Esportiu Europa i del Reus FC Reddis. Última hora del Barça-Atlètic de Madrid, amb Mar Vila i Àlex Delmàs. Les novetats del 'Temps de neu', amb Miquel Ribas i tertúlia. Ens acompanyen Iris Miquel, Edgar Fornós i Dani Senabre. </desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261203165500 +0100" channel="esport3.cat" stop="20261203190000 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel FIP Tarragona / 5è vuitens de final masculí</sub-title>
+    <desc>Les CUPRA FIP Finals de Tarragona són l'última prova del Tour 2026 que organitza la Federació Internacional de Pàdel.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261202160415 +0100" channel="esport3.cat" stop="20261202170238 +0100">
-    <title>Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title>Bolonya</sub-title>
-    <desc>A Bolonya, en Rick descobreix que els espaguetis a la bolonyesa, que per ell eren el plat bolonyès per excel·lència, allà són considerats gairebé una heretgia. Però aprendrà quina és la versió dels espaguetis que sí que mengen a Bolonya. Allà tastarà, entre altres plats, uns ravionlini deliciosos farcits de ceba dolça, calamarsos farcits, un parmesà madurat tretze anys, conill farcit de truita i pernil de Parma o la famosa mortadel·la. Per als bolonyesos, menjar bé és molt important.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261203190000 +0100" channel="esport3.cat" stop="20261203203052 +0100">
+    <title>Tot Costa</title>
+    <sub-title>Lamine, KO</sub-title>
+    <desc>Nova baixa al Barça. Lamine té una petita lesió. En donem tots els detalls amb Laia Tudel i Ramon Salmurri, i ho analitzem amb Santi Giménez, Mireia Ruiz i Jordi Grau. També revivim el partit del Barça contra l'Atlètic de Madrid. I anem a Madrid amb 'El boig de la Castellana', David Sánchez.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261202144800 +0100" channel="sx3.cat" stop="20261202150615 +0100">
-    <title>One piece</title>
-    <sub-title>Trenquem les files enemigues! En Ruffy i en Zoro es llancen al contraatac!</sub-title>
-    <desc>L'acord entre en Doflamingo i en Fujitora de no enfrontar-se l'un a l'altre es manté de moment i ara tots els ulls estan posats sobre la tripulació del Barret de Palla i la resta per reclamar-ne les recompenses!</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261203172353 +0100" channel="sx3.cat" stop="20261203173515 +0100">
+    <title>A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title>A jugar a Mart amb el Titó real</sub-title>
+    <desc>És una emergència galàctica: Uns marcians han abduït en Titó real! Els Fa La La i les germanes capibares tenen una missió: viatjar a Mart i portar-lo de nou a la Terra! </desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261202150615 +0100" channel="sx3.cat" stop="20261202152833 +0100">
-    <title>Bola de drac</title>
-    <sub-title>El tresor existeix</sub-title>
-    <desc>Per culpa de l'engany del general Blue, en Son Goku ha continuat per un camí equivocat i s'ha trobat cara a cara amb un pop gegant que l'ha atacat. Mentrestant, la Bulma i en Krilin, després de moltes peripècies, han aconseguit trobar el tresor. El general Blue, que els estava seguint, ha iniciat un combat amb en Krilin fent servir uns poders increïbles.</desc>
+  <programme start="20261203173515 +0100" channel="sx3.cat" stop="20261203174146 +0100">
+    <title>Jasmine &amp; Jambo</title>
+    <sub-title>Els mil vinils d'en Jambo</sub-title>
+    <desc>La JASMINE descobreix la infinita col·lecció de discos de vinil del JAMBO i queda fascinada. Però poc després, alguns dels discos més preuats del JAMBO comencen a desaparèixer. El JAMBO i la JASMINE investiguen fins que descobreixen que el culpable és el DUDUÀ. Però, alhora, també és la solució: o potser no heu vist mai un camaleó musical?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261202143214 +0100" channel="c33.cat" stop="20261202151924 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La tireta</sub-title>
-    <desc>En un rànquing de mals, en quina posició posaríeu a arrencar-vos una tireta després d'una anàlisi de sang? Pot ser que faci més mal treure la tireta que el mal en si que t'hagis fet? Avui dediquem el capítol a aquesta petita tortura: la tireta. Ens visita un escriptor i guionista que escriu llibres sobre frases que sent pel carrer: l'Enric Gomà. A 'Històries per passejar el gos' sortim amb la Saga, una gossa de Sant Miquel de Balenyà, per la massacre de Múnic del 1972, en plena celebració dels Jocs Olímpics.</desc>
-    <category>ALTRES</category>
+  <programme start="20261203172401 +0100" channel="c33.cat" stop="20261203181105 +0100">
+    <title>This Is Art</title>
+    <sub-title>Bogeria</sub-title>
+    <desc>Com diu un dels nostres testimonis al programa: Què seria realment de l'art sense bogeria? Molts artistes han tret partit de la seva bogeria per crear. I alguns d'ells, per crear grans obres. Des de Vincent Van Gogh fins a Ernest Hemingway o Salvador Dalí. Avui, a 'This is Art', la bogeria s'apodera de l'art.Amb aquest capítol, iniciem un viatge a la bogeria a través de l'art, que comencem al segle XV amb el Bosco i finalitzem amb l'artista plàstica japonesa Yayoi Kusama.En aquest recorregut pels camins més fràgils de la ment, practicarem el surf a les fredes aigües de Zarautz, al País Basc, per parlar de l'escultora Camille Claudel; ens submergirem en el Rhin per explicar per què la realitat li feia tant de mal a Robert Schumann; i escoltarem les belles paraules de Leopoldo María Panera, un poeta que va decidir ingressar voluntàriament en un centre psiquiàtric, tot i que va escriure uns poemes meravellosos sobre el seu estat mental.Mentrestant, sentirem el testimoni de persones que en algun moment de la seva vida han estat o continuen estant atrapades en les xarxes de l'alienació. Les seves aportacions seran la peça clau en aquest gran trencaclosques sobre els misteris de la ment i l'art.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261202151924 +0100" channel="c33.cat" stop="20261202160554 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La mà de morter</sub-title>
-    <desc>Hi ha la possibilitat que abans de Crist ja hi hagués allioli, perquè a l'antic Egipte ja tenien mà de morter. Ara, no hi ha cap mena de debat possible en assegurar que el millor allioli el fem els catalans. Dediquem el capítol a la mà de morter, una eina imprescindible en qualsevol cuina catalana de veritat. Parlem amb la Maria Díaz, la primera dona maquinista del cremallera de Núria. L'únic 'tren' de Catalunya que segurament anava puntual. Sortim a passejar la Kira, una gossa de Reus, pel robatori de la Pedra de Scone del 1950.</desc>
-    <category>ALTRES</category>
+  <programme start="20261203181105 +0100" channel="c33.cat" stop="20261203191600 +0100">
+    <title>Viatjar a Mart. Salvar la Terra</title>
+    <desc>Tres missions internacionals no tripulades són a Mart. Aquesta dècada hi podria arribar el primer ésser humà. Científics d'arreu del món treballen per fer realitat el somni d'arribar al planeta vermell i establir-hi una petita colònia humana. Qui podrà viatjar a Mart? Serà molt car? Seran autosuficients els marcians? L'objectiu no és que Mart sigui un pla B per substituir una Terra desolada pel canvi climàtic, sinó fer compatibles els esforços tecnològics i econòmics necessaris per explorar aquest planeta i salvar la Terra.</desc>
+    <category>DOCUMENTAL</category>
+  </programme>
+  <channel id="oca1.cat">
+    <display-name>OCA1</display-name>
+  </channel>
+  <programme start="20261203154500 +0100" channel="oca1.cat" stop="20261203181455 +0100">
+    <title>Ple del Parlament</title>
+    <category>RETRANSMISSIONS ACTUALITAT</category>
+  </programme>
+  <channel id="oca2.cat">
+    <display-name>OCA2</display-name>
+  </channel>
+  <programme start="20261203165748 +0100" channel="oca2.cat" stop="20261203185743 +0100">
+    <title>E3D</title>
+    <sub-title>- Pàdel FIP Tarragona / 5è vuitens de final masculí</sub-title>
+    <desc>Les CUPRA FIP Finals de Tarragona són l'última prova del Tour 2026 que organitza la Federació Internacional de Pàdel.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
 </tv>
