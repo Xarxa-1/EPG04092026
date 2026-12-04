@@ -3,38 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261204080005 +0100" channel="tv3uhd.cat" stop="20261204103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <category>INFORMATIU DIÀRI</category>
-  </programme>
-  <programme start="20261204103000 +0100" channel="tv3uhd.cat" stop="20261204135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+  <programme start="20261204173624 +0100" channel="tv3uhd.cat" stop="20261204190950 +0100">
+    <title>La Selva</title>
+    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
     <category>MAGAZINE</category>
+  </programme>
+  <programme start="20261204190950 +0100" channel="tv3uhd.cat" stop="20261204201521 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261204080005 +0100" channel="tvi.cat" stop="20261204103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <category>INFORMATIU DIÀRI</category>
-  </programme>
-  <programme start="20261204103000 +0100" channel="tvi.cat" stop="20261204135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+  <programme start="20261204173624 +0100" channel="tvi.cat" stop="20261204190950 +0100">
+    <title>La Selva</title>
+    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
     <category>MAGAZINE</category>
+  </programme>
+  <programme start="20261204190950 +0100" channel="tvi.cat" stop="20261204201521 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261204080000 +0100" channel="324.cat" stop="20261204103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+  <programme start="20261204183000 +0100" channel="324.cat" stop="20261204200000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261204103000 +0100" channel="324.cat" stop="20261204120000 +0100">
+  <programme start="20261204200000 +0100" channel="324.cat" stop="20261204210000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,46 +42,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261204095839 +0100" channel="esport3.cat" stop="20261204105055 +0100">
-    <title>Experiència Catalana</title>
-    <sub-title>Resum</sub-title>
-    <desc>Diem adeu a la segona temporada amb un resum dels millors moments d'aquest viatge per Catalunya, tant davant com darrere les càmeres.</desc>
-    <category>ALTRES</category>
+  <programme start="20261204175500 +0100" channel="esport3.cat" stop="20261204195500 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel FIP Tarragona / 3r quarts de final masculí</sub-title>
+    <desc>Les CUPRA FIP Finals de Tarragona són l'última prova del Tour 2026 que organitza la Federació Internacional de Pàdel.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261204105055 +0100" channel="esport3.cat" stop="20261204112538 +0100">
-    <title>GR Pirineus</title>
-    <sub-title>Viatge al centre de la nostra terra</sub-title>
-    <desc>Avui la ruta ens portarà des del Solsonès fins al Bages.El punt de sortida el marcarem al centre geogràfic de Catalunya, el santuari de Pinós. I des d'aquí anirem fins a Ardèvol, on se celebra cada any una de les tradicions nadalenques més conegudes de la zona: el pessebre vivent... A veure si endevineu quin paper li tocarà fer al Marc... L'endemà, ben d'hora, ben d'hora, ben d'hora, començarem a Su, fent un bon esmorzar i anirem primer al Miracle i després a Freixenet per conèixer com s'estudia en una escola rural. Seguirem per Cardona, la ciutat de la sal, on aprendrem a treballar-la des d'un punt de vista molt artístic. I, finalment, arribarem al nostre últim destí, Valls de Torroella, on farem cervesa artesana. En total, uns 50 quilòmetres repartits en dues jornades, fets a peu i en cotxe. Passejant-nos per la frontera que forma l'imponent Prepirineu! </desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261204195500 +0100" channel="esport3.cat" stop="20261204202500 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel FIP Tarragona / 4t quarts de final masculí</sub-title>
+    <desc>Ronda de quarts de final al torneig de màsters que tanca el CUPRA FIP Tour 2026 i que s'està disputant a Tarragona.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261204095441 +0100" channel="sx3.cat" stop="20261204101820 +0100">
-    <title>Les Tres Bessones</title>
-    <sub-title>Les tres bessones i la rateta que escombrava l'escaleta</sub-title>
-    <desc>L'Avorrida envia les Bessones a una ciutat dominada per les màquines, on no es pot fer res, ni música. Allà, les nenes coneixen la Rateta, que és cantant d'un grup, i que vol fer un concert de rock per retornar l'alegria a la ciutat.</desc>
+  <programme start="20261204184029 +0100" channel="sx3.cat" stop="20261204185310 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla Marina: La Patrulla salva una balena inquieta</sub-title>
+    <desc>Una balena bellugadissa ha donat un cop a la campana de busseig i l'ha deixat de cap per avall i encallada a la sorra del fons del mar, amb el capità Turbot i en François a dins.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261204101820 +0100" channel="sx3.cat" stop="20261204102932 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla salva l'Apollo</sub-title>
-    <desc>Els cadells es passen tot el dia mirant una marató d'episodis del supercadell Apollo. Quan s'adorm tothom menys en Rubble, l'Apollo cau a la teranyina del seu pitjor enemic, el Rei Aranya.</desc>
+  <programme start="20261204185310 +0100" channel="sx3.cat" stop="20261204191529 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Migració</sub-title>
+    <desc>El Luka és moltes coses. A banda de ser el germà bessó de la Juleka, també és com un germà gran per tots els seus amics, inclosos la Marinette i l'Adrien. A tots dos els hi agrada demanar-li consell, perquè en el Luca sempre hi troben paraules reconfortants. A més, el Luka és el guitarrista del grup Kitty Section i és fill d'un famós. Precisament això atraurà l'interès de l'empresari discogràfic Bob Roth, que està disposat a qualsevol cosa per fer diners. Però el Bob Roth subestima el Luka, que està disposat a qualsevol cosa per defensar els seus amics i els seus valors.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261204095142 +0100" channel="c33.cat" stop="20261204103911 +0100">
+  <programme start="20261204181311 +0100" channel="c33.cat" stop="20261204190135 +0100">
     <title>This Is Art</title>
-    <sub-title>Vanitat</sub-title>
-    <desc>La vanitat forma part de la naturalesa humana, però també és intrínsec a l'esperit artístic.En el capítol d'avui, farem un recorregut per diferents formes de vanitat humana i artística. Parlarem d'això amb el doctor Manuel Antón, crític d'art, al Museu del Prado, a partir d'alguns retrats de monarques que van intentar aconseguir diferents objectius amb els seus posats. També amb Sarai López, campiona d'Espanya de Bodybuilding, una especialitat esportiva que ens evoca a les magnífiques escultures que al llarg de la història han representat els més vanitosos. A més, viatjarem al Palau de Versalles, construït per Lluís XIV, per comprovar que és un dels exemples més evidents de vanitat en la història de la humanitat. Recorrerem també l'arquitectura vanitosa de la Barcelona modernista, entrevistarem l'escultor Jaume Plensa i gaudirem de la càlida veu de la soprano Desirée Rancatore. I tot això per reflexionar sobre si l'art, enfront de la mort, ens converteix realment en immortals.</desc>
+    <sub-title>Gelosia</sub-title>
+    <desc>La gelosia és un sentiment terriblement destructiu que ens arriba a tots en un moment o un altre. En aquest capítol de 'This is art' veurem una infinitat d'obres i artistes gelosos i, observant-los, intentarem trobar una manera de lluitar contra la gelosia.El triangle amorós format per Vulcà, Venus i Mart ens convertirà en detectius i investigarem els casos d'infidelitats que pintors com Ramon Casas, Natale Schiavoni o August Strindberg van retratar.Descobrirem com Edvard Munch va ser un gelós sense remei que va haver de bregar amb aquest sentiment al llarg de tota la seva vida. La seva lluita no va donar resultat en les seves relacions, però sí en l'art: va pintar obres magnífiques sobre la gelosia i els va assignar un color: el verd.Veurem com dos rapers solucionen amb una batalla de galls l'enemistat entre Bernini i Borromini en la Roma barroca del segle XVII. Viatjarem fins a Venècia per entrar en la Scuola Grande di San Rocco, un encàrrec que va enfrontar dos gegants del Renaixement: Tintoretto i Veronese.I també parlarem d'Henri Matisse i Pablo Picasso, dos grans artistes que, en lloc de deixar-se arrossegar per una espiral gelosa, van aprendre a col·laborar i van saber compartir el podi. Una cosa que també han aconseguit els integrants de RCR Arquitectes, guanyadors del Premi Pritzker 2017, l''Oscar de l'arquitectura', que hem visitat al seu estudi.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261204103911 +0100" channel="c33.cat" stop="20261204110604 +0100">
-    <title>Òpera en texans</title>
-    <sub-title>Turandot</sub-title>
-    <desc>25 minuts de programa gravats íntegrament a Milà, un dels epicentres mundials de l'òpera. Visitarem la Scala, viurem la passió per l'òpera dels milanesos i coneixerem el darrer èxit de Puccini, un conte de fades ambientat a l'antiga Xina que Puccini transforma en una òpera inoblidable i que conté l'ària més famosa de la història: 'Nessun dorma'. Que ningú dormi. 'Turandot', de Giacomo Puccini (1926).</desc>
-    <category>ÒPERA</category>
+  <programme start="20261204190135 +0100" channel="c33.cat" stop="20261204200038 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Bordeus</sub-title>
+    <desc>En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
