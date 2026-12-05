@@ -3,38 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261204173624 +0100" channel="tv3uhd.cat" stop="20261204190950 +0100">
-    <title>La Selva</title>
-    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261205002533 +0100" channel="tv3uhd.cat" stop="20261205015310 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Una herència fumuda</sub-title>
+    <desc>UNA HERÈNCIA FUMUDA 'Ride the Eagle'Direcció: Trent O'DonnellGuió: Jake Johnson, Trent O'DonnellProducció: DECALAny: 2021Durada: 88País: Estats UnitsMúsica: Jeff CardoniFotografia: Judd OvertonIntèrprets: Jake Johnson, D'Arcy Carden, J.K. Simmons, Susan Sarandon, Eric Edelstein, Cleo King, Luis Fernandez-Gil, Billy BungerothQuan la mare de Leif, Honey, mor, li deixa una 'herència condicional'. Ell ha de completar la seva elaborada llista de coses per fer abans d'aconseguir la seva cabana a Yosemite. Leif s'endinsa en el món salvatge de la Honey com la mare que mai no va conèixer i intenta esmenar-se des de més enllà de la tomba.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261204190950 +0100" channel="tv3uhd.cat" stop="20261204201521 +0100">
-    <title>Atrapa'm si pots</title>
-    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <category>CONCURS</category>
-  </programme>
-  <channel id="tvi.cat">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261204173624 +0100" channel="tvi.cat" stop="20261204190950 +0100">
-    <title>La Selva</title>
-    <desc>Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
-    <category>MAGAZINE</category>
-  </programme>
-  <programme start="20261204190950 +0100" channel="tvi.cat" stop="20261204201521 +0100">
-    <title>Atrapa'm si pots</title>
-    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <category>CONCURS</category>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261204183000 +0100" channel="324.cat" stop="20261204200000 +0100">
+  <programme start="20261205015310 +0100" channel="tv3uhd.cat" stop="20261205040000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261204200000 +0100" channel="324.cat" stop="20261204210000 +0100">
+  <channel id="tvi.cat">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261205002533 +0100" channel="tvi.cat" stop="20261205015309 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- Una herència fumuda</sub-title>
+    <desc>Sense Descripció</desc>
+  </programme>
+  <programme start="20261205015309 +0100" channel="tvi.cat" stop="20261205040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Sense Descripció</desc>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261205010000 +0100" channel="324.cat" stop="20261205060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261205060000 +0100" channel="324.cat" stop="20261205070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,46 +42,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261204175500 +0100" channel="esport3.cat" stop="20261204195500 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel FIP Tarragona / 3r quarts de final masculí</sub-title>
-    <desc>Les CUPRA FIP Finals de Tarragona són l'última prova del Tour 2026 que organitza la Federació Internacional de Pàdel.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261205004621 +0100" channel="esport3.cat" stop="20261205021742 +0100">
+    <title>Onze</title>
+    <sub-title>Prèvia del Barça-Celta; resum de l'Alabès-Espanyol, Delmàs, Fàbregas i Nin</sub-title>
+    <desc>Fem tertúlia amb Anaïs Martí, Carme Lluveras, Albert Rogé i Juvenal Edjogo. Analitzem la prèvia del Barça-Celta de dissabte i repassem els partits que el Barça haurà d'afrontar sense Lamine Yamal. Jordi Gil ens porta el resum de l'Alabès-Espanyol. Àlex Delmàs ens porta la clau del Barça-Celta, Joan Fàbregas ens parla de José Maria Sánchez Martínez i acabem amb Les Golfes d'Òscar Nin.</desc>
+    <category>MAGAZINE</category>
   </programme>
-  <programme start="20261204195500 +0100" channel="esport3.cat" stop="20261204202500 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel FIP Tarragona / 4t quarts de final masculí</sub-title>
-    <desc>Ronda de quarts de final al torneig de màsters que tanca el CUPRA FIP Tour 2026 i que s'està disputant a Tarragona.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261205021742 +0100" channel="esport3.cat" stop="20261205023152 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261204184029 +0100" channel="sx3.cat" stop="20261204185310 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla Marina: La Patrulla salva una balena inquieta</sub-title>
-    <desc>Una balena bellugadissa ha donat un cop a la campana de busseig i l'ha deixat de cap per avall i encallada a la sorra del fons del mar, amb el capità Turbot i en François a dins.</desc>
+  <programme start="20261205010447 +0100" channel="sx3.cat" stop="20261205012424 +0100">
+    <title>Viatges Pokémon</title>
+    <sub-title>Intercanvi de Pokémon sota terra!</sub-title>
+    <desc>L'Ash i el Goh són a Ciutat Faiança, i estan decebuts perquè el rumor sobre un Pokémon nou al final ha resultat que era una broma. Juntament amb la Chloe, comencen a menjar galetes, però l'hora de berenar s'acaba de cop quan el Grookey i l'Eeve salten dins d'un forat enorme! Els nostres herois entren a buscar-los i el Team Rocket els segueix, però no triguen gaire a separar-se en grups diferents. Quan el Mewoth s'adona que la Chloe és molt agradable, decideix que vol que el capturi ella! Al final, tots es retroben i aconsegueixen sortir a l'exterior. S'hi afegeix un Durant, que accepta afegir-se a l'equip del Goh. Tot i que el Meowth no ha aconseguit el que volia, recorda amb afecte la bondat de la Chloe.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261204185310 +0100" channel="sx3.cat" stop="20261204191529 +0100">
+  <programme start="20261205012424 +0100" channel="sx3.cat" stop="20261205014531 +0100">
     <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Migració</sub-title>
-    <desc>El Luka és moltes coses. A banda de ser el germà bessó de la Juleka, també és com un germà gran per tots els seus amics, inclosos la Marinette i l'Adrien. A tots dos els hi agrada demanar-li consell, perquè en el Luca sempre hi troben paraules reconfortants. A més, el Luka és el guitarrista del grup Kitty Section i és fill d'un famós. Precisament això atraurà l'interès de l'empresari discogràfic Bob Roth, que està disposat a qualsevol cosa per fer diners. Però el Bob Roth subestima el Luka, que està disposat a qualsevol cosa per defensar els seus amics i els seus valors.</desc>
+    <sub-title>Antibug</sub-title>
+    <desc>Després d'haver salvat la Sabrina, que s'havia convertit en la Invisible, Ladybug tracta la Chloé de mentidera, una crítica que la filla de l'alcalde encaixa molt malament. L'Esfinx aprofita el disgust i la ràbia de la Chloé per akumatizar-la i convertir-la en l'Antibug. Ladybug s'haurà d'enfrontar a una adversària que té els mateixos poders que ella. Se'n sortirà?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261204181311 +0100" channel="c33.cat" stop="20261204190135 +0100">
-    <title>This Is Art</title>
-    <sub-title>Gelosia</sub-title>
-    <desc>La gelosia és un sentiment terriblement destructiu que ens arriba a tots en un moment o un altre. En aquest capítol de 'This is art' veurem una infinitat d'obres i artistes gelosos i, observant-los, intentarem trobar una manera de lluitar contra la gelosia.El triangle amorós format per Vulcà, Venus i Mart ens convertirà en detectius i investigarem els casos d'infidelitats que pintors com Ramon Casas, Natale Schiavoni o August Strindberg van retratar.Descobrirem com Edvard Munch va ser un gelós sense remei que va haver de bregar amb aquest sentiment al llarg de tota la seva vida. La seva lluita no va donar resultat en les seves relacions, però sí en l'art: va pintar obres magnífiques sobre la gelosia i els va assignar un color: el verd.Veurem com dos rapers solucionen amb una batalla de galls l'enemistat entre Bernini i Borromini en la Roma barroca del segle XVII. Viatjarem fins a Venècia per entrar en la Scuola Grande di San Rocco, un encàrrec que va enfrontar dos gegants del Renaixement: Tintoretto i Veronese.I també parlarem d'Henri Matisse i Pablo Picasso, dos grans artistes que, en lloc de deixar-se arrossegar per una espiral gelosa, van aprendre a col·laborar i van saber compartir el podi. Una cosa que també han aconseguit els integrants de RCR Arquitectes, guanyadors del Premi Pritzker 2017, l''Oscar de l'arquitectura', que hem visitat al seu estudi.</desc>
+  <programme start="20261205010324 +0100" channel="c33.cat" stop="20261205015451 +0100">
+    <title>Viure amb els volcans</title>
+    <sub-title>Volcans destructius</sub-title>
+    <desc>Fa milions d'anys que esventren la terra, abrasen els continents, cobreixen regions senceres sota una catifa de cendra mortal, i nosaltres som al mig. Els últims segles, els volcans han causat prop de 300.000 morts a tot el món. Tot i així, 500 milions d'homes i dones desafien aquests monstres de foc cada dia. En aquest episodi, coneixerem els efectes més devastadors dels volcans i com els afronten els que hi conviuen.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261204190135 +0100" channel="c33.cat" stop="20261204200038 +0100">
-    <title>Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title>Bordeus</sub-title>
-    <desc>En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
+  <programme start="20261205015451 +0100" channel="c33.cat" stop="20261205024638 +0100">
+    <title>Viure amb els volcans</title>
+    <sub-title>Els guardians dels volcans</sub-title>
+    <desc>Els volcans són una força de la natura. El seu poder indomable es desferma al nostre planeta des de fa milions d'anys, i amenaça cinc-cents milions de persones a tot el món. Davant d'aquest perill, un grup d'homes i dones apassionats s'han proposat la missió de comprendre i protegir. Són els guardians dels volcans, persones que, en col·laboració amb els científics, miren d'entendre aquests gegants de foc i preveure'n el comportament.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
