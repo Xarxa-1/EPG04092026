@@ -3,38 +3,41 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261205070000 +0100" channel="tv3uhd.cat" stop="20261205100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261205173623 +0100" channel="tv3uhd.cat" stop="20261205192204 +0100">
+    <title>Tarda de cine</title>
+    <sub-title>- La gran escapada</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261205100000 +0100" channel="tv3uhd.cat" stop="20261205115634 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261205192204 +0100" channel="tv3uhd.cat" stop="20261205201033 +0100">
+    <title>Tàndem</title>
+    <sub-title>Últim vol</sub-title>
+    <desc>Quan el propietari d'un aeròdrom apareix assassinat, la comandanta Soler i el seu equip investiguen un entorn ple de tensions, negocis en crisi i conflictes familiars. A mesura que surten a la llum un planador desaparegut, el sabotatge d'unes vinyes i un invent revolucionari, el cas pren un gir inesperat. Mentrestant, la tinenta Zaïdi mou discretament els fils perquè el Paul demani el trasllat a Lilla, però les seves maniobres no passen desapercebudes.</desc>
+    <category>TELESÈRIE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261205070000 +0100" channel="tvi.cat" stop="20261205100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261205175402 +0100" channel="tvi.cat" stop="20261205182352 +0100">
+    <title>Jet lag</title>
+    <sub-title>EN DESTRUCCIÓ</sub-title>
+    <desc>La Mariona, aprofitant que l'Esther i l'ANdreu s'han comprat una camera de vídeo, decideix gravar un curtmetratge trencador amb el qual vol passar a la posteritat. Per altra banda, la Carla i la Sílvia estan enganxades a un programa de televisió però no ho volen acceptar, i la Diana, per trencar aquesta rutina televisiva compra un Trivial. Però sembla que en un primer moment, aquest canvi no convenç.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261205100000 +0100" channel="tvi.cat" stop="20261205115634 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261205182352 +0100" channel="tvi.cat" stop="20261205191810 +0100">
+    <title>Sota terra</title>
+    <sub-title>Dinosaures als Pirineus</sub-title>
+    <desc>Com es van extingir els dinosaures fa 65 milions d'anys?El Prepirineu lleidatà és ric en restes de dinosaures El jaciment d'Isona i Conca Dellà és un jaciment de referència a Europa. Buscarem nius de dinosaures, ous, petjades i ossos fossilitzats. I tot, per intentar descobrir proves de com es van extingir. A més de saber com eren els dinosaures que van viure a Catalunya, com s'alimentaven, com es reproduïen... i com era el nostre territori en el moment de l'extinció... Per això treballem en tres nivells geològics diferents que abasten els darrers cinc milions d'anys abans de l'extinció, l'objectiu és comprovar la diversitat d'espècies fins al darrer moment de la seva existència.En els tres dies d'excavació en terres lleidatanes, a més de descobrir petjades i ous, localitzem i excavem el que seran les restes òssies més importants que s'han trobat mai a Catalunya.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261205070000 +0100" channel="324.cat" stop="20261205100000 +0100">
+  <programme start="20261205163000 +0100" channel="324.cat" stop="20261205183000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261205100000 +0100" channel="324.cat" stop="20261205120000 +0100">
+  <programme start="20261205183000 +0100" channel="324.cat" stop="20261205200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,45 +45,53 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261205085407 +0100" channel="esport3.cat" stop="20261205090712 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261205175600 +0100" channel="esport3.cat" stop="20261205184111 +0100">
+    <title>Handbol</title>
+    <sub-title>Barça-Atlètic Valladolid / Lliga Asobal / J12</sub-title>
+    <desc>Els blaugranes, líders amb 11 victòries en 11 partits, reben la visita del 3r classificat al Palau Blaugrana.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261205090712 +0100" channel="esport3.cat" stop="20261205091712 +0100">
-    <title>Pitch&amp;Cat</title>
-    <sub-title>El pitch&amp;putt català s'uneix en favor de La Marató</sub-title>
-    <desc>Visitem el Pitch &amp; Putt Franciac, un dels camps catalans que han acollit el torneig solidari en benefici de La Marató de 3Cat. A més, descobrirem, a través del testimoni de diversos jugadors i jugadores, què els aporta la pràctica del pitch&amp;putt en el seu dia a dia.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261205184111 +0100" channel="esport3.cat" stop="20261205184927 +0100">
+    <title>Esport Club Cap de Setmana</title>
+    <sub-title>Esport Club</sub-title>
+    <desc>Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261205085855 +0100" channel="sx3.cat" stop="20261205090928 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla salva la desfilada</sub-title>
-    <desc>Abans de la desfilada del Dia de Badia Aventures, l'Alex posa massa globus a la carrossa de la Katie, que surt desfilant, però cap al cel!</desc>
+  <programme start="20261205180133 +0100" channel="sx3.cat" stop="20261205182440 +0100">
+    <title>Capità Tsubasa. Campions</title>
+    <sub-title>La determinació de tots</sub-title>
+    <desc>A deu minuts del final, el Tsubasa pateix pel marcatge exhaustiu del Soda, però una gran jugada del Takasugi permet que el Nankatsu empati. Llavors, el Soda decideix jugar-s'ho tot i anuncia que el seu Xut Navalla és de doble tall.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261205090928 +0100" channel="sx3.cat" stop="20261205092001 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla salva la campana de busseig</sub-title>
-    <desc>Els Turbot han baixat al fons del mar, però se'ls encalla la campana de busseig! La Patrulla Peluda haurà d'anar a rescatar-los!</desc>
+  <programme start="20261205182440 +0100" channel="sx3.cat" stop="20261205183120 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Posa't en forma amb en Shaun</sub-title>
+    <desc>La Shirley, l'ovella, cada dia està més grassoneta. Ella és golafre de mena i, és clar, tant menjar i sense bellugar-se en tot el dia, aviat no podrà ni seguir el ramat. Potser hauria de mirar d'aprimar-se una mica. I en Shaun té la solució! Toca fer molt exercici per posar-se en forma. Vinga, que comencen les classes...</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261205083027 +0100" channel="c33.cat" stop="20261205090156 +0100">
-    <title>Quèquicom</title>
-    <sub-title>La història de l'e-coli i altres bacteris</sub-title>
-    <desc>Els bacteris són necessaris per a la vida, sense ells no es podria viure al planeta, ni els humans es podrien plantejar viatjar a Mart. A partir d'aquest principi general, cal dir que l''Escherichia coli' és un dels bacteris que els humans tenim en el tub digestiu i és perfectament inocu. Tanmateix, hi ha altres soques d'aquest bacteri pròpies d'alguns animals que poden ser patògenes per a nosaltres i causar des de diarrees lleus fins a la mort.</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261205173858 +0100" channel="c33.cat" stop="20261205180449 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>- El Sakurajima. Viure sota la cendra</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261205090156 +0100" channel="c33.cat" stop="20261205094857 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La clau</sub-title>
-    <desc>Hi ha una associació o un sindicat d'afectats per haver-se gastat més de 50?&amp;euro; en serrallers per deixar-se les claus a dins de casa? També hi ha la versió prèmium: els que es deixen la clau posada per dins. Avui dediquem el capítol a la clau. Parlem amb la Maria Jesús Puerta, enginyera de mines i guanyadora d'un concurs de la NASA. El premi era d'un milió de dòlars. Què en deu haver fet? I sortim a passejar en Nus per l'expedició del vaixell Endurance, el 1914, al port de Londres. </desc>
-    <category>ALTRES</category>
+  <programme start="20261205180449 +0100" channel="c33.cat" stop="20261205183035 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>- L'Unzen. Homes contra un gegant</sub-title>
+    <desc>Sense Descripció</desc>
+  </programme>
+  <channel id="oca2.cat">
+    <display-name>OCA2</display-name>
+  </channel>
+  <programme start="20261205180131 +0100" channel="oca2.cat" stop="20261205201126 +0100">
+    <title>E3D</title>
+    <sub-title>- Pàdel FIP Tarragona / 2a semifinal masculina</sub-title>
+    <desc>El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
 </tv>
