@@ -3,41 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261205173623 +0100" channel="tv3uhd.cat" stop="20261205192204 +0100">
-    <title>Tarda de cine</title>
-    <sub-title>- La gran escapada</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261205221114 +0100" channel="tv3uhd.cat" stop="20261206001321 +0100">
+    <title>Col·lapse</title>
+    <desc>L'actiu Rosa Boladeras ens visita per primera vegada per parlar de la seva nova estrena teatral. Amb ella repassarem també la seva trajectòria a TV3 i alguns episodis de la seva vida, com l'etapa de regidora a l'Ajuntament de Terrassa o el periple per localitzar al seu germà biològic.Rebem la família Vílchez Escobedo per explicar-nos de forma testimonial la malaltia degenerativa heredirària que tots tenen, i com hi conviuen. Un cas que aquesta nova edició de La Marató de TV3 també contemplarà.L'actor José Sacristán ens rep, amb 87 anys, al Teatre Romea de Barcelona per parlar de tota una vida dedicada a la seva gran passió, el teatre.La taula d'actualitat està centrada a analitzar com, després d'una setmana dels resultats electorals, els partits polítics més votats, el PP i Vox, pactaran, si està previst formar govern i quines carteres es repartiran. Ho farem amb Marc Guinjoan, professor de Ciència Política de la UAB; Maiol Roger, subdirector d'El Matí de Catalunya Ràdio; Laura Aznar, periodista i sociòloga, i la nostra col·laboradora, la periodista Ana Boadas.Anna Callis afronta un nou repte, aprendre a fer grafitis urbans. I, com sempre, Albert Montagut, Sergi Pàmies i l'anàlisi de dades impactants amb el professor Frederic Vincent. </desc>
+    <category>TALK-SHOW</category>
   </programme>
-  <programme start="20261205192204 +0100" channel="tv3uhd.cat" stop="20261205201033 +0100">
-    <title>Tàndem</title>
-    <sub-title>Últim vol</sub-title>
-    <desc>Quan el propietari d'un aeròdrom apareix assassinat, la comandanta Soler i el seu equip investiguen un entorn ple de tensions, negocis en crisi i conflictes familiars. A mesura que surten a la llum un planador desaparegut, el sabotatge d'unes vinyes i un invent revolucionari, el cas pren un gir inesperat. Mentrestant, la tinenta Zaïdi mou discretament els fils perquè el Paul demani el trasllat a Lilla, però les seves maniobres no passen desapercebudes.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261206001321 +0100" channel="tv3uhd.cat" stop="20261206003419 +0100">
+    <title>Marcians</title>
+    <sub-title>Rejovenir uns joves: La Ludwig Band</sub-title>
+    <desc>El quart àlbum de La Ludwig Band, 'Pel barri es comenta', ha suposat un gran salt de popularitat per a la banda. Com ho han aconseguit?Un dels elements que hi han contribuït ha sigut treballar amb una directora artística, Jana Jubert. Ella és qui hi ha darrere dels set videoclips que van gravar i publicar per acompanyar el llançament del disc. Un d'ells, a més, incloïa el 'trend viral' en què es va convertir la cançó 'Xavier, el tècnic de so'.Actualment, la banda està immersa en una gira per teatres del país que inclou, per exemple, tres nits amb les entrades exhaurides al Teatre Lliure de Montjuïc. És una de les activitats amb què el teatre barceloní celebra el seu 50è aniversari.Les actuacions les dirigeix escènicament Berta Prieto, dramaturga, directora, actriu i una de les ments més inquietes i provocadores de l'escena actual. L'escenografia la signa la mateixa Jana Jubert juntament amb Joan Griset i Cecília Ruiz, amb qui Jubert també signa el vestuari del 'segon millor grup d'Espolla'. En aquest reportatge ens colem als assajos d'aquesta nova gira plena d'intimitat i desentrellem les estratègies de la direcció artística que han rejovenit un grup que practiquen el rock de tota la vida i toquen guitarres enmig del tsunami de la música urbana actual.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261205175402 +0100" channel="tvi.cat" stop="20261205182352 +0100">
-    <title>Jet lag</title>
-    <sub-title>EN DESTRUCCIÓ</sub-title>
-    <desc>La Mariona, aprofitant que l'Esther i l'ANdreu s'han comprat una camera de vídeo, decideix gravar un curtmetratge trencador amb el qual vol passar a la posteritat. Per altra banda, la Carla i la Sílvia estan enganxades a un programa de televisió però no ho volen acceptar, i la Diana, per trencar aquesta rutina televisiva compra un Trivial. Però sembla que en un primer moment, aquest canvi no convenç.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261205221114 +0100" channel="tvi.cat" stop="20261206001921 +0100">
+    <title>Col·lapse</title>
+    <desc>L'actiu Rosa Boladeras ens visita per primera vegada per parlar de la seva nova estrena teatral. Amb ella repassarem també la seva trajectòria a TV3 i alguns episodis de la seva vida, com l'etapa de regidora a l'Ajuntament de Terrassa o el periple per localitzar al seu germà biològic.Rebem la família Vílchez Escobedo per explicar-nos de forma testimonial la malaltia degenerativa heredirària que tots tenen, i com hi conviuen. Un cas que aquesta nova edició de La Marató de TV3 també contemplarà.L'actor José Sacristán ens rep, amb 87 anys, al Teatre Romea de Barcelona per parlar de tota una vida dedicada a la seva gran passió, el teatre.La taula d'actualitat està centrada a analitzar com, després d'una setmana dels resultats electorals, els partits polítics més votats, el PP i Vox, pactaran, si està previst formar govern i quines carteres es repartiran. Ho farem amb Marc Guinjoan, professor de Ciència Política de la UAB; Maiol Roger, subdirector d'El Matí de Catalunya Ràdio; Laura Aznar, periodista i sociòloga, i la nostra col·laboradora, la periodista Ana Boadas.Anna Callis afronta un nou repte, aprendre a fer grafitis urbans. I, com sempre, Albert Montagut, Sergi Pàmies i l'anàlisi de dades impactants amb el professor Frederic Vincent. </desc>
+    <category>TALK-SHOW</category>
   </programme>
-  <programme start="20261205182352 +0100" channel="tvi.cat" stop="20261205191810 +0100">
-    <title>Sota terra</title>
-    <sub-title>Dinosaures als Pirineus</sub-title>
-    <desc>Com es van extingir els dinosaures fa 65 milions d'anys?El Prepirineu lleidatà és ric en restes de dinosaures El jaciment d'Isona i Conca Dellà és un jaciment de referència a Europa. Buscarem nius de dinosaures, ous, petjades i ossos fossilitzats. I tot, per intentar descobrir proves de com es van extingir. A més de saber com eren els dinosaures que van viure a Catalunya, com s'alimentaven, com es reproduïen... i com era el nostre territori en el moment de l'extinció... Per això treballem en tres nivells geològics diferents que abasten els darrers cinc milions d'anys abans de l'extinció, l'objectiu és comprovar la diversitat d'espècies fins al darrer moment de la seva existència.En els tres dies d'excavació en terres lleidatanes, a més de descobrir petjades i ous, localitzem i excavem el que seran les restes òssies més importants que s'han trobat mai a Catalunya.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261206001921 +0100" channel="tvi.cat" stop="20261206004019 +0100">
+    <title>Marcians</title>
+    <sub-title>Rejovenir uns joves: La Ludwig Band</sub-title>
+    <desc>El quart àlbum de La Ludwig Band, 'Pel barri es comenta', ha suposat un gran salt de popularitat per a la banda. Com ho han aconseguit?Un dels elements que hi han contribuït ha sigut treballar amb una directora artística, Jana Jubert. Ella és qui hi ha darrere dels set videoclips que van gravar i publicar per acompanyar el llançament del disc. Un d'ells, a més, incloïa el 'trend viral' en què es va convertir la cançó 'Xavier, el tècnic de so'.Actualment, la banda està immersa en una gira per teatres del país que inclou, per exemple, tres nits amb les entrades exhaurides al Teatre Lliure de Montjuïc. És una de les activitats amb què el teatre barceloní celebra el seu 50è aniversari.Les actuacions les dirigeix escènicament Berta Prieto, dramaturga, directora, actriu i una de les ments més inquietes i provocadores de l'escena actual. L'escenografia la signa la mateixa Jana Jubert juntament amb Joan Griset i Cecília Ruiz, amb qui Jubert també signa el vestuari del 'segon millor grup d'Espolla'. En aquest reportatge ens colem als assajos d'aquesta nova gira plena d'intimitat i desentrellem les estratègies de la direcció artística que han rejovenit un grup que practiquen el rock de tota la vida i toquen guitarres enmig del tsunami de la música urbana actual.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261205163000 +0100" channel="324.cat" stop="20261205183000 +0100">
+  <programme start="20261205230000 +0100" channel="324.cat" stop="20261206003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261205183000 +0100" channel="324.cat" stop="20261205200000 +0100">
+  <programme start="20261206003000 +0100" channel="324.cat" stop="20261206010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -45,53 +44,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261205175600 +0100" channel="esport3.cat" stop="20261205184111 +0100">
-    <title>Handbol</title>
-    <sub-title>Barça-Atlètic Valladolid / Lliga Asobal / J12</sub-title>
-    <desc>Els blaugranes, líders amb 11 victòries en 11 partits, reben la visita del 3r classificat al Palau Blaugrana.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261205230323 +0100" channel="esport3.cat" stop="20261206004015 +0100">
+    <title>Gol a gol</title>
+    <sub-title>Post Barça-Celta / J15</sub-title>
+    <desc>'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <category>MAGAZINE</category>
   </programme>
-  <programme start="20261205184111 +0100" channel="esport3.cat" stop="20261205184927 +0100">
-    <title>Esport Club Cap de Setmana</title>
-    <sub-title>Esport Club</sub-title>
-    <desc>Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
+  <programme start="20261206004015 +0100" channel="esport3.cat" stop="20261206005855 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261205180133 +0100" channel="sx3.cat" stop="20261205182440 +0100">
-    <title>Capità Tsubasa. Campions</title>
-    <sub-title>La determinació de tots</sub-title>
-    <desc>A deu minuts del final, el Tsubasa pateix pel marcatge exhaustiu del Soda, però una gran jugada del Takasugi permet que el Nankatsu empati. Llavors, el Soda decideix jugar-s'ho tot i anuncia que el seu Xut Navalla és de doble tall.</desc>
+  <programme start="20261206001011 +0100" channel="sx3.cat" stop="20261206002030 +0100">
+    <title>La gateta Arc iris papallona unicorn</title>
+    <sub-title>Bon Mitnadal (2ªpart)</sub-title>
+    <desc>La Felicity intenta fer bé la feina que li ha encomanat el Pare Osset, però el Rudy i el Kraken no l'hi posen gens fàcil: l'un es vol convertir en el Pare Osset per quedar-se tots els regals, i l'altre vol eliminar per sempre el Mitnadal.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261205182440 +0100" channel="sx3.cat" stop="20261205183120 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Posa't en forma amb en Shaun</sub-title>
-    <desc>La Shirley, l'ovella, cada dia està més grassoneta. Ella és golafre de mena i, és clar, tant menjar i sense bellugar-se en tot el dia, aviat no podrà ni seguir el ramat. Potser hauria de mirar d'aprimar-se una mica. I en Shaun té la solució! Toca fer molt exercici per posar-se en forma. Vinga, que comencen les classes...</desc>
+  <programme start="20261206002030 +0100" channel="sx3.cat" stop="20261206003048 +0100">
+    <title>La gateta Arc iris papallona unicorn</title>
+    <sub-title>El monstre d'ulls verds</sub-title>
+    <desc>La Felicity i el Miguel celebren l'aniversari de la seva amistat amb una excursió i el Miguel hi convida una nova amiga: una petita esquirol molt tímida. De seguida, però, la Felicity comença a sospitar que l'animaló no és tan inofensiu com sembla.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261205173858 +0100" channel="c33.cat" stop="20261205180449 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>- El Sakurajima. Viure sota la cendra</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261205235558 +0100" channel="c33.cat" stop="20261206012451 +0100">
+    <title>60 minuts</title>
+    <sub-title>Mr. Nobody contra Putin</sub-title>
+    <desc>Paixa Talankin és mestre i càmera a l'Escola d'Educació Primària Karabaix número 1, de Karabaix, una ciutat de la zona dels Urals, a Rússia. A partir de la invasió d'Ucraïna per part de Rússia, comencen a arribar a l'escola noves directrius pel que fa a l'educació dels alumnes. L'adoctrinament i la militarització a què se sotmet la canalla empenyen el Paixa a gravar-ho tot amb la idea de denunciar la situació.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261205180449 +0100" channel="c33.cat" stop="20261205183035 +0100">
+  <programme start="20261206012451 +0100" channel="c33.cat" stop="20261206015028 +0100">
     <title>Volcans i homes</title>
-    <sub-title>- L'Unzen. Homes contra un gegant</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="oca2.cat">
-    <display-name>OCA2</display-name>
-  </channel>
-  <programme start="20261205180131 +0100" channel="oca2.cat" stop="20261205201126 +0100">
-    <title>E3D</title>
-    <sub-title>- Pàdel FIP Tarragona / 2a semifinal masculina</sub-title>
-    <desc>El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+    <sub-title>Els Nevados de Chillán. Pistes d'esquí sobre el volcà</sub-title>
+    <desc>A Xile hi ha un centenar llarg de volcans actius, però els xilens no sempre tenen consciència del perill que comporten aquestes muntanyes de foc. Malgrat aquest perill, d'ençà dels anys cinquanta hi ha una estació d'esquí a poquíssims quilòmetres d'un cràter actiu.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
