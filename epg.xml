@@ -3,13 +3,12 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261205002533 +0100" channel="tv3uhd.cat" stop="20261205015310 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>Una herència fumuda</sub-title>
-    <desc>UNA HERÈNCIA FUMUDA 'Ride the Eagle'Direcció: Trent O'DonnellGuió: Jake Johnson, Trent O'DonnellProducció: DECALAny: 2021Durada: 88País: Estats UnitsMúsica: Jeff CardoniFotografia: Judd OvertonIntèrprets: Jake Johnson, D'Arcy Carden, J.K. Simmons, Susan Sarandon, Eric Edelstein, Cleo King, Luis Fernandez-Gil, Billy BungerothQuan la mare de Leif, Honey, mor, li deixa una 'herència condicional'. Ell ha de completar la seva elaborada llista de coses per fer abans d'aconseguir la seva cabana a Yosemite. Leif s'endinsa en el món salvatge de la Honey com la mare que mai no va conèixer i intenta esmenar-se des de més enllà de la tomba.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261205070000 +0100" channel="tv3uhd.cat" stop="20261205100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261205015310 +0100" channel="tv3uhd.cat" stop="20261205040000 +0100">
+  <programme start="20261205100000 +0100" channel="tv3uhd.cat" stop="20261205115634 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -17,24 +16,25 @@
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261205002533 +0100" channel="tvi.cat" stop="20261205015309 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>- Una herència fumuda</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <programme start="20261205015309 +0100" channel="tvi.cat" stop="20261205040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261205010000 +0100" channel="324.cat" stop="20261205060000 +0100">
+  <programme start="20261205070000 +0100" channel="tvi.cat" stop="20261205100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261205060000 +0100" channel="324.cat" stop="20261205070000 +0100">
+  <programme start="20261205100000 +0100" channel="tvi.cat" stop="20261205115634 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261205070000 +0100" channel="324.cat" stop="20261205100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261205100000 +0100" channel="324.cat" stop="20261205120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,45 +42,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261205004621 +0100" channel="esport3.cat" stop="20261205021742 +0100">
-    <title>Onze</title>
-    <sub-title>Prèvia del Barça-Celta; resum de l'Alabès-Espanyol, Delmàs, Fàbregas i Nin</sub-title>
-    <desc>Fem tertúlia amb Anaïs Martí, Carme Lluveras, Albert Rogé i Juvenal Edjogo. Analitzem la prèvia del Barça-Celta de dissabte i repassem els partits que el Barça haurà d'afrontar sense Lamine Yamal. Jordi Gil ens porta el resum de l'Alabès-Espanyol. Àlex Delmàs ens porta la clau del Barça-Celta, Joan Fàbregas ens parla de José Maria Sánchez Martínez i acabem amb Les Golfes d'Òscar Nin.</desc>
-    <category>MAGAZINE</category>
-  </programme>
-  <programme start="20261205021742 +0100" channel="esport3.cat" stop="20261205023152 +0100">
+  <programme start="20261205085407 +0100" channel="esport3.cat" stop="20261205090712 +0100">
     <title>3CatInfo Esports</title>
     <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
+  <programme start="20261205090712 +0100" channel="esport3.cat" stop="20261205091712 +0100">
+    <title>Pitch&amp;Cat</title>
+    <sub-title>El pitch&amp;putt català s'uneix en favor de La Marató</sub-title>
+    <desc>Visitem el Pitch &amp; Putt Franciac, un dels camps catalans que han acollit el torneig solidari en benefici de La Marató de 3Cat. A més, descobrirem, a través del testimoni de diversos jugadors i jugadores, què els aporta la pràctica del pitch&amp;putt en el seu dia a dia.</desc>
+    <category>REPORTATGES</category>
+  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261205010447 +0100" channel="sx3.cat" stop="20261205012424 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Intercanvi de Pokémon sota terra!</sub-title>
-    <desc>L'Ash i el Goh són a Ciutat Faiança, i estan decebuts perquè el rumor sobre un Pokémon nou al final ha resultat que era una broma. Juntament amb la Chloe, comencen a menjar galetes, però l'hora de berenar s'acaba de cop quan el Grookey i l'Eeve salten dins d'un forat enorme! Els nostres herois entren a buscar-los i el Team Rocket els segueix, però no triguen gaire a separar-se en grups diferents. Quan el Mewoth s'adona que la Chloe és molt agradable, decideix que vol que el capturi ella! Al final, tots es retroben i aconsegueixen sortir a l'exterior. S'hi afegeix un Durant, que accepta afegir-se a l'equip del Goh. Tot i que el Meowth no ha aconseguit el que volia, recorda amb afecte la bondat de la Chloe.</desc>
+  <programme start="20261205085855 +0100" channel="sx3.cat" stop="20261205090928 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla salva la desfilada</sub-title>
+    <desc>Abans de la desfilada del Dia de Badia Aventures, l'Alex posa massa globus a la carrossa de la Katie, que surt desfilant, però cap al cel!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261205012424 +0100" channel="sx3.cat" stop="20261205014531 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Antibug</sub-title>
-    <desc>Després d'haver salvat la Sabrina, que s'havia convertit en la Invisible, Ladybug tracta la Chloé de mentidera, una crítica que la filla de l'alcalde encaixa molt malament. L'Esfinx aprofita el disgust i la ràbia de la Chloé per akumatizar-la i convertir-la en l'Antibug. Ladybug s'haurà d'enfrontar a una adversària que té els mateixos poders que ella. Se'n sortirà?</desc>
+  <programme start="20261205090928 +0100" channel="sx3.cat" stop="20261205092001 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla salva la campana de busseig</sub-title>
+    <desc>Els Turbot han baixat al fons del mar, però se'ls encalla la campana de busseig! La Patrulla Peluda haurà d'anar a rescatar-los!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261205010324 +0100" channel="c33.cat" stop="20261205015451 +0100">
-    <title>Viure amb els volcans</title>
-    <sub-title>Volcans destructius</sub-title>
-    <desc>Fa milions d'anys que esventren la terra, abrasen els continents, cobreixen regions senceres sota una catifa de cendra mortal, i nosaltres som al mig. Els últims segles, els volcans han causat prop de 300.000 morts a tot el món. Tot i així, 500 milions d'homes i dones desafien aquests monstres de foc cada dia. En aquest episodi, coneixerem els efectes més devastadors dels volcans i com els afronten els que hi conviuen.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261205083027 +0100" channel="c33.cat" stop="20261205090156 +0100">
+    <title>Quèquicom</title>
+    <sub-title>La història de l'e-coli i altres bacteris</sub-title>
+    <desc>Els bacteris són necessaris per a la vida, sense ells no es podria viure al planeta, ni els humans es podrien plantejar viatjar a Mart. A partir d'aquest principi general, cal dir que l''Escherichia coli' és un dels bacteris que els humans tenim en el tub digestiu i és perfectament inocu. Tanmateix, hi ha altres soques d'aquest bacteri pròpies d'alguns animals que poden ser patògenes per a nosaltres i causar des de diarrees lleus fins a la mort.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
-  <programme start="20261205015451 +0100" channel="c33.cat" stop="20261205024638 +0100">
-    <title>Viure amb els volcans</title>
-    <sub-title>Els guardians dels volcans</sub-title>
-    <desc>Els volcans són una força de la natura. El seu poder indomable es desferma al nostre planeta des de fa milions d'anys, i amenaça cinc-cents milions de persones a tot el món. Davant d'aquest perill, un grup d'homes i dones apassionats s'han proposat la missió de comprendre i protegir. Són els guardians dels volcans, persones que, en col·laboració amb els científics, miren d'entendre aquests gegants de foc i preveure'n el comportament.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261205090156 +0100" channel="c33.cat" stop="20261205094857 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La clau</sub-title>
+    <desc>Hi ha una associació o un sindicat d'afectats per haver-se gastat més de 50?&amp;euro; en serrallers per deixar-se les claus a dins de casa? També hi ha la versió prèmium: els que es deixen la clau posada per dins. Avui dediquem el capítol a la clau. Parlem amb la Maria Jesús Puerta, enginyera de mines i guanyadora d'un concurs de la NASA. El premi era d'un milió de dòlars. Què en deu haver fet? I sortim a passejar en Nus per l'expedició del vaixell Endurance, el 1914, al port de Londres. </desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
