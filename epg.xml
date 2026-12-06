@@ -3,87 +3,93 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261206040000 +0100" channel="tv3uhd.cat" stop="20261206050000 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Ivan Kovacevic 5 Spots</sub-title>
-    <desc>El contrabaixísta serbi és un dels músics més treballadors dins l'escena del blues a Catalunya. Després d'onze anys a casa nostra, es presenta per primera vegada amb una formació sota el seu nom. Ho fa acompanyat d'uns músics de primera línia: David Pastor a la trompeta, Toni Solà al saxo, Bernat Font al piano i Roger Gutierrez a la bateria.</desc>
-    <category>ALTRES</category>
+  <programme start="20261206114451 +0100" channel="tv3uhd.cat" stop="20261206141627 +0100">
+    <title>Bàsquet</title>
+    <sub-title>FIATC Girona-Barça / Lliga / J10</sub-title>
+    <desc>Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261206050000 +0100" channel="tv3uhd.cat" stop="20261206060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Gorka Benitez</sub-title>
-    <desc>Ha estat premiat diverses vegades per l'Associació de Músics de Jazz i Música Moderna com a millor saxofonista, millor disc i millor grup.</desc>
-    <category>JAZZ</category>
+  <programme start="20261206141627 +0100" channel="tv3uhd.cat" stop="20261206143000 +0100">
+    <title>Zona zàping</title>
+    <desc>El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261206040000 +0100" channel="tvi.cat" stop="20261206050000 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>- Ivan Kovacevic 5 Spots</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <programme start="20261206050000 +0100" channel="tvi.cat" stop="20261206060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>- Gorka Benitez</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261206010000 +0100" channel="324.cat" stop="20261206060000 +0100">
+  <programme start="20261206120000 +0100" channel="tvi.cat" stop="20261206142952 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261206060000 +0100" channel="324.cat" stop="20261206070000 +0100">
+  <programme start="20261206142952 +0100" channel="tvi.cat" stop="20261206154216 +0100">
+    <title>Telenotícies migdia</title>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261206120000 +0100" channel="324.cat" stop="20261206143000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261206143000 +0100" channel="324.cat" stop="20261206163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261206044651 +0100" channel="esport3.cat" stop="20261206051128 +0100">
-    <title>E3</title>
-    <sub-title>Monster Jam / East Rutherford / 10</sub-title>
-    <desc>La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. </desc>
-    <category>REPORTATGES</category>
+  <programme start="20261206140055 +0100" channel="esport3.cat" stop="20261206164121 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel FIP Tarragona / Final masculina</sub-title>
+    <desc>Final masculina de l'últim torneig CUPRA FIP Tour 2026 que organitza la Federació Internacional de Pàdel. </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261206051128 +0100" channel="esport3.cat" stop="20261206053618 +0100">
-    <title>E3</title>
-    <sub-title>Monster Jam / Los Angeles / 11</sub-title>
-    <desc>La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. </desc>
-    <category>REPORTATGES</category>
+  <programme start="20261206164121 +0100" channel="esport3.cat" stop="20261206165349 +0100">
+    <title>Temps de neu</title>
+    <sub-title>El Temps de Neu canvia de pista</sub-title>
+    <desc>Estrenem el nou Temps de Neu amb els millors moments de la festa de presentació al Nalüa Beach Club de Viladecans i les primeres cares de l'equip de col·laboradors.Ens preguntem quin hivern ens espera al Pirineu i repassem les primeres pistes que ens dona la meteorologia.La Mireia Massagué canvia la neu per la sorra i prova el sandboard a les dunes del Marroc.En Gerard Daffi desmunta tres mites sobre les botes d'esquí i la Núria Pau ens proposa un primer entrenament per preparar les cames.Tanquem el programa amb en Ferriol Llibre i les seves baixades per la neu seca de les muntanyes de Xile.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261206045720 +0100" channel="sx3.cat" stop="20261206050320 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Investigació a la granja</sub-title>
-    <desc>L'empipador xiulet del Bitzer està posant les nervis de punta als residents de la granja. Però quan desapareix, el 'detectiu Shaun' sospita que ha sigut un robatori. Per tant decideix perseguir el culpable, però durant la investigació no para de trobar pistes falses que no el porten enlloc.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261206133927 +0100" channel="sx3.cat" stop="20261206141021 +0100">
+    <title>Manduka</title>
+    <sub-title>50 Raviolis. Carla Laubaló i Gemma Pérez</sub-title>
+    <desc>El 'Manduka' arriba al seu capítol número 50. I per celebrar-ho, la Paula ha volgut tornar a portar una de les convidades amb qui va riure més en la primera temporada, la Carla Laubaló. I la Carla no vindrà sola, ho farà acompanyada de la seva bona amiga Gemma Pérez. Les dues juntes fan uns vídeos plens de rialles i moltes bogeries, i de ben segur que a la cuina del 'Manduka' passarà el mateix. El programa número 50 serà una bona excusa per recordar els moments més divertits, bojos, desastrosos i mítics de tots els programes anteriors. I la recepta que es plantegen fer també és una bogeria: 50 raviolis!!! Ho aconseguiran o posaran la cuina cap per avall???</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261206050320 +0100" channel="sx3.cat" stop="20261206050920 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Noves de trinca</sub-title>
-    <desc>El granger rep la gran novetat de la moda d'aquesta temporada. Un parell de sabatilles esportives de disseny. Mirar que no s'embrutin mentre fa les tasques normals de la granja es converteix en tot un repte. Per sort el Bitzer fa tot el que pot perquè estiguin sempre immaculades.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261206141021 +0100" channel="sx3.cat" stop="20261206143801 +0100">
+    <title>Manduka</title>
+    <sub-title>Berta Aroca. Una pasta de mestre</sub-title>
+    <desc>Avui ens visita la Berta Aroca, que, com diu la Paula, és una divertida influencer que es riu de tot. I, com que un dels seus punts forts a les xarxes és imitar els mestres, i la recepta és una pasta molt completa, l'ha titulat 'una pasta de mestre'! Per fer-la, només faran servir una cassola i l'atapeiran amb moltes verdures, els ingredients que la Berta no suporta. Una convidada divertida, però espantadissa, que s'haurà d'enfrontar als bitxos i als ingredients secrets mentre la Paula la saboteja i es fa un fart de riure.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261206043638 +0100" channel="c33.cat" stop="20261206052246 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 12</sub-title>
-    <desc>Us deixem un resum dels capítols d'aquesta setmana. Hem parlat de coses tan nostrades com la rajola catalana; nostàlgiques com saludar un cotxe amb matrícula de prop de casa; consells pràctics sobre la canya de pescar; o un lloc on tots som ben iguals: el vàter. Aquests dies ens han vingut a veure Iván Morales, dos experts en vexil·lologia, el grup Roba Estesa i Sandra Ànima, una facialista emocional. Recupereu els millors moments de la setmana!</desc>
-    <category>ALTRES</category>
+  <programme start="20261206134008 +0100" channel="c33.cat" stop="20261206141005 +0100">
+    <title>Quèquicom</title>
+    <sub-title>Energia nuclear</sub-title>
+    <desc>Emissió d'un capítol dedicat a explicar i aclarir els conceptes bàsics sobre l'energia nuclear. Coincidint amb el 25è aniversari de la catàstrofe de Txernòbil i en plena crisi de Fukusima, el programa científic del 33, que a partir d'ara presentarà Jaume Vilalta, explicarà què és la radioactivitat i els esforços tecnològics per intentar controlar-la, a través de diversos reportatges i amb el títol genèric 'Energia nuclear'.La reportera Samantha Vall i el geòleg de la UB Manel Viladevall detecten a la serra de Collserola uns índexs de radioactivitat natural 70 vegades superior als de Barcelona. Troben urani a tocar de l'església de Santa Creu d'Olorda. Els nivells són tan alts que el geòleg aconsella a la reportera que no toqui cap pedra i que, si ho fa, es renti acuradament les mans. Si s'empassés polsim d'urani, la Samantha es podria contaminar, però, si s'exposa a les emissions de rajos gamma, queda irradiada. Jaume Vilalta, a plató, compara el material radioactiu amb pistoles carregades i les radiacions amb les bales. '¿Què mata, la pistola o les bales? Les bales, i perquè et facin mal de debò has de rebre una dosi de radiació prou alta. La radiació que no et toca de ple no t'afecta, com les bales. Cada any, les persones rebem de manera natural de l'atmosfera i de l'interior de la terra un nivell de radioactivitat equivalent a 125 radiografies. Això no té cap efecte i no fa cap mal.' Tot és una qüestió de dosi. En un vol Barcelona-Nova York podem rebre l'equivalent a 4 radiografies. En canvi, ingerir partícules contaminades és més perillós. Vilalta ho compara amb empassar-se pistoles carregades que no sabem quan es dispararan. Això és la contaminació radioactiva. A més partícules respirades o ingerides, més possibilitat de patir danys irreversibles. A partir de 5.000 radiografies es presenten vòmits i a un nivell equivalent a 200.000 radiografies la mort és inevitable.Samantha Vall visita l'Institut Oncològic de Catalunya per saber com </desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
-  <programme start="20261206052246 +0100" channel="c33.cat" stop="20261206053035 +0100">
-    <title>Gran!</title>
-    <sub-title>Mad Max</sub-title>
-    <desc>Quan no hi ha futur ni lloc per l'esperança, l'únic que queda és la carretera sense fi i el rugir dels motors. Cordeu-vos els cinturons, perquè arrenca un viatge a velocitat màxima cap a les antípodes més salvatges, amb un clàssic modern del cine: 'Mad Max', de George Miller.</desc>
-    <category>ALTRES</category>
+  <programme start="20261206141005 +0100" channel="c33.cat" stop="20261206143740 +0100">
+    <title>Quèquicom</title>
+    <sub-title>Esquerrans, el món al revés?</sub-title>
+    <desc>És veritat que els esquerrans tenen un do per a les arts, els esports i les matemàtiques? Com funciona el seu cervell? Quèquicom respon a aquestes i altres preguntes amb les proves que li fan a la reportera d''Els Matins' de TV3, Marta Casagolda, que és esquerrana.El cervell està dividit en dos hemisferis. La lateralitat és conseqüència de la distribució de funcions que s'estableix entre els dos hemisferis cerebrals. En els dretans, les neurones destinades al llenguatge oral acostumen a estar en l'hemisferi de l'esquerra, però en els esquerrans poden estar en diferents llocs.En el cas que a un esquerrà l'hagin d'operar del cervell és imprescindible saber des de quina àrea precisa controla la parla. Sobre aquesta hipòtesi, un equip d'investigadors de la CRC, Corporació Sanitària, sotmet Marta Casagolda a una ressonància magnètica funcional. A més, el Dr. Josep Espadaler, cap de neurologia del Parc de Salut Mar, li fa una estimulació magnètica transcranial. Es tracta d'excitar elèctricament el seu cervell, sense tocar-lo, de manera que es trobi sense marge d'error la zona de la parla. La Marta queda durant uns segons muda. Ja tenen localitzades les neurones que no haurien de tocar en cas que hagués d'entrar a quiròfan per no deixar-la sense parla. Ara, els neurocirurgians operen sempre els esquerrans tenint un mapa exacte de l'organització del seu cervell.Només els humans som dretans o esquerrans? No. 'Quèquicom' visita la Fundació Mona de Riudellots de la Selva on han estudiat quina mà prefereixen els ximpanzès en la motricitat precisa. I han vist que són iguals que els humans, hi ha un 10% d'esquerrans i el 90% són dretans. És un estudi pioner que han comparat amb ximpanzés salvatges al Congo i n'han extret les mateixes conclusions.El Dr. Joan Déus, de CRC Corporació Sanitària, assegura que l'important és definir la lateralitat. Als 6 anys hauria d'estar adquidida del tot, perquè és el moment que el nen comença a llegir i escriure. Si no </desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
+  </programme>
+  <channel id="oca1.cat">
+    <display-name>OCA1</display-name>
+  </channel>
+  <programme start="20261206114454 +0100" channel="oca1.cat" stop="20261206140606 +0100">
+    <title>Bàsquet</title>
+    <sub-title>- FIATC Girona-Barça / Lliga / J10</sub-title>
+    <desc>Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
 </tv>
