@@ -3,93 +3,86 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261206114451 +0100" channel="tv3uhd.cat" stop="20261206141627 +0100">
-    <title>Bàsquet</title>
-    <sub-title>FIATC Girona-Barça / Lliga / J10</sub-title>
-    <desc>Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261206220809 +0100" channel="tv3uhd.cat" stop="20261206225201 +0100">
+    <title>30 minuts</title>
+    <sub-title>Amnistia: punt final?</sub-title>
+    <desc>L'amnistia ha marcat la legislatura que ara s'ha acabat. La llei, pactada entre el PSOE i els partits independentistes, ha permès el retorn dels polítics exiliats, com l'expresident Carles Puigdemont, i aixecar la inhabilitació d'altres que van ser empresonats, com Oriol Junqueras. Enmig d'una forta controvèrsia política, l'amnistia serveix per tornar a posar el comptador a zero i esborrar els antecedents penals de molts dels protagonistes del procés sobiranista. 'És com un oblit, un esborrament del mateix Estat', explica el president d'Òmnium, Xavier Antich. Entre els beneficiats hi ha alts càrrecs del govern, membres dels CDR, manifestants i activistes que han vist condicionada la seva vida pels fets del 2017. També se n'han beneficiat policies encausats per l'1-O, tot i oposar-se a la llei. Segons Alerta Solidària, unes 480 persones han estat amnistiades. El reportatge del '30 minuts' ressegueix el camí d'aquesta iniciativa, que es va aprovar el 2024 però que no s'ha desencallat als tribunals fins dos anys després. El redactat deia que s'havia d'aplicar en un termini de dos mesos. De fet, aquest ha estat un dels elements principals de confrontació entre el govern de Pedro Sánchez i part de la judicatura. Entre els seus partidaris, a Barcelona i a Madrid, hi ha consens que aquest pas era necessari per treure dels tribunals qüestions que són polítiques. L'interrogant ara és com el tancament definitiu d'aquesta carpeta afectarà el debat sobre les relacions entre Catalunya i l'Estat. És un punt final?</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261206141627 +0100" channel="tv3uhd.cat" stop="20261206143000 +0100">
-    <title>Zona zàping</title>
-    <desc>El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
-    <category>ALTRES</category>
+  <programme start="20261206225201 +0100" channel="tv3uhd.cat" stop="20261207000932 +0100">
+    <title>Vèrtex</title>
+    <desc>Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
+    <category>ENTREVISTES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261206120000 +0100" channel="tvi.cat" stop="20261206142952 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261206220809 +0100" channel="tvi.cat" stop="20261206225201 +0100">
+    <title>30 minuts</title>
+    <sub-title>Amnistia: punt final?</sub-title>
+    <desc>L'amnistia ha marcat la legislatura que ara s'ha acabat. La llei, pactada entre el PSOE i els partits independentistes, ha permès el retorn dels polítics exiliats, com l'expresident Carles Puigdemont, i aixecar la inhabilitació d'altres que van ser empresonats, com Oriol Junqueras. Enmig d'una forta controvèrsia política, l'amnistia serveix per tornar a posar el comptador a zero i esborrar els antecedents penals de molts dels protagonistes del procés sobiranista. 'És com un oblit, un esborrament del mateix Estat', explica el president d'Òmnium, Xavier Antich. Entre els beneficiats hi ha alts càrrecs del govern, membres dels CDR, manifestants i activistes que han vist condicionada la seva vida pels fets del 2017. També se n'han beneficiat policies encausats per l'1-O, tot i oposar-se a la llei. Segons Alerta Solidària, unes 480 persones han estat amnistiades. El reportatge del '30 minuts' ressegueix el camí d'aquesta iniciativa, que es va aprovar el 2024 però que no s'ha desencallat als tribunals fins dos anys després. El redactat deia que s'havia d'aplicar en un termini de dos mesos. De fet, aquest ha estat un dels elements principals de confrontació entre el govern de Pedro Sánchez i part de la judicatura. Entre els seus partidaris, a Barcelona i a Madrid, hi ha consens que aquest pas era necessari per treure dels tribunals qüestions que són polítiques. L'interrogant ara és com el tancament definitiu d'aquesta carpeta afectarà el debat sobre les relacions entre Catalunya i l'Estat. És un punt final?</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261206142952 +0100" channel="tvi.cat" stop="20261206154216 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261206225201 +0100" channel="tvi.cat" stop="20261207000932 +0100">
+    <title>Vèrtex</title>
+    <desc>Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
+    <category>ENTREVISTES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261206120000 +0100" channel="324.cat" stop="20261206143000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261206210000 +0100" channel="324.cat" stop="20261206230000 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261206143000 +0100" channel="324.cat" stop="20261206163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261206230000 +0100" channel="324.cat" stop="20261207003000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261206140055 +0100" channel="esport3.cat" stop="20261206164121 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel FIP Tarragona / Final masculina</sub-title>
-    <desc>Final masculina de l'últim torneig CUPRA FIP Tour 2026 que organitza la Federació Internacional de Pàdel. </desc>
+  <programme start="20261206213218 +0100" channel="esport3.cat" stop="20261206222743 +0100">
+    <title>Futbol</title>
+    <sub-title>UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15</sub-title>
+    <desc>Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261206164121 +0100" channel="esport3.cat" stop="20261206165349 +0100">
-    <title>Temps de neu</title>
-    <sub-title>El Temps de Neu canvia de pista</sub-title>
-    <desc>Estrenem el nou Temps de Neu amb els millors moments de la festa de presentació al Nalüa Beach Club de Viladecans i les primeres cares de l'equip de col·laboradors.Ens preguntem quin hivern ens espera al Pirineu i repassem les primeres pistes que ens dona la meteorologia.La Mireia Massagué canvia la neu per la sorra i prova el sandboard a les dunes del Marroc.En Gerard Daffi desmunta tres mites sobre les botes d'esquí i la Núria Pau ens proposa un primer entrenament per preparar les cames.Tanquem el programa amb en Ferriol Llibre i les seves baixades per la neu seca de les muntanyes de Xile.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261206222743 +0100" channel="esport3.cat" stop="20261206230000 +0100">
+    <title>Zona zàping</title>
+    <sub-title>Adeu a Marc Màrquez</sub-title>
+    <desc>Marc Màrquez va córrer a València diumenge la seva última cursa de motos. El campió de Cervera s'ha retirat de la competició per sorpresa amb una gran commoció en el mon del motociclisme.Dan Peralbo i El Comboi acomiaden el programa amb 'Pel camí de la ronda' una versió de 'La casa de la bomba' dels barcelonins Brighton 64, un tema inclòs en el disc de La Marató de 3Cat.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261206133927 +0100" channel="sx3.cat" stop="20261206141021 +0100">
-    <title>Manduka</title>
-    <sub-title>50 Raviolis. Carla Laubaló i Gemma Pérez</sub-title>
-    <desc>El 'Manduka' arriba al seu capítol número 50. I per celebrar-ho, la Paula ha volgut tornar a portar una de les convidades amb qui va riure més en la primera temporada, la Carla Laubaló. I la Carla no vindrà sola, ho farà acompanyada de la seva bona amiga Gemma Pérez. Les dues juntes fan uns vídeos plens de rialles i moltes bogeries, i de ben segur que a la cuina del 'Manduka' passarà el mateix. El programa número 50 serà una bona excusa per recordar els moments més divertits, bojos, desastrosos i mítics de tots els programes anteriors. I la recepta que es plantegen fer també és una bogeria: 50 raviolis!!! Ho aconseguiran o posaran la cuina cap per avall???</desc>
-    <category>ALTRES</category>
+  <programme start="20261206221303 +0100" channel="sx3.cat" stop="20261206222333 +0100">
+    <title>Les filles del Dad</title>
+    <sub-title>Un Dad massa seriós</sub-title>
+    <desc>És el dia de les innocentades, i les noies n'estan fins al capdamunt de les bromes del Dad i comenten que voldrien tenir un pare normal. Però el Dad les sent i, ofès, decideix convertir-se en un pare seriós, la qual cosa resultarà força insuportable per a les germanes. Per aconseguir que el Dad s'adoni de com pot ser d'avorrida la vida, conviden a casa els seus avorridíssims veïns, els Lapraline.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261206141021 +0100" channel="sx3.cat" stop="20261206143801 +0100">
-    <title>Manduka</title>
-    <sub-title>Berta Aroca. Una pasta de mestre</sub-title>
-    <desc>Avui ens visita la Berta Aroca, que, com diu la Paula, és una divertida influencer que es riu de tot. I, com que un dels seus punts forts a les xarxes és imitar els mestres, i la recepta és una pasta molt completa, l'ha titulat 'una pasta de mestre'! Per fer-la, només faran servir una cassola i l'atapeiran amb moltes verdures, els ingredients que la Berta no suporta. Una convidada divertida, però espantadissa, que s'haurà d'enfrontar als bitxos i als ingredients secrets mentre la Paula la saboteja i es fa un fart de riure.</desc>
-    <category>ALTRES</category>
+  <programme start="20261206222333 +0100" channel="sx3.cat" stop="20261206223408 +0100">
+    <title>Les filles del Dad</title>
+    <sub-title>La cursa de cotxets</sub-title>
+    <desc>La Roxane s'enrabia quan el seu veí Jérôme presumeix de les virtuts de passejar els bessons corrent amb el cotxet per fer quedar malament el Dad, que tant per condició física com per estat del cotxet té un aspecte força lamentable. De seguida la Roxane mirarà de picar el seu pare per competir amb el veí en una cursa de cotxets, però al Dad li fa molta mandra qualsevol cosa que impliqui esforç físic.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261206134008 +0100" channel="c33.cat" stop="20261206141005 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Energia nuclear</sub-title>
-    <desc>Emissió d'un capítol dedicat a explicar i aclarir els conceptes bàsics sobre l'energia nuclear. Coincidint amb el 25è aniversari de la catàstrofe de Txernòbil i en plena crisi de Fukusima, el programa científic del 33, que a partir d'ara presentarà Jaume Vilalta, explicarà què és la radioactivitat i els esforços tecnològics per intentar controlar-la, a través de diversos reportatges i amb el títol genèric 'Energia nuclear'.La reportera Samantha Vall i el geòleg de la UB Manel Viladevall detecten a la serra de Collserola uns índexs de radioactivitat natural 70 vegades superior als de Barcelona. Troben urani a tocar de l'església de Santa Creu d'Olorda. Els nivells són tan alts que el geòleg aconsella a la reportera que no toqui cap pedra i que, si ho fa, es renti acuradament les mans. Si s'empassés polsim d'urani, la Samantha es podria contaminar, però, si s'exposa a les emissions de rajos gamma, queda irradiada. Jaume Vilalta, a plató, compara el material radioactiu amb pistoles carregades i les radiacions amb les bales. '¿Què mata, la pistola o les bales? Les bales, i perquè et facin mal de debò has de rebre una dosi de radiació prou alta. La radiació que no et toca de ple no t'afecta, com les bales. Cada any, les persones rebem de manera natural de l'atmosfera i de l'interior de la terra un nivell de radioactivitat equivalent a 125 radiografies. Això no té cap efecte i no fa cap mal.' Tot és una qüestió de dosi. En un vol Barcelona-Nova York podem rebre l'equivalent a 4 radiografies. En canvi, ingerir partícules contaminades és més perillós. Vilalta ho compara amb empassar-se pistoles carregades que no sabem quan es dispararan. Això és la contaminació radioactiva. A més partícules respirades o ingerides, més possibilitat de patir danys irreversibles. A partir de 5.000 radiografies es presenten vòmits i a un nivell equivalent a 200.000 radiografies la mort és inevitable.Samantha Vall visita l'Institut Oncològic de Catalunya per saber com </desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261206220417 +0100" channel="c33.cat" stop="20261206230240 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Viena</sub-title>
+    <desc>En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261206141005 +0100" channel="c33.cat" stop="20261206143740 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Esquerrans, el món al revés?</sub-title>
-    <desc>És veritat que els esquerrans tenen un do per a les arts, els esports i les matemàtiques? Com funciona el seu cervell? Quèquicom respon a aquestes i altres preguntes amb les proves que li fan a la reportera d''Els Matins' de TV3, Marta Casagolda, que és esquerrana.El cervell està dividit en dos hemisferis. La lateralitat és conseqüència de la distribució de funcions que s'estableix entre els dos hemisferis cerebrals. En els dretans, les neurones destinades al llenguatge oral acostumen a estar en l'hemisferi de l'esquerra, però en els esquerrans poden estar en diferents llocs.En el cas que a un esquerrà l'hagin d'operar del cervell és imprescindible saber des de quina àrea precisa controla la parla. Sobre aquesta hipòtesi, un equip d'investigadors de la CRC, Corporació Sanitària, sotmet Marta Casagolda a una ressonància magnètica funcional. A més, el Dr. Josep Espadaler, cap de neurologia del Parc de Salut Mar, li fa una estimulació magnètica transcranial. Es tracta d'excitar elèctricament el seu cervell, sense tocar-lo, de manera que es trobi sense marge d'error la zona de la parla. La Marta queda durant uns segons muda. Ja tenen localitzades les neurones que no haurien de tocar en cas que hagués d'entrar a quiròfan per no deixar-la sense parla. Ara, els neurocirurgians operen sempre els esquerrans tenint un mapa exacte de l'organització del seu cervell.Només els humans som dretans o esquerrans? No. 'Quèquicom' visita la Fundació Mona de Riudellots de la Selva on han estudiat quina mà prefereixen els ximpanzès en la motricitat precisa. I han vist que són iguals que els humans, hi ha un 10% d'esquerrans i el 90% són dretans. És un estudi pioner que han comparat amb ximpanzés salvatges al Congo i n'han extret les mateixes conclusions.El Dr. Joan Déus, de CRC Corporació Sanitària, assegura que l'important és definir la lateralitat. Als 6 anys hauria d'estar adquidida del tot, perquè és el moment que el nen comença a llegir i escriure. Si no </desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
-  </programme>
-  <channel id="oca1.cat">
-    <display-name>OCA1</display-name>
-  </channel>
-  <programme start="20261206114454 +0100" channel="oca1.cat" stop="20261206140606 +0100">
-    <title>Bàsquet</title>
-    <sub-title>- FIATC Girona-Barça / Lliga / J10</sub-title>
-    <desc>Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261206230240 +0100" channel="c33.cat" stop="20261207000126 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Copenhaguen</sub-title>
+    <desc>A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
