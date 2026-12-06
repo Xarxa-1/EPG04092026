@@ -3,40 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261205221114 +0100" channel="tv3uhd.cat" stop="20261206001321 +0100">
-    <title>Col·lapse</title>
-    <desc>L'actiu Rosa Boladeras ens visita per primera vegada per parlar de la seva nova estrena teatral. Amb ella repassarem també la seva trajectòria a TV3 i alguns episodis de la seva vida, com l'etapa de regidora a l'Ajuntament de Terrassa o el periple per localitzar al seu germà biològic.Rebem la família Vílchez Escobedo per explicar-nos de forma testimonial la malaltia degenerativa heredirària que tots tenen, i com hi conviuen. Un cas que aquesta nova edició de La Marató de TV3 també contemplarà.L'actor José Sacristán ens rep, amb 87 anys, al Teatre Romea de Barcelona per parlar de tota una vida dedicada a la seva gran passió, el teatre.La taula d'actualitat està centrada a analitzar com, després d'una setmana dels resultats electorals, els partits polítics més votats, el PP i Vox, pactaran, si està previst formar govern i quines carteres es repartiran. Ho farem amb Marc Guinjoan, professor de Ciència Política de la UAB; Maiol Roger, subdirector d'El Matí de Catalunya Ràdio; Laura Aznar, periodista i sociòloga, i la nostra col·laboradora, la periodista Ana Boadas.Anna Callis afronta un nou repte, aprendre a fer grafitis urbans. I, com sempre, Albert Montagut, Sergi Pàmies i l'anàlisi de dades impactants amb el professor Frederic Vincent. </desc>
-    <category>TALK-SHOW</category>
-  </programme>
-  <programme start="20261206001321 +0100" channel="tv3uhd.cat" stop="20261206003419 +0100">
-    <title>Marcians</title>
-    <sub-title>Rejovenir uns joves: La Ludwig Band</sub-title>
-    <desc>El quart àlbum de La Ludwig Band, 'Pel barri es comenta', ha suposat un gran salt de popularitat per a la banda. Com ho han aconseguit?Un dels elements que hi han contribuït ha sigut treballar amb una directora artística, Jana Jubert. Ella és qui hi ha darrere dels set videoclips que van gravar i publicar per acompanyar el llançament del disc. Un d'ells, a més, incloïa el 'trend viral' en què es va convertir la cançó 'Xavier, el tècnic de so'.Actualment, la banda està immersa en una gira per teatres del país que inclou, per exemple, tres nits amb les entrades exhaurides al Teatre Lliure de Montjuïc. És una de les activitats amb què el teatre barceloní celebra el seu 50è aniversari.Les actuacions les dirigeix escènicament Berta Prieto, dramaturga, directora, actriu i una de les ments més inquietes i provocadores de l'escena actual. L'escenografia la signa la mateixa Jana Jubert juntament amb Joan Griset i Cecília Ruiz, amb qui Jubert també signa el vestuari del 'segon millor grup d'Espolla'. En aquest reportatge ens colem als assajos d'aquesta nova gira plena d'intimitat i desentrellem les estratègies de la direcció artística que han rejovenit un grup que practiquen el rock de tota la vida i toquen guitarres enmig del tsunami de la música urbana actual.</desc>
+  <programme start="20261206040000 +0100" channel="tv3uhd.cat" stop="20261206050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Ivan Kovacevic 5 Spots</sub-title>
+    <desc>El contrabaixísta serbi és un dels músics més treballadors dins l'escena del blues a Catalunya. Després d'onze anys a casa nostra, es presenta per primera vegada amb una formació sota el seu nom. Ho fa acompanyat d'uns músics de primera línia: David Pastor a la trompeta, Toni Solà al saxo, Bernat Font al piano i Roger Gutierrez a la bateria.</desc>
     <category>ALTRES</category>
+  </programme>
+  <programme start="20261206050000 +0100" channel="tv3uhd.cat" stop="20261206060000 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>Gorka Benitez</sub-title>
+    <desc>Ha estat premiat diverses vegades per l'Associació de Músics de Jazz i Música Moderna com a millor saxofonista, millor disc i millor grup.</desc>
+    <category>JAZZ</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261205221114 +0100" channel="tvi.cat" stop="20261206001921 +0100">
-    <title>Col·lapse</title>
-    <desc>L'actiu Rosa Boladeras ens visita per primera vegada per parlar de la seva nova estrena teatral. Amb ella repassarem també la seva trajectòria a TV3 i alguns episodis de la seva vida, com l'etapa de regidora a l'Ajuntament de Terrassa o el periple per localitzar al seu germà biològic.Rebem la família Vílchez Escobedo per explicar-nos de forma testimonial la malaltia degenerativa heredirària que tots tenen, i com hi conviuen. Un cas que aquesta nova edició de La Marató de TV3 també contemplarà.L'actor José Sacristán ens rep, amb 87 anys, al Teatre Romea de Barcelona per parlar de tota una vida dedicada a la seva gran passió, el teatre.La taula d'actualitat està centrada a analitzar com, després d'una setmana dels resultats electorals, els partits polítics més votats, el PP i Vox, pactaran, si està previst formar govern i quines carteres es repartiran. Ho farem amb Marc Guinjoan, professor de Ciència Política de la UAB; Maiol Roger, subdirector d'El Matí de Catalunya Ràdio; Laura Aznar, periodista i sociòloga, i la nostra col·laboradora, la periodista Ana Boadas.Anna Callis afronta un nou repte, aprendre a fer grafitis urbans. I, com sempre, Albert Montagut, Sergi Pàmies i l'anàlisi de dades impactants amb el professor Frederic Vincent. </desc>
-    <category>TALK-SHOW</category>
+  <programme start="20261206040000 +0100" channel="tvi.cat" stop="20261206050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>- Ivan Kovacevic 5 Spots</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261206001921 +0100" channel="tvi.cat" stop="20261206004019 +0100">
-    <title>Marcians</title>
-    <sub-title>Rejovenir uns joves: La Ludwig Band</sub-title>
-    <desc>El quart àlbum de La Ludwig Band, 'Pel barri es comenta', ha suposat un gran salt de popularitat per a la banda. Com ho han aconseguit?Un dels elements que hi han contribuït ha sigut treballar amb una directora artística, Jana Jubert. Ella és qui hi ha darrere dels set videoclips que van gravar i publicar per acompanyar el llançament del disc. Un d'ells, a més, incloïa el 'trend viral' en què es va convertir la cançó 'Xavier, el tècnic de so'.Actualment, la banda està immersa en una gira per teatres del país que inclou, per exemple, tres nits amb les entrades exhaurides al Teatre Lliure de Montjuïc. És una de les activitats amb què el teatre barceloní celebra el seu 50è aniversari.Les actuacions les dirigeix escènicament Berta Prieto, dramaturga, directora, actriu i una de les ments més inquietes i provocadores de l'escena actual. L'escenografia la signa la mateixa Jana Jubert juntament amb Joan Griset i Cecília Ruiz, amb qui Jubert també signa el vestuari del 'segon millor grup d'Espolla'. En aquest reportatge ens colem als assajos d'aquesta nova gira plena d'intimitat i desentrellem les estratègies de la direcció artística que han rejovenit un grup que practiquen el rock de tota la vida i toquen guitarres enmig del tsunami de la música urbana actual.</desc>
-    <category>ALTRES</category>
+  <programme start="20261206050000 +0100" channel="tvi.cat" stop="20261206060000 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>- Gorka Benitez</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261205230000 +0100" channel="324.cat" stop="20261206003000 +0100">
+  <programme start="20261206010000 +0100" channel="324.cat" stop="20261206060000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261206003000 +0100" channel="324.cat" stop="20261206010000 +0100">
+  <programme start="20261206060000 +0100" channel="324.cat" stop="20261206070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261205230323 +0100" channel="esport3.cat" stop="20261206004015 +0100">
-    <title>Gol a gol</title>
-    <sub-title>Post Barça-Celta / J15</sub-title>
-    <desc>'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261206044651 +0100" channel="esport3.cat" stop="20261206051128 +0100">
+    <title>E3</title>
+    <sub-title>Monster Jam / East Rutherford / 10</sub-title>
+    <desc>La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. </desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261206004015 +0100" channel="esport3.cat" stop="20261206005855 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261206051128 +0100" channel="esport3.cat" stop="20261206053618 +0100">
+    <title>E3</title>
+    <sub-title>Monster Jam / Los Angeles / 11</sub-title>
+    <desc>La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. </desc>
+    <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261206001011 +0100" channel="sx3.cat" stop="20261206002030 +0100">
-    <title>La gateta Arc iris papallona unicorn</title>
-    <sub-title>Bon Mitnadal (2ªpart)</sub-title>
-    <desc>La Felicity intenta fer bé la feina que li ha encomanat el Pare Osset, però el Rudy i el Kraken no l'hi posen gens fàcil: l'un es vol convertir en el Pare Osset per quedar-se tots els regals, i l'altre vol eliminar per sempre el Mitnadal.</desc>
+  <programme start="20261206045720 +0100" channel="sx3.cat" stop="20261206050320 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Investigació a la granja</sub-title>
+    <desc>L'empipador xiulet del Bitzer està posant les nervis de punta als residents de la granja. Però quan desapareix, el 'detectiu Shaun' sospita que ha sigut un robatori. Per tant decideix perseguir el culpable, però durant la investigació no para de trobar pistes falses que no el porten enlloc.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261206002030 +0100" channel="sx3.cat" stop="20261206003048 +0100">
-    <title>La gateta Arc iris papallona unicorn</title>
-    <sub-title>El monstre d'ulls verds</sub-title>
-    <desc>La Felicity i el Miguel celebren l'aniversari de la seva amistat amb una excursió i el Miguel hi convida una nova amiga: una petita esquirol molt tímida. De seguida, però, la Felicity comença a sospitar que l'animaló no és tan inofensiu com sembla.</desc>
+  <programme start="20261206050320 +0100" channel="sx3.cat" stop="20261206050920 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Noves de trinca</sub-title>
+    <desc>El granger rep la gran novetat de la moda d'aquesta temporada. Un parell de sabatilles esportives de disseny. Mirar que no s'embrutin mentre fa les tasques normals de la granja es converteix en tot un repte. Per sort el Bitzer fa tot el que pot perquè estiguin sempre immaculades.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261205235558 +0100" channel="c33.cat" stop="20261206012451 +0100">
-    <title>60 minuts</title>
-    <sub-title>Mr. Nobody contra Putin</sub-title>
-    <desc>Paixa Talankin és mestre i càmera a l'Escola d'Educació Primària Karabaix número 1, de Karabaix, una ciutat de la zona dels Urals, a Rússia. A partir de la invasió d'Ucraïna per part de Rússia, comencen a arribar a l'escola noves directrius pel que fa a l'educació dels alumnes. L'adoctrinament i la militarització a què se sotmet la canalla empenyen el Paixa a gravar-ho tot amb la idea de denunciar la situació.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261206043638 +0100" channel="c33.cat" stop="20261206052246 +0100">
+    <title>La Renaixença</title>
+    <sub-title>Millors moments - setmana 12</sub-title>
+    <desc>Us deixem un resum dels capítols d'aquesta setmana. Hem parlat de coses tan nostrades com la rajola catalana; nostàlgiques com saludar un cotxe amb matrícula de prop de casa; consells pràctics sobre la canya de pescar; o un lloc on tots som ben iguals: el vàter. Aquests dies ens han vingut a veure Iván Morales, dos experts en vexil·lologia, el grup Roba Estesa i Sandra Ànima, una facialista emocional. Recupereu els millors moments de la setmana!</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261206012451 +0100" channel="c33.cat" stop="20261206015028 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>Els Nevados de Chillán. Pistes d'esquí sobre el volcà</sub-title>
-    <desc>A Xile hi ha un centenar llarg de volcans actius, però els xilens no sempre tenen consciència del perill que comporten aquestes muntanyes de foc. Malgrat aquest perill, d'ençà dels anys cinquanta hi ha una estació d'esquí a poquíssims quilòmetres d'un cràter actiu.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261206052246 +0100" channel="c33.cat" stop="20261206053035 +0100">
+    <title>Gran!</title>
+    <sub-title>Mad Max</sub-title>
+    <desc>Quan no hi ha futur ni lloc per l'esperança, l'únic que queda és la carretera sense fi i el rugir dels motors. Cordeu-vos els cinturons, perquè arrenca un viatge a velocitat màxima cap a les antípodes més salvatges, amb un clàssic modern del cine: 'Mad Max', de George Miller.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
