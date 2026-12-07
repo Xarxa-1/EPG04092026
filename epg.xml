@@ -3,39 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261206220809 +0100" channel="tv3uhd.cat" stop="20261206225201 +0100">
-    <title>30 minuts</title>
-    <sub-title>Amnistia: punt final?</sub-title>
-    <desc>L'amnistia ha marcat la legislatura que ara s'ha acabat. La llei, pactada entre el PSOE i els partits independentistes, ha permès el retorn dels polítics exiliats, com l'expresident Carles Puigdemont, i aixecar la inhabilitació d'altres que van ser empresonats, com Oriol Junqueras. Enmig d'una forta controvèrsia política, l'amnistia serveix per tornar a posar el comptador a zero i esborrar els antecedents penals de molts dels protagonistes del procés sobiranista. 'És com un oblit, un esborrament del mateix Estat', explica el president d'Òmnium, Xavier Antich. Entre els beneficiats hi ha alts càrrecs del govern, membres dels CDR, manifestants i activistes que han vist condicionada la seva vida pels fets del 2017. També se n'han beneficiat policies encausats per l'1-O, tot i oposar-se a la llei. Segons Alerta Solidària, unes 480 persones han estat amnistiades. El reportatge del '30 minuts' ressegueix el camí d'aquesta iniciativa, que es va aprovar el 2024 però que no s'ha desencallat als tribunals fins dos anys després. El redactat deia que s'havia d'aplicar en un termini de dos mesos. De fet, aquest ha estat un dels elements principals de confrontació entre el govern de Pedro Sánchez i part de la judicatura. Entre els seus partidaris, a Barcelona i a Madrid, hi ha consens que aquest pas era necessari per treure dels tribunals qüestions que són polítiques. L'interrogant ara és com el tancament definitiu d'aquesta carpeta afectarà el debat sobre les relacions entre Catalunya i l'Estat. És un punt final?</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261207004541 +0100" channel="tv3uhd.cat" stop="20261207040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261206225201 +0100" channel="tv3uhd.cat" stop="20261207000932 +0100">
-    <title>Vèrtex</title>
-    <desc>Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
-    <category>ENTREVISTES</category>
+  <programme start="20261207040000 +0100" channel="tv3uhd.cat" stop="20261207045524 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Delta Power Trio</sub-title>
+    <desc>Un projecte impulsat per Joan Vinyals, juntament amb Ignasi Zamora i David Gómez, que funciona des del 2006. El llenguatge d'aquest guitarrista barceloní sempre ha dut el blues implícit i així ho ha demostrat en diferents formacions com Fuego o Open Arms. Joan Vinyals, a la guitarra, Ignasi Zamora, al baix, Jean Paul Dupeyron a la guitarra i David Gómez a la bateria són Delta Power Trio.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261206220809 +0100" channel="tvi.cat" stop="20261206225201 +0100">
-    <title>30 minuts</title>
-    <sub-title>Amnistia: punt final?</sub-title>
-    <desc>L'amnistia ha marcat la legislatura que ara s'ha acabat. La llei, pactada entre el PSOE i els partits independentistes, ha permès el retorn dels polítics exiliats, com l'expresident Carles Puigdemont, i aixecar la inhabilitació d'altres que van ser empresonats, com Oriol Junqueras. Enmig d'una forta controvèrsia política, l'amnistia serveix per tornar a posar el comptador a zero i esborrar els antecedents penals de molts dels protagonistes del procés sobiranista. 'És com un oblit, un esborrament del mateix Estat', explica el president d'Òmnium, Xavier Antich. Entre els beneficiats hi ha alts càrrecs del govern, membres dels CDR, manifestants i activistes que han vist condicionada la seva vida pels fets del 2017. També se n'han beneficiat policies encausats per l'1-O, tot i oposar-se a la llei. Segons Alerta Solidària, unes 480 persones han estat amnistiades. El reportatge del '30 minuts' ressegueix el camí d'aquesta iniciativa, que es va aprovar el 2024 però que no s'ha desencallat als tribunals fins dos anys després. El redactat deia que s'havia d'aplicar en un termini de dos mesos. De fet, aquest ha estat un dels elements principals de confrontació entre el govern de Pedro Sánchez i part de la judicatura. Entre els seus partidaris, a Barcelona i a Madrid, hi ha consens que aquest pas era necessari per treure dels tribunals qüestions que són polítiques. L'interrogant ara és com el tancament definitiu d'aquesta carpeta afectarà el debat sobre les relacions entre Catalunya i l'Estat. És un punt final?</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261207004541 +0100" channel="tvi.cat" stop="20261207040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261206225201 +0100" channel="tvi.cat" stop="20261207000932 +0100">
-    <title>Vèrtex</title>
-    <desc>Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
-    <category>ENTREVISTES</category>
+  <programme start="20261207040000 +0100" channel="tvi.cat" stop="20261207045524 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>- Delta Power Trio</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261206210000 +0100" channel="324.cat" stop="20261206230000 +0100">
-    <title>Telenotícies vespre</title>
+  <programme start="20261207010000 +0100" channel="324.cat" stop="20261207060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261206230000 +0100" channel="324.cat" stop="20261207003000 +0100">
+  <programme start="20261207060000 +0100" channel="324.cat" stop="20261207080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -43,46 +42,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261206213218 +0100" channel="esport3.cat" stop="20261206222743 +0100">
+  <programme start="20261207024836 +0100" channel="esport3.cat" stop="20261207044538 +0100">
+    <title>Bàsquet</title>
+    <sub-title>FIATC Girona-Barça / Lliga / J10</sub-title>
+    <desc>Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
+  <programme start="20261207044538 +0100" channel="esport3.cat" stop="20261207062933 +0100">
     <title>Futbol</title>
     <sub-title>UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15</sub-title>
     <desc>Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261206222743 +0100" channel="esport3.cat" stop="20261206230000 +0100">
-    <title>Zona zàping</title>
-    <sub-title>Adeu a Marc Màrquez</sub-title>
-    <desc>Marc Màrquez va córrer a València diumenge la seva última cursa de motos. El campió de Cervera s'ha retirat de la competició per sorpresa amb una gran commoció en el mon del motociclisme.Dan Peralbo i El Comboi acomiaden el programa amb 'Pel camí de la ronda' una versió de 'La casa de la bomba' dels barcelonins Brighton 64, un tema inclòs en el disc de La Marató de 3Cat.</desc>
-    <category>ALTRES</category>
-  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261206221303 +0100" channel="sx3.cat" stop="20261206222333 +0100">
-    <title>Les filles del Dad</title>
-    <sub-title>Un Dad massa seriós</sub-title>
-    <desc>És el dia de les innocentades, i les noies n'estan fins al capdamunt de les bromes del Dad i comenten que voldrien tenir un pare normal. Però el Dad les sent i, ofès, decideix convertir-se en un pare seriós, la qual cosa resultarà força insuportable per a les germanes. Per aconseguir que el Dad s'adoni de com pot ser d'avorrida la vida, conviden a casa els seus avorridíssims veïns, els Lapraline.</desc>
+  <programme start="20261207033731 +0100" channel="sx3.cat" stop="20261207034730 +0100">
+    <title>Pop, la ciutat de paper</title>
+    <sub-title>Al cim de la muntanya</sub-title>
+    <desc>En l'aventura poptàstica d'avui, els amics fan una cursa d'orientació per la muntanya! Qui arribi abans al cim de la Muntanya del Pic Pop guanyarà un premi especial. La Mae-Mae està decidida a guanyar, però, com que no mira el mapa, la ruta fins al cim se li complica. Podrà dur el seu equip fins al capdamunt de la muntanya?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261206222333 +0100" channel="sx3.cat" stop="20261206223408 +0100">
-    <title>Les filles del Dad</title>
-    <sub-title>La cursa de cotxets</sub-title>
-    <desc>La Roxane s'enrabia quan el seu veí Jérôme presumeix de les virtuts de passejar els bessons corrent amb el cotxet per fer quedar malament el Dad, que tant per condició física com per estat del cotxet té un aspecte força lamentable. De seguida la Roxane mirarà de picar el seu pare per competir amb el veí en una cursa de cotxets, però al Dad li fa molta mandra qualsevol cosa que impliqui esforç físic.</desc>
+  <programme start="20261207034730 +0100" channel="sx3.cat" stop="20261207035730 +0100">
+    <title>Pop, la ciutat de paper</title>
+    <sub-title>El detectiu Plom</sub-title>
+    <desc>A l'aventura poptàstica d'avui, el Plom té una disfressa nova de detectiu i moltes ganes de resoldre misteris. El detectiu Plom es disposa a investigar, però com que la Phoebe el necessita per arreglar l'hort de la Mae-Mae, el Plom decideix ajudar-la. Quan el Plom està a punt de començar a treballar a l'hort, es pregunta qui l'ha destrossat. Després de descobrir una gran pista, el detectiu Plom torna a reprendre el cas! Serà capaç, el Pop, de resoldre el misteri de l'hort i ajudar la Phoebe tal com li ha promès?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261206220417 +0100" channel="c33.cat" stop="20261206230240 +0100">
-    <title>Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title>Viena</sub-title>
-    <desc>En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261207025712 +0100" channel="c33.cat" stop="20261207034000 +0100">
+    <title>Delta</title>
+    <sub-title>Sediments</sub-title>
+    <desc>La Júlia sospita que la segueixen en una pickup. Mentrestant, algú ha sabotejat la finca de Nature Watch. El Nil, ecologista al càrrec de l'ONG, explica a la Júlia que la Bianca estava preocupada pels sediments que no arriben al Delta i la posa en contacte amb l'Emili, un hidrogeòleg jubilat que li confirma aquesta tesi. La Júlia decideix investigar la Comunitat de Regants. </desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261206230240 +0100" channel="c33.cat" stop="20261207000126 +0100">
-    <title>Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title>Copenhaguen</sub-title>
-    <desc>A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261207034000 +0100" channel="c33.cat" stop="20261207043005 +0100">
+    <title>Delta</title>
+    <sub-title>Angules</sub-title>
+    <desc>La Júlia ha tingut un accident amb el cotxe i és a l'hospital. Sospita de la pickup que la seguia, però els Mossos no la creuen perquè ha donat positiu en alcohol i ansiolítics. La Júlia i la Meri descobreixen que els que van provocar l'accident tenen una finca en una zona en risc d'inundació. La Meri descobreix que el seu pare fa negocis al marge de la llei. </desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
 </tv>
