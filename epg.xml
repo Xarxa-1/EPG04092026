@@ -3,84 +3,99 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261208010644 +0100" channel="tv3uhd.cat" stop="20261208030000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261208114500 +0100" channel="tv3uhd.cat" stop="20261208135906 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Barça-iLERNA Lleida / Lliga / J11</sub-title>
+    <desc>Els barcelonins volen posar fi a la ratxa negativa després de 6 derrotes seguides entre la Lliga i l'Eurolliga. Els lleidatans, penúltims, també necessiten la victòria. Aquests dos equips van disputar la final de l'última Lliga Catalana amb victòria blaugrana per 96 a 87.  </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261208030000 +0100" channel="tv3uhd.cat" stop="20261208040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261208135906 +0100" channel="tv3uhd.cat" stop="20261208143000 +0100">
+    <title>Zona zàping</title>
+    <desc>El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261208010644 +0100" channel="tvi.cat" stop="20261208030000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
-  </programme>
-  <programme start="20261208030000 +0100" channel="tvi.cat" stop="20261208040000 +0100">
+  <programme start="20261208100000 +0100" channel="tvi.cat" stop="20261208143000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261208143000 +0100" channel="tvi.cat" stop="20261208153748 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261208010000 +0100" channel="324.cat" stop="20261208060000 +0100">
+  <programme start="20261208123000 +0100" channel="324.cat" stop="20261208143000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261208060000 +0100" channel="324.cat" stop="20261208070000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261208143000 +0100" channel="324.cat" stop="20261208163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261208023332 +0100" channel="esport3.cat" stop="20261208035852 +0100">
-    <title>Tot Costa</title>
-    <sub-title>Toc d'atenció de Flick als jugadors</sub-title>
-    <desc>Arran de la lesió de Pedri, Hansi Flick ha dit que els jugadors han de ser més honestos quan noten molèsties i que no han de forçar per evitar lesions.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261208125500 +0100" channel="esport3.cat" stop="20261208134554 +0100">
+    <title>Futbol</title>
+    <sub-title>FC Badalona Women-València CF / Lliga F / J13</sub-title>
+    <desc>Després de trencar la ratxa negativa, amb una victòria contra el Dépor en l'anterior jornada, les badalonines volen aprofitar la visita de les últimes classificades per guanyar el quart partit en el campionat.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261208035852 +0100" channel="esport3.cat" stop="20261208041344 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261208134554 +0100" channel="esport3.cat" stop="20261208135729 +0100">
+    <title>Zona UFEC</title>
+    <desc>'Zona UFEC' és l'espai que pren el pols a la situació de l'esport català en les diferents disciplines. A través de reportatges i entrevistes, i en col·laboració amb la Unió de Federacions Esportives de Catalunya, cada setmana repassem els èxits i el treball dels esportistes catalans en les competicions de casa nostra i d'arreu del món.</desc>
+    <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261208024434 +0100" channel="sx3.cat" stop="20261208030512 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Style Queen - El combat de les reines (1a part)</sub-title>
-    <desc>L'Adrien ha de participar en una desfilada organitzada pel seu pare, i ha de lluir un barret dissenyat per la Marinette. Però la presència de la mare de la Chloé, una estilista molt coneguda, ho trasbalsarà tot i propiciarà l'aparició d'una nova super malvada, l'Style Queen.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261208123012 +0100" channel="sx3.cat" stop="20261208141552 +0100">
+    <title>El detectiu Conan: The million dollar pentagram</title>
+    <desc>EL DETECTIU CONAN: THE MILION DOLLAR PENTAGRAM 'Meitantei Konan Hyahuman Doru no Michishirube'Direcció: Tomoka NagaokaGuió: Takahiro ?kura.Producció: ShoPro, TMS Entertainment, TOHO animation, Yomiuri-TV EnterpriseAny: 2024Durada: 111País: JapóFotografia: AnimacióIntèrprets: AnimacióEl detectiu Conan i Heiji Hattori s'enfronten a Kaito Kid per evitar el robatori d'un objecte molt valuós: una espasa japonesa que forma part de la col·lecció dels Onoe, una família molt rica i influent de Hakodate.</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261208030512 +0100" channel="sx3.cat" stop="20261208032550 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Style Queen - El combat de les reines (2a part)</sub-title>
-    <desc>La Chloé, enfadada perquè la seva mare només té ulls pel barret que ha dissenyat la Marinette, decideix fer alguna cosa extraordinària i fa servir el prodigi de l'abella que Ladybug havia perdut. Però en comptes de resoldre problemes, aquesta nova superheroïna no farà res més que crear-ne de nous.</desc>
+  <programme start="20261208141552 +0100" channel="sx3.cat" stop="20261208143839 +0100">
+    <title>One piece</title>
+    <sub-title>Una batalla molt dura contra en Pica! L'atac letal d'en Zoro!</sub-title>
+    <desc>Els tontattes s'han revoltat! Mentrestant, en Zoro sembla que comença a anar-li bé en la batalla contra el comandant Pica, i en Franky troba la manera de guanyar en Señor Pink.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261208021419 +0100" channel="c33.cat" stop="20261208030100 +0100">
-    <title>This Is Art</title>
-    <sub-title>Vergonya</sub-title>
-    <desc>La vergonya té moltes cares i es disfressa de moltes maneres. Per Cyrano de Bergerac, té forma de nas. En el programa d'avui descobrirem que la vergonya, amb la seva capacitat particular per anul·lar la resta d'emocions, ha estat el motor d'una llarga llista d'obres d'art.I ho farem a través de la història del mateix Cyrano. El cèlebre personatge de la literatura universal serà el nostre protagonista; valent amb l'espasa i brillant amb la ploma, però incapaç de declarar l'amor a Roxanne per la vergonya que li provoca el seu nas. Amb Ramon Gener comprovarem les contradiccions que és capaç de generar aquesta emoció en l'art. Per què ens fa vergonya la nuesa, però, en canvi, la veiem com una cosa natural a 'Les senyoretes del carrer d'Avinyó', de Picasso?Al contrari que Cyrano, alguns van saber utilitzar el nas per fer riure i acabar amb la vergonya. Leo Bassi, reconegut bufó de fama internacional, ens explicarà com els pallassos han aconseguit transformar aquesta emoció en la millor arma contra les convencions socials. En realitat, deixar de banda la nostra timidesa (el nostre 'nas'), de vegades, resulta més complicat del que sembla. Repassarem la llista d'artistes que es van avergonyir de les seves pròpies creacions, com ara Berlioz o Bacon, i descobrirem amb Ramon Gener com l'art contemporani ha aconseguit deixar enrere la vergonya a través d'artistes que juguen a exposar la seva intimitat, com Tracey Emin. I és que evitar tenir la mateixa sort que Cyrano, que no es va atrevir mai a parlar d'amor a Roxanne, passa per fer una cosa que el nostre protagonista no va ser mai capaç de dur a terme: deixar enrere el nostre nas i arrencar-se la vergonya per poder, per fi, ser lliures. </desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261208131004 +0100" channel="c33.cat" stop="20261208140307 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
-  <programme start="20261208030100 +0100" channel="c33.cat" stop="20261208035056 +0100">
-    <title>Delta</title>
-    <sub-title>Buda</sub-title>
-    <desc>La Cristina, una noia de va deixar Nature Watch i que viu a València, explica a la Júlia que la Bianca havia quedat amb algú per parlar de l'informe que estava elaborant i que en guardava còpies de seguretat. El propietari de l'illa de Buda diu a la Júlia que les empreses energètiques són el gran enemic del Delta. La Júlia va a casa de la Bianca. </desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261208140307 +0100" channel="c33.cat" stop="20261208144833 +0100">
+    <title>La Renaixença</title>
+    <sub-title>El barnús</sub-title>
+    <desc>La societat es podria dividir de moltes maneres, i una seria entre els que fan servir tovallola i els que es posen barnús. Aquí l'equip de les tovalloles té l'Àlex de capità, i el barnús estaria capitanejat per l'Arnau. Amb qui aneu vosaltres? Dediquem el capítol al barnús, més endavant ja el farem de la tovallola. Entra al local, a sobre d'una bicicleta i espantant tota la parròquia, Eloi Palau, campió del món de bicitrial. I sortim a passejar amb en Nevat per la tragèdia del Batàvia, un vaixell comercial neerlandès.</desc>
+    <category>ALTRES</category>
+  </programme>
+  <channel id="oca1.cat">
+    <display-name>OCA1</display-name>
+  </channel>
+  <programme start="20261208114416 +0100" channel="oca1.cat" stop="20261208135911 +0100">
+    <title>Bàsquet</title>
+    <sub-title>- Barça-iLERNA Lleida / Lliga / J11</sub-title>
+    <desc>Els barcelonins volen posar fi a la ratxa negativa després de 6 derrotes seguides entre la Lliga i l'Eurolliga. Els lleidatans, penúltims, també necessiten la victòria. Aquests dos equips van disputar la final de l'última Lliga Catalana amb victòria blaugrana per 96 a 87.  </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
+  <channel id="oca2.cat">
+    <display-name>OCA2</display-name>
+  </channel>
+  <programme start="20261208115508 +0100" channel="oca2.cat" stop="20261208132503 +0100">
+    <title>E3D</title>
+    <sub-title>- Trofeu Ciutat de Barcelona 2026</sub-title>
+    <desc>Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
 </tv>
