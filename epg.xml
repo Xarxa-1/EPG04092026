@@ -3,99 +3,77 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261208114500 +0100" channel="tv3uhd.cat" stop="20261208135906 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Barça-iLERNA Lleida / Lliga / J11</sub-title>
-    <desc>Els barcelonins volen posar fi a la ratxa negativa després de 6 derrotes seguides entre la Lliga i l'Eurolliga. Els lleidatans, penúltims, també necessiten la victòria. Aquests dos equips van disputar la final de l'última Lliga Catalana amb victòria blaugrana per 96 a 87.  </desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
-  </programme>
-  <programme start="20261208135906 +0100" channel="tv3uhd.cat" stop="20261208143000 +0100">
-    <title>Zona zàping</title>
-    <desc>El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
-    <category>ALTRES</category>
-  </programme>
-  <channel id="tvi.cat">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261208100000 +0100" channel="tvi.cat" stop="20261208143000 +0100">
+  <programme start="20261209003226 +0100" channel="tv3uhd.cat" stop="20261209010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261208143000 +0100" channel="tvi.cat" stop="20261208153748 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261209010000 +0100" channel="tv3uhd.cat" stop="20261209040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Sense Descripció</desc>
+  </programme>
+  <channel id="tvi.cat">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261209001323 +0100" channel="tvi.cat" stop="20261209060001 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261208123000 +0100" channel="324.cat" stop="20261208143000 +0100">
+  <programme start="20261209003000 +0100" channel="324.cat" stop="20261209010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261208143000 +0100" channel="324.cat" stop="20261208163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261209010000 +0100" channel="324.cat" stop="20261209060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261208125500 +0100" channel="esport3.cat" stop="20261208134554 +0100">
+  <programme start="20261208230116 +0100" channel="esport3.cat" stop="20261209005154 +0100">
     <title>Futbol</title>
-    <sub-title>FC Badalona Women-València CF / Lliga F / J13</sub-title>
-    <desc>Després de trencar la ratxa negativa, amb una victòria contra el Dépor en l'anterior jornada, les badalonines volen aprofitar la visita de les últimes classificades per guanyar el quart partit en el campionat.</desc>
+    <sub-title>FC Barcelona-RCD Espanyol / Lliga F / J13</sub-title>
+    <desc>Les blaugranes lideren la classificació amb 10 victòries, 1 empat i 1 derrota. Les blanc-i-blaves, que estan fent una bona temporada, tenen 5 partits guanyats, 3 empatats i 4 perduts.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261208134554 +0100" channel="esport3.cat" stop="20261208135729 +0100">
-    <title>Zona UFEC</title>
-    <desc>'Zona UFEC' és l'espai que pren el pols a la situació de l'esport català en les diferents disciplines. A través de reportatges i entrevistes, i en col·laboració amb la Unió de Federacions Esportives de Catalunya, cada setmana repassem els èxits i el treball dels esportistes catalans en les competicions de casa nostra i d'arreu del món.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261209005154 +0100" channel="esport3.cat" stop="20261209013251 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261208123012 +0100" channel="sx3.cat" stop="20261208141552 +0100">
-    <title>El detectiu Conan: The million dollar pentagram</title>
-    <desc>EL DETECTIU CONAN: THE MILION DOLLAR PENTAGRAM 'Meitantei Konan Hyahuman Doru no Michishirube'Direcció: Tomoka NagaokaGuió: Takahiro ?kura.Producció: ShoPro, TMS Entertainment, TOHO animation, Yomiuri-TV EnterpriseAny: 2024Durada: 111País: JapóFotografia: AnimacióIntèrprets: AnimacióEl detectiu Conan i Heiji Hattori s'enfronten a Kaito Kid per evitar el robatori d'un objecte molt valuós: una espasa japonesa que forma part de la col·lecció dels Onoe, una família molt rica i influent de Hakodate.</desc>
-    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
+  <programme start="20261209002720 +0100" channel="sx3.cat" stop="20261209004822 +0100">
+    <title>Els germans Kratt</title>
+    <sub-title>Miniherois i boques gegants</sub-title>
+    <desc>Els germans Kratt es miniaturitzen i comencen una missió amb l'amfípode per entendre millor els fonaments de la vida marina. Un cop al fons del mar, entren en una floració de plàncton que els arrossega corrent avall. Però llavors, arriba una balena geperuda i separa els germans Kratt. L'Aviva, la Koki i el Jimmy els hauran d'ajudar.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261208141552 +0100" channel="sx3.cat" stop="20261208143839 +0100">
-    <title>One piece</title>
-    <sub-title>Una batalla molt dura contra en Pica! L'atac letal d'en Zoro!</sub-title>
-    <desc>Els tontattes s'han revoltat! Mentrestant, en Zoro sembla que comença a anar-li bé en la batalla contra el comandant Pica, i en Franky troba la manera de guanyar en Señor Pink.</desc>
+  <programme start="20261209004822 +0100" channel="sx3.cat" stop="20261209010923 +0100">
+    <title>Els germans Kratt</title>
+    <sub-title>A buscar salamandres</sub-title>
+    <desc>L'equip Kratt està mirant una pel·lícula i de cop la Tortuga es queda sense electricitat. Mentre la Koki investiga què ha passat i prova d'arreglar la nau, la resta de l'equip decideix viure una aventura: la de buscar salamandres. Es tracta de baixar riu avall miniaturitzats en barquetes i buscar salamandres, i qui en trobi més serà guanyarà. Però no ho tindran fàcil, perquè hi ha un altre animal que els farà la vida impossible.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261208131004 +0100" channel="c33.cat" stop="20261208140307 +0100">
-    <title>Atrapa'm si pots</title>
-    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <category>CONCURS</category>
+  <programme start="20261208231826 +0100" channel="c33.cat" stop="20261209010202 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Forasters</sub-title>
+    <desc>FORASTERSProducció: Els Films de la Rambla en producció associada Televisió de Catalunya, 2008Direcció i guió: Ventura Pons basat en l'obra de Sergi BelbelDirector de fotografia: Joan MinguellMúsica: Carles Cases PujolIntèrprets: Segle XX: Anna Lizaran (Emma), Joan Pera (Francesc), Joan Borràs (Joan), Dafnis Balduz (Josep), Aida Oset (Anna), Pepa López (veïna), Roger Príncep (Manuel) i Toni Muñoz (Salva) Segle XXI: Anna Lizaran (Anna), Joan Pera (Francesc), Manel Barceló (Josep), Santi Pons (Manuel), Nao Albert (Marc), Georgina Latre (Rosa), Marieta Sanchez (Patrícia), Daniel Dantas (Alí) i Xevi Camps (Ahmed)Una mateixa família viu dos fets traumàtics amb quaranta anys de diferència: la pèrdua d'un dels seus membres i com aquesta pèrdua els afecta. A més a més, l'arribada d'uns nous veïns, forasters, trastoca la suposada harmonia familiar i social. La fragilitat de les relacions familiars, el pas del temps, el sentit de l'existència, i, per damunt de tot, la por i la malfiança d'allò que no coneixem (l'estrany, l'estranger, el forà)… sacseja la mentalitat benpensant d'aquests éssers tradicionals. Descobrirem que els autèntics forasters no són aquests veïns vinguts d'altres cultures sinó nosaltres mateixos, que ens resistim a integrar-los en les nostres famílies, la nostra realitat, la nostra consciència i el nostre afecte? </desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261208140307 +0100" channel="c33.cat" stop="20261208144833 +0100">
-    <title>La Renaixença</title>
-    <sub-title>El barnús</sub-title>
-    <desc>La societat es podria dividir de moltes maneres, i una seria entre els que fan servir tovallola i els que es posen barnús. Aquí l'equip de les tovalloles té l'Àlex de capità, i el barnús estaria capitanejat per l'Arnau. Amb qui aneu vosaltres? Dediquem el capítol al barnús, més endavant ja el farem de la tovallola. Entra al local, a sobre d'una bicicleta i espantant tota la parròquia, Eloi Palau, campió del món de bicitrial. I sortim a passejar amb en Nevat per la tragèdia del Batàvia, un vaixell comercial neerlandès.</desc>
-    <category>ALTRES</category>
-  </programme>
-  <channel id="oca1.cat">
-    <display-name>OCA1</display-name>
-  </channel>
-  <programme start="20261208114416 +0100" channel="oca1.cat" stop="20261208135911 +0100">
-    <title>Bàsquet</title>
-    <sub-title>- Barça-iLERNA Lleida / Lliga / J11</sub-title>
-    <desc>Els barcelonins volen posar fi a la ratxa negativa després de 6 derrotes seguides entre la Lliga i l'Eurolliga. Els lleidatans, penúltims, també necessiten la victòria. Aquests dos equips van disputar la final de l'última Lliga Catalana amb victòria blaugrana per 96 a 87.  </desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
-  </programme>
-  <channel id="oca2.cat">
-    <display-name>OCA2</display-name>
-  </channel>
-  <programme start="20261208115508 +0100" channel="oca2.cat" stop="20261208132503 +0100">
-    <title>E3D</title>
-    <sub-title>- Trofeu Ciutat de Barcelona 2026</sub-title>
-    <desc>Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261209010202 +0100" channel="c33.cat" stop="20261209022530 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- Prometo fer bondat</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
 </tv>
