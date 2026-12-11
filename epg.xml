@@ -3,40 +3,42 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261211050000 +0100" channel="tv3uhd.cat" stop="20261211060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Shu-Shu</sub-title>
-    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <category>JAZZ</category>
+  <programme start="20261211220702 +0100" channel="tv3uhd.cat" stop="20261212000156 +0100">
+    <title>La gran pel·lícula</title>
+    <sub-title>Alta costura</sub-title>
+    <desc>ALTA COSTURA 'Haute couture'Direcció: Sylvie OhayonGuió: Sylvie Ohayon, Sylvie VerheydeProducció: Les Films Du Premier, Les Productions du Renard, Jouror Production, OCS, Cofimage 31, SofiTVciné 7, Région Ile-de-FranceAny: 2021Durada: 100País: FrançaMúsica: Pascal LengagneFotografia: Georges LechaptoisIntèrprets: Nathalie Baye, Lyna Khoudri, Pascale Arbillot, Claude Perron, Soumaye Bocoum, Adam Bessa, Alexandrina Turcan, Romain Brau, Claudine Vincent, Farida Ouchani, Virgile Bramley, Saïd Benchnafa, Sandra Choquet, Clotilde CourauL'Esther està al final de la seva carrera com a cap de costura al taller Dior Avenue Montaigne. Un dia, una dona jove li roba la bossa de mà al metro. En lloc de trucar a la policia, decideix fer-se'n càrrec, ja que veu l'oportunitat de transmetre les seves habilitats i l'ofici, la seva única riquesa.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261211060000 +0100" channel="tv3uhd.cat" stop="20261211080000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261212000156 +0100" channel="tv3uhd.cat" stop="20261212013921 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Yves Saint Laurent</sub-title>
+    <desc>YVES SAINT LAURENT 'Yves Saint Laurent'Direcció: Jalil LespertGuió: Jacques Fieschi, Jérémie Guez, Marie-Pierre Huster, Jalil LespertProducció: SND Groupe M6, Wy ProductionsAny: 2014Durada: 101País: FrançaMúsica: Ibrahim MaaloufFotografia: Thomas HardmeierIntèrprets: Pierre Niney, Guillaume Gallienne, Charlotte Le Bon, Laura Smet, Marie de Villepin, Nikolai Kinski, Ruben Alves, Astrid Whettnall, Marianne Basler, Jean-Édouard Bodziak, Adeline D'Hermy, Xavier Lafitte, Alexandre Steiger, Philippe Morier-Genoud, Anne Alvaro, Patrice Thibaud, Gérard Lartigau, Michèle Garcia, Laura Martin-Bassot, Olivier Pajot, Joakim Latzko, Laurent Maria, Arnaud Denis, Xavier Alcan, Julien Lacroix, Déborah Amsens, Sophie Riffont, Laura Giudice, Annick Christiaens.París, 1957. Amb tot just vint-i-un anys, el dissenyador de moda francès Yves Saint-Laurent és anomenat inesperadament supervisor de la gran casa de moda fundada pel Christian Dior. Tots els ulls es giren cap a aquest jove assistent quan presenta la seva primera col·lecció d'alta costura. Durant la trencadora desfilada, Yves Saint-Laurent coneix a Pierre Bergé, qui no sols es convertirà en el seu soci, sinó també en el gran amor de la seva vida. 3 anys després, crearan l'empresa YSL, que de la nit al dia es converteix en una de les marques mundials més famoses de moda i luxe. Però plagat de dubtes i dimonis, Saint-Laurent acabarà lliurant una amarga batalla contra ell mateix i contra nombrosos factors externs en la seva croada per donar-li la volta a l'immobilista món de la moda i convertir-se en una de les majors icones del segle XX.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261211050000 +0100" channel="tvi.cat" stop="20261211060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Shu-Shu</sub-title>
-    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <category>JAZZ</category>
+  <programme start="20261211220119 +0100" channel="tvi.cat" stop="20261211222539 +0100">
+    <title>Després de tu</title>
+    <sub-title>Amb qui parles?</sub-title>
+    <desc>Fa un any de la mort de la Raquel i, per fi, en Pau accepta amb optimisme que les coses comencen a estar bé. A més, en Valentí està a punt de donar-li l'alta de la teràpia. Tot és correcte, excepte pel fet que continua parlant amb la Raquel com si estigués viva, uns deliris cada vegada més incontrolables. L'hi hauria de dir al Valentí?</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261211060000 +0100" channel="tvi.cat" stop="20261211080000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261211222539 +0100" channel="tvi.cat" stop="20261212002409 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Elisa i Marcela</sub-title>
+    <desc>ELISA I MARCELAProducció: Una pel·lícula original de Netflix amb coproducció de Televisió de Catalunya, Rodar y Rodar, Zenit tv, Lanube peliculas, Movies Production AIE, amb l'associació de Film Factory i la participació de Canal Sur Radio y Televisión, Televisión de Galicia i la col·laboració d'ICEC i subvenció da Axencia Galega Das Industrias Culturals, 2019Direcció i guió: Isabel CoixetDirector de fotografia: Jennifer CoxProducció executiva TVC: Oriol Sala-Patau i Cruz RodriguezProducció executiva: Joaquín Padró, Mar Targarona, Zaza Ceballos i Jose Carmona Música: Sofia Oriana Infante SoutoIntèrprets: Natalia de Molina (Elisa/Mario), Greta Fernández (Marcela), Sara Casasnovas (Ana), Tamar Novas (Andrés), María Pujalte (Mare Marcela), Francesc Orella (Pare Marcela), Manolo Solo (Alcaide) i Lluís Homar (Gobernador de Porto)1885. La Corunya. El primer dia d'escola la Marcela coneix l'Elisa, amb qui farà una gran amistat, que amb el temps comença a ser mal vista pels pares de la Marcela, que l'enviaran a estudiar fora per posar fi a les seves sospites. Els anys passen, però els sentiments es mantenen. Quan torna a Galícia, decideix anar a buscar l'Elisa i viure felices una vida en comú. Però la gent del poble comença a parlar i la parella decideix traçar un pla: l'Elisa abandonarà un temps el poble per tornar convertida en el Mario i casar-se amb la Marcela.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261211010000 +0100" channel="324.cat" stop="20261211060000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261211220500 +0100" channel="324.cat" stop="20261211233000 +0100">
+    <title>Mésnit</title>
+    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <category>DEBAT</category>
   </programme>
-  <programme start="20261211060000 +0100" channel="324.cat" stop="20261211080000 +0100">
+  <programme start="20261211233000 +0100" channel="324.cat" stop="20261212003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,46 +46,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261211051046 +0100" channel="esport3.cat" stop="20261211053742 +0100">
-    <title>Top gols La Lliga</title>
-    <sub-title>Jornada 15</sub-title>
-    <desc>'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <category>ESPECIALS</category>
+  <programme start="20261211210709 +0100" channel="esport3.cat" stop="20261211230000 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / 3r quarts de final femení</sub-title>
+    <desc>En acció, la millor parella catalana. Ari Sánchez, de Reus, i Andrea Ustero, de Castellbisbal, s'enfronten a la valenciana Tamara Icardo i la madrilenya Claudia Jensen.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261211053742 +0100" channel="esport3.cat" stop="20261211054735 +0100">
-    <title>Pitch&amp;Cat</title>
-    <sub-title>El pitch&amp;putt català s'uneix en favor de La Marató</sub-title>
-    <desc>Visitem el Pitch &amp; Putt Franciac, un dels camps catalans que han acollit el torneig solidari en benefici de La Marató de 3Cat. A més, descobrirem, a través del testimoni de diversos jugadors i jugadores, què els aporta la pràctica del pitch&amp;putt en el seu dia a dia.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261211230000 +0100" channel="esport3.cat" stop="20261212003051 +0100">
+    <title>Onze</title>
+    <sub-title>El somni de la Champions; Flick, 2031?; Delmàs, Fàbregas i Nin</sub-title>
+    <desc>Míriam Riau fa tertúlia amb Lluis Carrasco, Juli Garcia, Laia Bonals i Santi Ovalle. Parlem del desig de Laporta de mantenir Flick fins a final de mandat i la pressió del Barça per guanyar la Champions. Fem la prèvia del Màlaga-Barça amb Àlex Delmàs, ens visita Joan Fàbregas i acabem amb Òscar Nin i Les Golfes de l'Onze. </desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261211053107 +0100" channel="sx3.cat" stop="20261211053707 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Una ovella somnàmbula</sub-title>
-    <desc>Per fi s'ha fet de nit a la granja i tot és pau i tranquil·litat. Almenys això sembla, fins que en Shaun comença a fer de les seves. Avui el veurem passejant... somnàmbul! I és clar, com que tot el ramat el segueix per tot arreu, ben aviat el rebombori serà incontrolable. Com s'ho poden fer per despertar en Shaun? Potser el gos del granger té la solució...</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261211210001 +0100" channel="sx3.cat" stop="20261211222112 +0100">
+    <title>El capità Zoom i els petits grans herois</title>
+    <desc>PETITS GRANS HEROIS (Zoom)Idioma versió original: anglèsProducció: Revolution Studios, Team Todd i Underground Films and Management, 2006 (Estats Units)Direcció: Peter HewittDurada: 84 minutsGuió: Adam Rifkin i David Berembaum, basat en la novel·la de Jason LethcoeFotografia: David Tattersall (color)Música: Christophe BeckIntèrprets: Tim Allen (capità Zoom), Courteney Cox (Marsha), Chevy Chase (doctor Grant), Spencer Breslin (Tucker), Kevin Zegers (Connor), Kate Mara (Summer)Quatre nens amb un poder especial cadascú coneixen un exsuperheroi anomenat capità Zoom, que els ajudarà a impedir la destrucció del món.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261211053707 +0100" channel="sx3.cat" stop="20261211054321 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>La neboda del granger</sub-title>
-    <desc>Avui tenim visita a la granja. La neboda del granger ha vingut a passar-hi el dia. D'entrada, sembla una nena preciosa i adorable, però tant en Shaun com en Bitzer aviat descobriran que d'adorable, no en té res! I és que aquesta trafica ha vingut per fer-los la vida impossible! No hi ha res que l'aturi... Ara, que en Shaun sempre ens té sorpreses amagades...</desc>
+  <programme start="20261211222112 +0100" channel="sx3.cat" stop="20261211224359 +0100">
+    <title>One piece</title>
+    <sub-title>Records tristos! En Law, el nen de la Ciutat Blanca!</sub-title>
+    <desc>Flevance, allà on va créixer en Law, era un lloc admirat, preciós i blanc com un país fet de neu. Però es va acabar convertint en una zona de guerra i va acabar desapareixent del mapa. En Law va viure el tràgic canvi de la Ciutat Blanca, i veiem les adversitats que això li va suposar.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261211051733 +0100" channel="c33.cat" stop="20261211053822 +0100">
-    <title>Les Feres</title>
-    <sub-title>Félix Rossy Sextet</sub-title>
-    <desc>Fill del reconegut bateria, pianista i vibrafonista Jorge Rossy, Félix Rossy va créixer en un ambient familiar molt musical. Així, amb 8 anys va enregistrar el seu primer disc de jazz i amb 17 el seu primer disc com a líder d'una formació. A banda d'haver-se forjat com a destacat trompetista en nombrosos locals de Nova York, Espanya, Itàlia, Suïssa o Alemanya. El projecte que capitaneja sota el seu nom, Félix Rossy Sextet, és una agrupació de músics i amics que destaca per la seva expressiva i versàtil musicalitat.  Félix Rossy - trompeta Ben Solomon - saxo tenor Tomeu Garcías - trombó Miguel Ángel García 'Wiwi' - piano Ben Tiberio - contrabaix Andreu Pitarch - bateria  'Florissant' 'Generalife' 'Godzilla theme'  Localització: Sala Jamboree, Barcelona Dia: 16 de maig del 2024 </desc>
+  <programme start="20261211220400 +0100" channel="c33.cat" stop="20261211225432 +0100">
+    <title>La Renaixença</title>
+    <sub-title>Millors moments - setmana 15</sub-title>
+    <desc>És ben fàcil trobar una relació entre un test d'embaràs i un bidet, normalment una cosa porta a l'altra. Avui parlem d'aquests objectes. I també del casc de moto, un element que de sortida promet menys, però que també és interessant en certa manera. Pel que fa als convidats ens visiten en Toni Soler i la Lily Brick. I a l'escenari, Fades. Quina setmana, en un món just ja seríem milionaris!</desc>
     <category>ALTRES</category>
   </programme>
-  <programme start="20261211053822 +0100" channel="c33.cat" stop="20261211054548 +0100">
-    <title>Gran!</title>
-    <sub-title>Pau Riba: 'Dioptria'</sub-title>
-    <desc>Un repàs a la història del disc doble amb què Pau Riba debutava en solitari després del seu pas pel Grup de Folk. Una obra mestra provocativa i controvertida que es va publicar en dos discos, el 1970 i 71, i que inclou clàssics de l'artista com 'Noia de porcellana', 'Ars eròtica', 'Ja s'ha mort la besàvia', 'Helena, desenganya't' o 'Mareta bufona'.  </desc>
-    <category>ALTRES</category>
+  <programme start="20261211225432 +0100" channel="c33.cat" stop="20261211232012 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Islàndia. La màgia de la lava de Reykjanes</sub-title>
+    <desc>Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
