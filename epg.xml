@@ -3,88 +3,84 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261211220702 +0100" channel="tv3uhd.cat" stop="20261212000156 +0100">
-    <title>La gran pel·lícula</title>
-    <sub-title>Alta costura</sub-title>
-    <desc>ALTA COSTURA 'Haute couture'Direcció: Sylvie OhayonGuió: Sylvie Ohayon, Sylvie VerheydeProducció: Les Films Du Premier, Les Productions du Renard, Jouror Production, OCS, Cofimage 31, SofiTVciné 7, Région Ile-de-FranceAny: 2021Durada: 100País: FrançaMúsica: Pascal LengagneFotografia: Georges LechaptoisIntèrprets: Nathalie Baye, Lyna Khoudri, Pascale Arbillot, Claude Perron, Soumaye Bocoum, Adam Bessa, Alexandrina Turcan, Romain Brau, Claudine Vincent, Farida Ouchani, Virgile Bramley, Saïd Benchnafa, Sandra Choquet, Clotilde CourauL'Esther està al final de la seva carrera com a cap de costura al taller Dior Avenue Montaigne. Un dia, una dona jove li roba la bossa de mà al metro. En lloc de trucar a la policia, decideix fer-se'n càrrec, ja que veu l'oportunitat de transmetre les seves habilitats i l'ofici, la seva única riquesa.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261212113016 +0100" channel="tv3uhd.cat" stop="20261212143000 +0100">
+    <title>Retorn Carles Puigdemont</title>
+    <sub-title>Retorn de Carles Puigdemont</sub-title>
+    <desc>Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
-  <programme start="20261212000156 +0100" channel="tv3uhd.cat" stop="20261212013921 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>Yves Saint Laurent</sub-title>
-    <desc>YVES SAINT LAURENT 'Yves Saint Laurent'Direcció: Jalil LespertGuió: Jacques Fieschi, Jérémie Guez, Marie-Pierre Huster, Jalil LespertProducció: SND Groupe M6, Wy ProductionsAny: 2014Durada: 101País: FrançaMúsica: Ibrahim MaaloufFotografia: Thomas HardmeierIntèrprets: Pierre Niney, Guillaume Gallienne, Charlotte Le Bon, Laura Smet, Marie de Villepin, Nikolai Kinski, Ruben Alves, Astrid Whettnall, Marianne Basler, Jean-Édouard Bodziak, Adeline D'Hermy, Xavier Lafitte, Alexandre Steiger, Philippe Morier-Genoud, Anne Alvaro, Patrice Thibaud, Gérard Lartigau, Michèle Garcia, Laura Martin-Bassot, Olivier Pajot, Joakim Latzko, Laurent Maria, Arnaud Denis, Xavier Alcan, Julien Lacroix, Déborah Amsens, Sophie Riffont, Laura Giudice, Annick Christiaens.París, 1957. Amb tot just vint-i-un anys, el dissenyador de moda francès Yves Saint-Laurent és anomenat inesperadament supervisor de la gran casa de moda fundada pel Christian Dior. Tots els ulls es giren cap a aquest jove assistent quan presenta la seva primera col·lecció d'alta costura. Durant la trencadora desfilada, Yves Saint-Laurent coneix a Pierre Bergé, qui no sols es convertirà en el seu soci, sinó també en el gran amor de la seva vida. 3 anys després, crearan l'empresa YSL, que de la nit al dia es converteix en una de les marques mundials més famoses de moda i luxe. Però plagat de dubtes i dimonis, Saint-Laurent acabarà lliurant una amarga batalla contra ell mateix i contra nombrosos factors externs en la seva croada per donar-li la volta a l'immobilista món de la moda i convertir-se en una de les majors icones del segle XX.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261212143000 +0100" channel="tv3uhd.cat" stop="20261212154105 +0100">
+    <title>Telenotícies migdia</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261211220119 +0100" channel="tvi.cat" stop="20261211222539 +0100">
-    <title>Després de tu</title>
-    <sub-title>Amb qui parles?</sub-title>
-    <desc>Fa un any de la mort de la Raquel i, per fi, en Pau accepta amb optimisme que les coses comencen a estar bé. A més, en Valentí està a punt de donar-li l'alta de la teràpia. Tot és correcte, excepte pel fet que continua parlant amb la Raquel com si estigués viva, uns deliris cada vegada més incontrolables. L'hi hauria de dir al Valentí?</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261212113016 +0100" channel="tvi.cat" stop="20261212143000 +0100">
+    <title>Retorn Carles Puigdemont</title>
+    <sub-title>Retorn de Carles Puigdemont</sub-title>
+    <desc>Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
-  <programme start="20261211222539 +0100" channel="tvi.cat" stop="20261212002409 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>Elisa i Marcela</sub-title>
-    <desc>ELISA I MARCELAProducció: Una pel·lícula original de Netflix amb coproducció de Televisió de Catalunya, Rodar y Rodar, Zenit tv, Lanube peliculas, Movies Production AIE, amb l'associació de Film Factory i la participació de Canal Sur Radio y Televisión, Televisión de Galicia i la col·laboració d'ICEC i subvenció da Axencia Galega Das Industrias Culturals, 2019Direcció i guió: Isabel CoixetDirector de fotografia: Jennifer CoxProducció executiva TVC: Oriol Sala-Patau i Cruz RodriguezProducció executiva: Joaquín Padró, Mar Targarona, Zaza Ceballos i Jose Carmona Música: Sofia Oriana Infante SoutoIntèrprets: Natalia de Molina (Elisa/Mario), Greta Fernández (Marcela), Sara Casasnovas (Ana), Tamar Novas (Andrés), María Pujalte (Mare Marcela), Francesc Orella (Pare Marcela), Manolo Solo (Alcaide) i Lluís Homar (Gobernador de Porto)1885. La Corunya. El primer dia d'escola la Marcela coneix l'Elisa, amb qui farà una gran amistat, que amb el temps comença a ser mal vista pels pares de la Marcela, que l'enviaran a estudiar fora per posar fi a les seves sospites. Els anys passen, però els sentiments es mantenen. Quan torna a Galícia, decideix anar a buscar l'Elisa i viure felices una vida en comú. Però la gent del poble comença a parlar i la parella decideix traçar un pla: l'Elisa abandonarà un temps el poble per tornar convertida en el Mario i casar-se amb la Marcela.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261212143000 +0100" channel="tvi.cat" stop="20261212154105 +0100">
+    <title>Telenotícies migdia</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261211220500 +0100" channel="324.cat" stop="20261211233000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261212113000 +0100" channel="324.cat" stop="20261212143000 +0100">
+    <title>Retorn Carles Puigdemont</title>
+    <sub-title>Retorn de Carles Puigdemont</sub-title>
+    <desc>Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
-  <programme start="20261211233000 +0100" channel="324.cat" stop="20261212003000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261212143000 +0100" channel="324.cat" stop="20261212163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261211210709 +0100" channel="esport3.cat" stop="20261211230000 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel Premier Sant Jordi / 3r quarts de final femení</sub-title>
-    <desc>En acció, la millor parella catalana. Ari Sánchez, de Reus, i Andrea Ustero, de Castellbisbal, s'enfronten a la valenciana Tamara Icardo i la madrilenya Claudia Jensen.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
-  </programme>
-  <programme start="20261211230000 +0100" channel="esport3.cat" stop="20261212003051 +0100">
+  <programme start="20261212112209 +0100" channel="esport3.cat" stop="20261212125500 +0100">
     <title>Onze</title>
     <sub-title>El somni de la Champions; Flick, 2031?; Delmàs, Fàbregas i Nin</sub-title>
     <desc>Míriam Riau fa tertúlia amb Lluis Carrasco, Juli Garcia, Laia Bonals i Santi Ovalle. Parlem del desig de Laporta de mantenir Flick fins a final de mandat i la pressió del Barça per guanyar la Champions. Fem la prèvia del Màlaga-Barça amb Àlex Delmàs, ens visita Joan Fàbregas i acabem amb Òscar Nin i Les Golfes de l'Onze. </desc>
     <category>MAGAZINE</category>
   </programme>
+  <programme start="20261212125500 +0100" channel="esport3.cat" stop="20261212144137 +0100">
+    <title>Futbol sala</title>
+    <sub-title>Palma Futsal-Barça / Primera Divisió / J12</sub-title>
+    <desc>Els blaugranes, segons a la classificació, visiten la pista del líder. El conjunt mallorquí ha guanyat els 11 partits que ha disputat.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261211210001 +0100" channel="sx3.cat" stop="20261211222112 +0100">
-    <title>El capità Zoom i els petits grans herois</title>
-    <desc>PETITS GRANS HEROIS (Zoom)Idioma versió original: anglèsProducció: Revolution Studios, Team Todd i Underground Films and Management, 2006 (Estats Units)Direcció: Peter HewittDurada: 84 minutsGuió: Adam Rifkin i David Berembaum, basat en la novel·la de Jason LethcoeFotografia: David Tattersall (color)Música: Christophe BeckIntèrprets: Tim Allen (capità Zoom), Courteney Cox (Marsha), Chevy Chase (doctor Grant), Spencer Breslin (Tucker), Kevin Zegers (Connor), Kate Mara (Summer)Quatre nens amb un poder especial cadascú coneixen un exsuperheroi anomenat capità Zoom, que els ajudarà a impedir la destrucció del món.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261212115524 +0100" channel="sx3.cat" stop="20261212122855 +0100">
+    <title>Tik Tak Factory</title>
+    <sub-title>Decoració per a l'arbre de Nadal</sub-title>
+    <desc>Ja és Nadal al taller de Tik Tak Factory! I ho volem celebrar amb tres capítols especials carregats de reptes, manualitats i un munt de sorpreses nadalenques. Tant si ja heu guarnit l'arbre de casa com si no, atents perquè us donarem un munt d'idees per decorar-lo! La Daniela, el Ganeix i la Jana, tres dels millors tiktartistes de la darrera temporada, tornen al taller per competir per un repte molt nadalenc: crear la decoració més espectacular per a l'arbre de Nadal. L'hauran de fer seguint les consignes que els marqui la Crafty, que s'ha renovat per a l'ocasió. A més, hauran d'estar atents a les malifetes d'un nou personatge molt especial que no els hi posarà gens fàcil, el Follet Entremaliat, que a banda de ser especialista en Nadal, i a fer la guitza, també formarà part del jurat.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261211222112 +0100" channel="sx3.cat" stop="20261211224359 +0100">
-    <title>One piece</title>
-    <sub-title>Records tristos! En Law, el nen de la Ciutat Blanca!</sub-title>
-    <desc>Flevance, allà on va créixer en Law, era un lloc admirat, preciós i blanc com un país fet de neu. Però es va acabar convertint en una zona de guerra i va acabar desapareixent del mapa. En Law va viure el tràgic canvi de la Ciutat Blanca, i veiem les adversitats que això li va suposar.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261212122855 +0100" channel="sx3.cat" stop="20261212124127 +0100">
+    <title>Betapodcast</title>
+    <sub-title>Una postal de Nadal i un gran temperi</sub-title>
+    <desc>Hi ha molt de soroll al magatzem i no podem dormir, no sabem d'on surt! El Grau ha fet una postal de Nadal amb fil i agulla i ens ensenya com fer-la. Tenim la visita inesperada de l'Aina da Silva.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261211220400 +0100" channel="c33.cat" stop="20261211225432 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 15</sub-title>
-    <desc>És ben fàcil trobar una relació entre un test d'embaràs i un bidet, normalment una cosa porta a l'altra. Avui parlem d'aquests objectes. I també del casc de moto, un element que de sortida promet menys, però que també és interessant en certa manera. Pel que fa als convidats ens visiten en Toni Soler i la Lily Brick. I a l'escenari, Fades. Quina setmana, en un món just ja seríem milionaris!</desc>
-    <category>ALTRES</category>
-  </programme>
-  <programme start="20261211225432 +0100" channel="c33.cat" stop="20261211232012 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>Islàndia. La màgia de la lava de Reykjanes</sub-title>
-    <desc>Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1</desc>
+  <programme start="20261212111036 +0100" channel="c33.cat" stop="20261212121032 +0100">
+    <title>Tortell Poltrona, sense fronteres</title>
+    <desc>'TORTELL POLTRONA, SENSE FRONTERES' (2016), una producció de Films de l'Orient en coproducció amb Televisió de Catalunya i Pallassos sense Fronteres, amb la col·laboració de l'ICEC.Un repàs professional i personal de la figura de Jaume Mateu, més conegut com a Tortell Poltrona, i la seva peculiar manera d'entendre el món. A partir del trencament estètic i de concepte que hi va haver a les arts escèniques arran de la fi de la dictadura, Jaume Mateu sorgeix amb una idea de pallasso i una concepció del circ absolutament revolucionàries, que contrasten fortament amb la grisor predominant a l'època. Manel Joseph, Lluís Pasqual, Jordi Jané, Rosa M. Malet, entre molts d'altres, ens expliquen l'evolució del pallasso i de l'home que hi ha al darrere, compromès amb la societat, i fundador de l'ONG Pallassos Sense Fronteres.Guió i direcció: Marcel·lí ParésProducció executiva: Sandra FornProducció executiva TVC: Jordi AmbròsDirector de fotografia: Ignasi LlobetMuntatge: Paula MorellóDisseny de so: Angelo VernuccioHi intervenen: Lluís Pasqual, Montserrat Trias, Jordi Jané, Albert Pla, Manel Joseph, Iris Mur, Rosa Peláez, Claret Papiol, Manel Trias, Pep Callau, Jaume Mateu, Joan Rosés, Marcel Barrera, Roc Mateu, Rosa Maria Malet, Luara Mateu, Blai Mateu, Camille Decourtye, Carles Requena, Jordi Saban 'Sabanni', Joan Garriga.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  </programme>
+  <programme start="20261212121032 +0100" channel="c33.cat" stop="20261212125801 +0100">
+    <title>La Renaixença</title>
+    <sub-title>El radar</sub-title>
+    <desc>En un rànquing d''objectes més odiats del món', el radar segurament estaria dins del TOP5, clarament. Seguretat? Sí. Emprenyada quan t'arriba la multa? De les més grosses. Avui dediquem el capítol al radar. Necessitem desfogar-nos. Pugen a l'escenari de 'La Renaixença' i xerrem des de l'escó amb la P.A.W.N. Gang. Es feia trap al segle XIX? Segurament, no, però al nostre escenari, sí. Sortim a passejar amb en Chök, un brac alemany de Gurb, pel duel de Carabanchel, el 1870.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
