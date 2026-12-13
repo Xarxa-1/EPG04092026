@@ -3,40 +3,37 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261213034209 +0100" channel="tv3uhd.cat" stop="20261213050000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261213153844 +0100" channel="tv3uhd.cat" stop="20261213210000 +0100">
+    <title>La Marató de 3Cat</title>
+    <sub-title>La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
+    <desc>Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
+    <category>ESPECIALS</category>
   </programme>
-  <programme start="20261213050000 +0100" channel="tv3uhd.cat" stop="20261213060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Xavi Maureta</sub-title>
-    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <category>JAZZ</category>
+  <programme start="20261213210000 +0100" channel="tv3uhd.cat" stop="20261213220816 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261213034208 +0100" channel="tvi.cat" stop="20261213050000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261213170831 +0100" channel="tvi.cat" stop="20261213210000 +0100">
+    <title>La Marató de 3Cat</title>
+    <sub-title>- La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261213050000 +0100" channel="tvi.cat" stop="20261213060001 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Xavi Maureta</sub-title>
-    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <category>JAZZ</category>
+  <programme start="20261213210000 +0100" channel="tvi.cat" stop="20261213220816 +0100">
+    <title>Telenotícies vespre</title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261213010000 +0100" channel="324.cat" stop="20261213060000 +0100">
+  <programme start="20261213163000 +0100" channel="324.cat" stop="20261213183000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261213060000 +0100" channel="324.cat" stop="20261213070000 +0100">
+  <programme start="20261213183000 +0100" channel="324.cat" stop="20261213200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +41,43 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261213024540 +0100" channel="esport3.cat" stop="20261213041535 +0100">
-    <title>Futbol sala</title>
-    <sub-title>Palma Futsal-Barça / Primera Divisió / J12</sub-title>
-    <desc>Els blaugranes, segons a la classificació, visiten la pista del líder. El conjunt mallorquí ha guanyat els 11 partits que ha disputat.</desc>
+  <programme start="20261213185332 +0100" channel="esport3.cat" stop="20261213203921 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261213041535 +0100" channel="esport3.cat" stop="20261213061806 +0100">
-    <title>Futbol</title>
-    <sub-title>Madrid CFF-FC Badalona Women / Lliga F / J14</sub-title>
-    <desc>Si aconsegueixen la victòria, que seria la 3a consecutiva, les badalonines podrien pujar fins a la 8a posició. Les madrilenyes són 5es amb 5 punts més.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261213203921 +0100" channel="esport3.cat" stop="20261213211424 +0100">
+    <title>Esport Club Cap de Setmana</title>
+    <sub-title>Esport Club</sub-title>
+    <desc>Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261213035825 +0100" channel="sx3.cat" stop="20261213040825 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>La pel·lícula d'en Zip</sub-title>
-    <desc>A l'aventura poptàstica d'avui, els amics volen fer les seves pròpies pel·lícules, però a en Zip li costa pensar una idea. Podrà fer la pel·lícula a temps per la gran nit de cinema?</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261213182258 +0100" channel="sx3.cat" stop="20261213185407 +0100">
+    <title>El xai Shaun: El vol abans de Nadal</title>
+    <desc>Són els dies de Nadal i el Pagès i el Blitzer, el seu gos fidel, se'n van a la ciutat, però com que s'emporten en Timmy sense voler, en Shaun i el ramat d'ovelles l'hauran d'anar a buscar. A la ciutat, una nena que es diu Ella s'emporta en Timmy a casa i, una vegada més, el ramat haurà de rumiar una missió de rescat. Però l'Ella, que és una mica trapella, es pensa que en Timmy és una joguina molt realista i no està disposada a renunciar-hi. Els embolics i l'enrenou estant servits, i al final la colla rebrà la inestimable col·laboració del Blitzer per tornar a casa, amb trineu volador inclòs.</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261213040825 +0100" channel="sx3.cat" stop="20261213041825 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>L'estany de la granota</sub-title>
-    <desc>En l'aventura poptàstica d'avui, el Hooper es fa amic d'una granota que es diu Rauqui. El Hooper té moltes ganes de passar tot el dia amb la seva nova amiga, però s'adona que la Rauqui necessita una casa. El Hooper serà capaç de fer-li una casa abans que se'n vagi?</desc>
+  <programme start="20261213185407 +0100" channel="sx3.cat" stop="20261213190047 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Quan la calor és insuportable</sub-title>
+    <desc>Avui és un dia d'aquells que no hi ha manera que s'acabi. Fa una calor que no s'aguanta i en Shaun i companyia ja no saben què fer per refrescar-se. De fet, sí que saben què fer. Es podrien anar a remullar a l'estany, però resulta que el granger hi està prenent el sol i el té tot per ell. Com s'ho poden fer? Segur que en Shaun ja en té alguna de pensada...</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261213031623 +0100" channel="c33.cat" stop="20261213044407 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>- 10 dies més sense la mama</sub-title>
+  <programme start="20261213175741 +0100" channel="c33.cat" stop="20261213182345 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>- El mont Fuji. Una tradició japonesa</sub-title>
     <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261213044407 +0100" channel="c33.cat" stop="20261213053113 +0100">
-    <title>La Renaixença</title>
-    <sub-title>El compàs</sub-title>
-    <desc>Tots hem fet servir el compàs durant la nostra època escolar. Alguns amb més destresa que d'altres, però tots l'hem fet servir alguna vegada per punxar la goma d'esborrar. En això segur que coincidim. Els músics també en fan servir un de compàs, però no és el mateix. Ens visita en Llorenç Barba, responsable del refugi Vicenç Barber de Montserrat. Fa'passejades' de 45 minuts fins al refugi diàriament pujant més de 200 kg a l'esquena cada setmana. A 'Històries per passejar el gos' anem amb la Dobby fins al 1960, a la catàstrofe de Nedelin.</desc>
-    <category>ALTRES</category>
+  <programme start="20261213182345 +0100" channel="c33.cat" stop="20261213184931 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>- Aogashima. Els secrets de l'illa perduda</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
 </tv>
