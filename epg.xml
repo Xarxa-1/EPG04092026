@@ -3,84 +3,86 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261212113016 +0100" channel="tv3uhd.cat" stop="20261212143000 +0100">
-    <title>Retorn Carles Puigdemont</title>
-    <sub-title>Retorn de Carles Puigdemont</sub-title>
-    <desc>Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
-    <category>ESPECIALS INFORMATIUS</category>
-  </programme>
-  <programme start="20261212143000 +0100" channel="tv3uhd.cat" stop="20261212154105 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261213034209 +0100" channel="tv3uhd.cat" stop="20261213050000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261213050000 +0100" channel="tv3uhd.cat" stop="20261213060000 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>Xavi Maureta</sub-title>
+    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
+    <category>JAZZ</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261212113016 +0100" channel="tvi.cat" stop="20261212143000 +0100">
-    <title>Retorn Carles Puigdemont</title>
-    <sub-title>Retorn de Carles Puigdemont</sub-title>
-    <desc>Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
-    <category>ESPECIALS INFORMATIUS</category>
-  </programme>
-  <programme start="20261212143000 +0100" channel="tvi.cat" stop="20261212154105 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261213034208 +0100" channel="tvi.cat" stop="20261213050000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261213050000 +0100" channel="tvi.cat" stop="20261213060001 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>Xavi Maureta</sub-title>
+    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
+    <category>JAZZ</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261212113000 +0100" channel="324.cat" stop="20261212143000 +0100">
-    <title>Retorn Carles Puigdemont</title>
-    <sub-title>Retorn de Carles Puigdemont</sub-title>
-    <desc>Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261213010000 +0100" channel="324.cat" stop="20261213060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261212143000 +0100" channel="324.cat" stop="20261212163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261213060000 +0100" channel="324.cat" stop="20261213070000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261212112209 +0100" channel="esport3.cat" stop="20261212125500 +0100">
-    <title>Onze</title>
-    <sub-title>El somni de la Champions; Flick, 2031?; Delmàs, Fàbregas i Nin</sub-title>
-    <desc>Míriam Riau fa tertúlia amb Lluis Carrasco, Juli Garcia, Laia Bonals i Santi Ovalle. Parlem del desig de Laporta de mantenir Flick fins a final de mandat i la pressió del Barça per guanyar la Champions. Fem la prèvia del Màlaga-Barça amb Àlex Delmàs, ens visita Joan Fàbregas i acabem amb Òscar Nin i Les Golfes de l'Onze. </desc>
-    <category>MAGAZINE</category>
-  </programme>
-  <programme start="20261212125500 +0100" channel="esport3.cat" stop="20261212144137 +0100">
+  <programme start="20261213024540 +0100" channel="esport3.cat" stop="20261213041535 +0100">
     <title>Futbol sala</title>
     <sub-title>Palma Futsal-Barça / Primera Divisió / J12</sub-title>
     <desc>Els blaugranes, segons a la classificació, visiten la pista del líder. El conjunt mallorquí ha guanyat els 11 partits que ha disputat.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
+  <programme start="20261213041535 +0100" channel="esport3.cat" stop="20261213061806 +0100">
+    <title>Futbol</title>
+    <sub-title>Madrid CFF-FC Badalona Women / Lliga F / J14</sub-title>
+    <desc>Si aconsegueixen la victòria, que seria la 3a consecutiva, les badalonines podrien pujar fins a la 8a posició. Les madrilenyes són 5es amb 5 punts més.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261212115524 +0100" channel="sx3.cat" stop="20261212122855 +0100">
-    <title>Tik Tak Factory</title>
-    <sub-title>Decoració per a l'arbre de Nadal</sub-title>
-    <desc>Ja és Nadal al taller de Tik Tak Factory! I ho volem celebrar amb tres capítols especials carregats de reptes, manualitats i un munt de sorpreses nadalenques. Tant si ja heu guarnit l'arbre de casa com si no, atents perquè us donarem un munt d'idees per decorar-lo! La Daniela, el Ganeix i la Jana, tres dels millors tiktartistes de la darrera temporada, tornen al taller per competir per un repte molt nadalenc: crear la decoració més espectacular per a l'arbre de Nadal. L'hauran de fer seguint les consignes que els marqui la Crafty, que s'ha renovat per a l'ocasió. A més, hauran d'estar atents a les malifetes d'un nou personatge molt especial que no els hi posarà gens fàcil, el Follet Entremaliat, que a banda de ser especialista en Nadal, i a fer la guitza, també formarà part del jurat.</desc>
-    <category>ALTRES</category>
+  <programme start="20261213035825 +0100" channel="sx3.cat" stop="20261213040825 +0100">
+    <title>Pop, la ciutat de paper</title>
+    <sub-title>La pel·lícula d'en Zip</sub-title>
+    <desc>A l'aventura poptàstica d'avui, els amics volen fer les seves pròpies pel·lícules, però a en Zip li costa pensar una idea. Podrà fer la pel·lícula a temps per la gran nit de cinema?</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261212122855 +0100" channel="sx3.cat" stop="20261212124127 +0100">
-    <title>Betapodcast</title>
-    <sub-title>Una postal de Nadal i un gran temperi</sub-title>
-    <desc>Hi ha molt de soroll al magatzem i no podem dormir, no sabem d'on surt! El Grau ha fet una postal de Nadal amb fil i agulla i ens ensenya com fer-la. Tenim la visita inesperada de l'Aina da Silva.</desc>
-    <category>ALTRES</category>
+  <programme start="20261213040825 +0100" channel="sx3.cat" stop="20261213041825 +0100">
+    <title>Pop, la ciutat de paper</title>
+    <sub-title>L'estany de la granota</sub-title>
+    <desc>En l'aventura poptàstica d'avui, el Hooper es fa amic d'una granota que es diu Rauqui. El Hooper té moltes ganes de passar tot el dia amb la seva nova amiga, però s'adona que la Rauqui necessita una casa. El Hooper serà capaç de fer-li una casa abans que se'n vagi?</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261212111036 +0100" channel="c33.cat" stop="20261212121032 +0100">
-    <title>Tortell Poltrona, sense fronteres</title>
-    <desc>'TORTELL POLTRONA, SENSE FRONTERES' (2016), una producció de Films de l'Orient en coproducció amb Televisió de Catalunya i Pallassos sense Fronteres, amb la col·laboració de l'ICEC.Un repàs professional i personal de la figura de Jaume Mateu, més conegut com a Tortell Poltrona, i la seva peculiar manera d'entendre el món. A partir del trencament estètic i de concepte que hi va haver a les arts escèniques arran de la fi de la dictadura, Jaume Mateu sorgeix amb una idea de pallasso i una concepció del circ absolutament revolucionàries, que contrasten fortament amb la grisor predominant a l'època. Manel Joseph, Lluís Pasqual, Jordi Jané, Rosa M. Malet, entre molts d'altres, ens expliquen l'evolució del pallasso i de l'home que hi ha al darrere, compromès amb la societat, i fundador de l'ONG Pallassos Sense Fronteres.Guió i direcció: Marcel·lí ParésProducció executiva: Sandra FornProducció executiva TVC: Jordi AmbròsDirector de fotografia: Ignasi LlobetMuntatge: Paula MorellóDisseny de so: Angelo VernuccioHi intervenen: Lluís Pasqual, Montserrat Trias, Jordi Jané, Albert Pla, Manel Joseph, Iris Mur, Rosa Peláez, Claret Papiol, Manel Trias, Pep Callau, Jaume Mateu, Joan Rosés, Marcel Barrera, Roc Mateu, Rosa Maria Malet, Luara Mateu, Blai Mateu, Camille Decourtye, Carles Requena, Jordi Saban 'Sabanni', Joan Garriga.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261213031623 +0100" channel="c33.cat" stop="20261213044407 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- 10 dies més sense la mama</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261212121032 +0100" channel="c33.cat" stop="20261212125801 +0100">
+  <programme start="20261213044407 +0100" channel="c33.cat" stop="20261213053113 +0100">
     <title>La Renaixença</title>
-    <sub-title>El radar</sub-title>
-    <desc>En un rànquing d''objectes més odiats del món', el radar segurament estaria dins del TOP5, clarament. Seguretat? Sí. Emprenyada quan t'arriba la multa? De les més grosses. Avui dediquem el capítol al radar. Necessitem desfogar-nos. Pugen a l'escenari de 'La Renaixença' i xerrem des de l'escó amb la P.A.W.N. Gang. Es feia trap al segle XIX? Segurament, no, però al nostre escenari, sí. Sortim a passejar amb en Chök, un brac alemany de Gurb, pel duel de Carabanchel, el 1870.</desc>
+    <sub-title>El compàs</sub-title>
+    <desc>Tots hem fet servir el compàs durant la nostra època escolar. Alguns amb més destresa que d'altres, però tots l'hem fet servir alguna vegada per punxar la goma d'esborrar. En això segur que coincidim. Els músics també en fan servir un de compàs, però no és el mateix. Ens visita en Llorenç Barba, responsable del refugi Vicenç Barber de Montserrat. Fa'passejades' de 45 minuts fins al refugi diàriament pujant més de 200 kg a l'esquena cada setmana. A 'Històries per passejar el gos' anem amb la Dobby fins al 1960, a la catàstrofe de Nedelin.</desc>
     <category>ALTRES</category>
   </programme>
 </tv>
