@@ -3,40 +3,41 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261215040000 +0100" channel="tv3uhd.cat" stop="20261215050000 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>August Tharrats</sub-title>
-    <desc>August Tharrats ha estat el pianista pioner del blues i el boogie-woogie al nostre país i ha format part de les formacions més representatives d'aquests estils en el context català. Des de fa anys, lidera el seu propi trio, amb què ha gravat tres àlbums i ha creat un blues amb accent de swing, que ens orienta al jazz clàssic. L'acompanyen Jaume Badrenes als saxos, Jordi Mestres al contrabaix i Anton Jarl a la bateria.</desc>
-    <category>ALTRES</category>
+  <programme start="20261216000327 +0100" channel="tv3uhd.cat" stop="20261216004432 +0100">
+    <title>Documental</title>
+    <sub-title>Aquells dies de glòria</sub-title>
+    <desc>Diumenge, 22 de juliol de 2012'AQUELLS DIES DE GLÒRIA''Era la construcció d'una ciutat... Era un gran projecte, i tothom en participava, d'aquest gran projecte... ', ens diu l'escriptor Eduardo Mendoza, 20 anys després dels Jocs Olímpics de Barcelona.'Les molèsties eren part de la diversió i el diumenge la gent sortia en familia a veure les obres ' D'aquesta manera, l'escriptor Eduardo Mendoza recorda la transformació anímica que per a Barcelona i per a Catalunya van suposar els Jocs del 92, el tema que aborda el '30 minuts'd'aquest diumenge.Amb el titol 'Aquells dies de glòria', el reportatge vol fer reviure les sensacions, les emocions i les inquietuds que cadascú, en funció de la seva edat, va experimentar durant els sis anys que separen la nominació olimpica de la celebració dels jocs. Els ciutadans, la gent i la il.lusió d'estrenar una ciutat nova que finalment s'obre al mar són els protagonistes del reportatge. En el rerefons del programa es recorda que aquella gran transformació urbanistica i anímica de Barcelona va ser una obra col.lectiva incentivada des del món politic. Un fet que pot sorprendre les generacions joves. En aquest sentit, el fill de vint anys d'una voluntària de Navarcles que durant els jocs estava embarassada diu: 'Avui dia estem en un món molt individualista i penso que és molt important que aleshores hi hagués un moviment col.lectiu com aquell. Se'm fa dificil imaginar que la politica fos l'incentiu d'aquell moviment perquè avui, quan un politic et demana una cosa, sembla que et vulgui enganyar'En el reportatge, politics i gent que va tenir un paper determinant en tot els procés olimpic (gestació, nominació, transformació urbanística i jocs) alternen els seus records amb gent anónima, i tots ells conjuntament reconstrueixen una mena de mosaic col.lectiu com el que fa vint anys va fer realitat aquell esdeveniment. Pasqual Maragall obre el reportatge recordant la importància del mar per a Barcelona, i afirm</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261215050000 +0100" channel="tv3uhd.cat" stop="20261215060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Gabriel Amargant</sub-title>
-    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <category>JAZZ</category>
+  <programme start="20261216004432 +0100" channel="tv3uhd.cat" stop="20261216024801 +0100">
+    <title>Documental</title>
+    <sub-title>- Bicicleta cullera poma</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261215040000 +0100" channel="tvi.cat" stop="20261215050000 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>- August Tharrats</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261216000327 +0100" channel="tvi.cat" stop="20261216004432 +0100">
+    <title>Documental</title>
+    <sub-title>Aquells dies de glòria</sub-title>
+    <desc>Diumenge, 22 de juliol de 2012'AQUELLS DIES DE GLÒRIA''Era la construcció d'una ciutat... Era un gran projecte, i tothom en participava, d'aquest gran projecte... ', ens diu l'escriptor Eduardo Mendoza, 20 anys després dels Jocs Olímpics de Barcelona.'Les molèsties eren part de la diversió i el diumenge la gent sortia en familia a veure les obres ' D'aquesta manera, l'escriptor Eduardo Mendoza recorda la transformació anímica que per a Barcelona i per a Catalunya van suposar els Jocs del 92, el tema que aborda el '30 minuts'd'aquest diumenge.Amb el titol 'Aquells dies de glòria', el reportatge vol fer reviure les sensacions, les emocions i les inquietuds que cadascú, en funció de la seva edat, va experimentar durant els sis anys que separen la nominació olimpica de la celebració dels jocs. Els ciutadans, la gent i la il.lusió d'estrenar una ciutat nova que finalment s'obre al mar són els protagonistes del reportatge. En el rerefons del programa es recorda que aquella gran transformació urbanistica i anímica de Barcelona va ser una obra col.lectiva incentivada des del món politic. Un fet que pot sorprendre les generacions joves. En aquest sentit, el fill de vint anys d'una voluntària de Navarcles que durant els jocs estava embarassada diu: 'Avui dia estem en un món molt individualista i penso que és molt important que aleshores hi hagués un moviment col.lectiu com aquell. Se'm fa dificil imaginar que la politica fos l'incentiu d'aquell moviment perquè avui, quan un politic et demana una cosa, sembla que et vulgui enganyar'En el reportatge, politics i gent que va tenir un paper determinant en tot els procés olimpic (gestació, nominació, transformació urbanística i jocs) alternen els seus records amb gent anónima, i tots ells conjuntament reconstrueixen una mena de mosaic col.lectiu com el que fa vint anys va fer realitat aquell esdeveniment. Pasqual Maragall obre el reportatge recordant la importància del mar per a Barcelona, i afirm</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261215050000 +0100" channel="tvi.cat" stop="20261215060000 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>- Gabriel Amargant</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261216004432 +0100" channel="tvi.cat" stop="20261216024801 +0100">
+    <title>Documental</title>
+    <sub-title>Bicicleta cullera poma</sub-title>
+    <desc>Guanyador del Premi Gaudí, del Premi Goya i del Premi José María Forqué a la millor pel·lícula documental 2011. A la tardor del 2007, a Pasqual Maragall se li diagnostica Alzheimer. Superat el cop inicial, ell i la seva família inicien una croada contra la malaltia, i, des del primer moment, aquesta pel·lícula es converteix en testimoni d'excepció. Amb intel·ligència, sinceritat i bon humor, Maragall es deixa retratar juntament amb la seva família i els metges per deixar constància del dia a dia de la seva lluita personal.'Sense ficció' estrena a la televisió aquest treball que ha recollit diversos premis: el Gaudí, el Goya i el José María Forqué. El documental de Carles Bosch ha suposat dos anys de seguiment de Pasqual Maragall i de la seva família, que han obert les portes a l'autor. Aquest fet ha permès a Bosch fer un retrat íntim d'un pacient excepcional disposat que els científics trobin la cura abans que la xifra de 26 milions de malalts de tot el món es multipliqui per 10. Una pel·lícula dura, però optimista malgrat tot, i que arriba a la televisió després d'un recorregut d'èxit per les sales de cinema.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261215010000 +0100" channel="324.cat" stop="20261215060000 +0100">
+  <programme start="20261216003000 +0100" channel="324.cat" stop="20261216010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261215060000 +0100" channel="324.cat" stop="20261215080000 +0100">
+  <programme start="20261216010000 +0100" channel="324.cat" stop="20261216060000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +45,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261215041827 +0100" channel="esport3.cat" stop="20261215043306 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261216002814 +0100" channel="esport3.cat" stop="20261216021149 +0100">
+    <title>Futbol</title>
+    <sub-title>Reial Saragossa-FC Barcelona / Copa / Setzens</sub-title>
+    <desc>Eliminatòria dels setzens de final, a un sol partit. El Barça és el rei de copes amb 31 títols, i s'estrena a l'edició 26-27 contra un històric en hores baixes. El Saragossa juga a Primera Federació, la tercera divisió espanyola. </desc>
+    <category>ESPECIALS</category>
   </programme>
-  <programme start="20261215043306 +0100" channel="esport3.cat" stop="20261215044300 +0100">
-    <title>Sala de Premsa</title>
-    <sub-title>Hansi Flick / Prèvia Saragossa-Barça / Copa</sub-title>
-    <desc>Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261216021149 +0100" channel="esport3.cat" stop="20261216034705 +0100">
+    <title>Futbol</title>
+    <sub-title>Post Reial Saragossa-FC Barcelona / Copa / Setzens</sub-title>
+    <desc>L'anàlisi i les reaccions dels protagonistes d'aquesta eliminatòria a la Copa corresponent als setzens de final.</desc>
+    <category>ESPECIALS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261215042410 +0100" channel="sx3.cat" stop="20261215043539 +0100">
-    <title>La família Teixó-Guineu</title>
-    <sub-title>Una caminada amb en Basile</sub-title>
-    <desc>En Pinxo, la Guineta i pare d'ella, en Basile, van a fer una caminada pel bosc. En Basile els promet que els ensenyarà una gran sorpresa. I en Pinxo comença a fer volar coloms, fins al punt que s'imagina coses impossibles de fer. Tot i així es queda bocabadat davant de la sorpresa que els ha preparat en Basile.</desc>
+  <programme start="20261216003508 +0100" channel="sx3.cat" stop="20261216004608 +0100">
+    <title>Els barrufets (3D)</title>
+    <sub-title>El Gargamel perd la xaveta</sub-title>
+    <desc>La mare del Gargamel vol que deixi d'empaitar barrufets i que busqui una bruixa malvada per casar-s'hi. Veient que el bruixot no té cap interès a enamorar-se, li dona una galeta amb unes gotes de poció d'amor perquè s'enamori de la primera bruixa que vegi al congrés de màgia negra on va. Però el Gargamel es menja la galeta enmig del bosc i perd el cap per la Leaf.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261215043539 +0100" channel="sx3.cat" stop="20261215044709 +0100">
-    <title>La família Teixó-Guineu</title>
-    <sub-title>Una nit fora de casa</sub-title>
-    <desc>En Martís convida en Pinxo a dormir a casa seva per veure la nit de les llumetes, però abans en Pinxo ha de demanar permís al seu pare. Normalment aquestes coses les demana a la Marguerite, però justament avui ella no és a casa i l'Edmond està de molt mal humor, perquè ha trobat unes lleixes de casa plenes de corcs.</desc>
+  <programme start="20261216004608 +0100" channel="sx3.cat" stop="20261216005708 +0100">
+    <title>Els barrufets (3D)</title>
+    <sub-title>Bon dia de les innocentades!</sub-title>
+    <desc>Al poble Barrufet celebren el Dia de les Innocentades, una creació del Bromista perquè tots els barrufets es puguin fer bromes entre ells. Però quan veu que ell s'ha convertit en el blanc de les bromes dels altres i que els seus regals explosius no tenen l'èxit d'abans, es comença a empipar. El Gargamel, que sap el que passa, escampa tot de regals encantats pel bosc per capturar els barrufets.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261215041418 +0100" channel="c33.cat" stop="20261215043915 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>Mayotte. El naixement d'un gegant submarí</sub-title>
-    <desc>Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat.Página 1 de 1</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261216002826 +0100" channel="c33.cat" stop="20261216020127 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- Ferides del passat</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261215043915 +0100" channel="c33.cat" stop="20261215052549 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Els dards</sub-title>
-    <desc>De punteria se'n té o no se'n té. Alguna vegada aniria bé tenir-ne, d'altres seria millor que no en tinguessin. Ara, si participes en un espectacle de circ, tots esperem que en tinguin de punteria. El 1990 neix la Federació Catalana de Dards, i es reconeix aquesta pràctica com a esport. Avui, doncs, parlem dels dards. Ens visita la Júlia Truyol, actriu i membre de la companyia de teatre La Calòrica. I sortim a passejar en Tam, un gos de la Vall d'en Bas, per l'intent d'assassinat del papa Joan Pau II.</desc>
-    <category>ALTRES</category>
+  <programme start="20261216020127 +0100" channel="c33.cat" stop="20261216024537 +0100">
+    <title>Els habitants de la fi del món</title>
+    <sub-title>Colòmbia</sub-title>
+    <desc>Acompanyem l'experimentat Ben Fogle en la seva visita a la música Vanessa Forero (39), on esbrinarà què va portar la seva amfitriona a abandonar el seu Yorkshire natal per viure en una remota muntanya a Sud-amèrica. Coneixerà els esdeveniments que vinculen la Vanessa al passat violent de Colòmbia, i descobrirà com la preciosa llar que s'ha construït l'ajuda a guarir-se les ferides. En Ben es troba amb la Vanessa a les profunditats de la Sierra Nevada de Santa Marta, una serralada aïllada al nord del país. Allà descobreix la seva llar màgica, una antiga pastura descuidada convertida en un idíl·lic santuari de muntanya.Junts, s'encarreguen de fer millores a la llar i al vessant escarpat de la muntanya, des d'un telefèric nou fins a la construcció de parets; i també reben la visita d'un líder indígena. En Ben ajuda la Vanessa a compondre música i escolta una de les històries de supervivència més extraordinàries que ha sentit mai.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
