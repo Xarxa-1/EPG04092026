@@ -3,38 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261214080014 +0100" channel="tv3uhd.cat" stop="20261214103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261215040000 +0100" channel="tv3uhd.cat" stop="20261215050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>August Tharrats</sub-title>
+    <desc>August Tharrats ha estat el pianista pioner del blues i el boogie-woogie al nostre país i ha format part de les formacions més representatives d'aquests estils en el context català. Des de fa anys, lidera el seu propi trio, amb què ha gravat tres àlbums i ha creat un blues amb accent de swing, que ens orienta al jazz clàssic. L'acompanyen Jaume Badrenes als saxos, Jordi Mestres al contrabaix i Anton Jarl a la bateria.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261214103000 +0100" channel="tv3uhd.cat" stop="20261214135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261215050000 +0100" channel="tv3uhd.cat" stop="20261215060000 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>Gabriel Amargant</sub-title>
+    <desc>Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
+    <category>JAZZ</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261214080014 +0100" channel="tvi.cat" stop="20261214103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261215040000 +0100" channel="tvi.cat" stop="20261215050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>- August Tharrats</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261214103000 +0100" channel="tvi.cat" stop="20261214135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261215050000 +0100" channel="tvi.cat" stop="20261215060000 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>- Gabriel Amargant</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261214080000 +0100" channel="324.cat" stop="20261214103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+  <programme start="20261215010000 +0100" channel="324.cat" stop="20261215060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261214103000 +0100" channel="324.cat" stop="20261214120000 +0100">
+  <programme start="20261215060000 +0100" channel="324.cat" stop="20261215080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,46 +44,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261214064359 +0100" channel="esport3.cat" stop="20261214094431 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261215041827 +0100" channel="esport3.cat" stop="20261215043306 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261214094431 +0100" channel="esport3.cat" stop="20261214102841 +0100">
-    <title>Els habitants de la fi del món</title>
-    <sub-title>Colòmbia</sub-title>
-    <desc>Acompanyem l'experimentat Ben Fogle en la seva visita a la música Vanessa Forero (39), on esbrinarà què va portar la seva amfitriona a abandonar el seu Yorkshire natal per viure en una remota muntanya a Sud-amèrica. Coneixerà els esdeveniments que vinculen la Vanessa al passat violent de Colòmbia, i descobrirà com la preciosa llar que s'ha construït l'ajuda a guarir-se les ferides. En Ben es troba amb la Vanessa a les profunditats de la Sierra Nevada de Santa Marta, una serralada aïllada al nord del país. Allà descobreix la seva llar màgica, una antiga pastura descuidada convertida en un idíl·lic santuari de muntanya.Junts, s'encarreguen de fer millores a la llar i al vessant escarpat de la muntanya, des d'un telefèric nou fins a la construcció de parets; i també reben la visita d'un líder indígena. En Ben ajuda la Vanessa a compondre música i escolta una de les històries de supervivència més extraordinàries que ha sentit mai.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261215043306 +0100" channel="esport3.cat" stop="20261215044300 +0100">
+    <title>Sala de Premsa</title>
+    <sub-title>Hansi Flick / Prèvia Saragossa-Barça / Copa</sub-title>
+    <desc>Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261214080648 +0100" channel="sx3.cat" stop="20261214081936 +0100">
-    <title>Titó</title>
-    <sub-title>Excursió amb el torró d'Agramunt</sub-title>
-    <desc>Ja tenim el Nadal aquí! Segurament algun d'aquests dies hi haurà torrons de postres: torró de xocolata, torró de crema, torró d'ametlla...voleu saber com es fa el torró d'Agramunt? A l'excursió d'avui ho descobrirem!</desc>
-    <category>ALTRES</category>
+  <programme start="20261215042410 +0100" channel="sx3.cat" stop="20261215043539 +0100">
+    <title>La família Teixó-Guineu</title>
+    <sub-title>Una caminada amb en Basile</sub-title>
+    <desc>En Pinxo, la Guineta i pare d'ella, en Basile, van a fer una caminada pel bosc. En Basile els promet que els ensenyarà una gran sorpresa. I en Pinxo comença a fer volar coloms, fins al punt que s'imagina coses impossibles de fer. Tot i així es queda bocabadat davant de la sorpresa que els ha preparat en Basile.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261214081936 +0100" channel="sx3.cat" stop="20261214082930 +0100">
-    <title>Titó</title>
-    <sub-title>Excursió a buscar el Tió</sub-title>
-    <desc>S'acosta Nadal i ha arribat l'hora d'anar d'excursió a buscar el tió al bosc! Seguirem el rastre de peles de mandarines fins a trobar-lo. En JohnC li ha portat un cistell ple de menjar. S'ho acabarà tot?</desc>
-    <category>ALTRES</category>
+  <programme start="20261215043539 +0100" channel="sx3.cat" stop="20261215044709 +0100">
+    <title>La família Teixó-Guineu</title>
+    <sub-title>Una nit fora de casa</sub-title>
+    <desc>En Martís convida en Pinxo a dormir a casa seva per veure la nit de les llumetes, però abans en Pinxo ha de demanar permís al seu pare. Normalment aquestes coses les demana a la Marguerite, però justament avui ella no és a casa i l'Edmond està de molt mal humor, perquè ha trobat unes lleixes de casa plenes de corcs.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261214074037 +0100" channel="c33.cat" stop="20261214082759 +0100">
-    <title>El Foraster</title>
-    <sub-title>Llafranc</sub-title>
-    <desc>El Foraster s'avança a la temporada i es planta a Llafranc (321 habitants) uns dies abans que ho facin els turistes. En aquest poble del Baix Empordà tot són presses per enllestir els preparatius i aquí es toparà amb nervis, tensió i fins i tot algun estirabot. Això sí, comprovarà que les històries que comencen malament poden acabar bé. Aquí descobrirà dos pobles en un: el de l'estiu, la platja i les nits de passió al far; i el de l'hivern, el temporal, la pesca i la reflexió. El resultat: veïns que neixen, viuen i moren als hotels, un Rambo amb barretina, amigues de Rock Hudson i una vida abocada al mar que obligarà el Foraster a quedar-se una altra vegada mig despullat. </desc>
-    <category>VARIETATS</category>
+  <programme start="20261215041418 +0100" channel="c33.cat" stop="20261215043915 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Mayotte. El naixement d'un gegant submarí</sub-title>
+    <desc>Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat.Página 1 de 1</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261214082759 +0100" channel="c33.cat" stop="20261214092155 +0100">
-    <title>Katalonski</title>
-    <sub-title>Sao Paulo</sub-title>
-    <desc>Halldor Mar anirà a Sao Paulo en plena celebració del carnaval. Thaisa Bestetti el convidarà a la seva escola de samba, la Vai-Vai, i aniran al sambòdrom per veure aquesta festa monumental; amb la seva amiga Lili Mendoça aprendrà a fer una autèntica caipirinha brasilera; i després coneixerà la penya barcelonista de Sao Paulo mentre veuen el clàssic Reial Madrid-Barça; amb Raul Ribas visitarà una fàbrica on fan fuets i botifarres, una empresa familiar d'origen català, i coneixerà la seva dona, la fotògrafa Vanessa Zanforlin, una autèntica katalonski; anirà a casa de Núria Vives, que sotmetrà en Halldor a una sessió d'acupuntura; i amb Luciana Vilela i Jefferson Ribeiro, el presentador aprendrà a fer pole dance.</desc>
-    <category>Docu-Entreteniment</category>
+  <programme start="20261215043915 +0100" channel="c33.cat" stop="20261215052549 +0100">
+    <title>La Renaixença</title>
+    <sub-title>Els dards</sub-title>
+    <desc>De punteria se'n té o no se'n té. Alguna vegada aniria bé tenir-ne, d'altres seria millor que no en tinguessin. Ara, si participes en un espectacle de circ, tots esperem que en tinguin de punteria. El 1990 neix la Federació Catalana de Dards, i es reconeix aquesta pràctica com a esport. Avui, doncs, parlem dels dards. Ens visita la Júlia Truyol, actriu i membre de la companyia de teatre La Calòrica. I sortim a passejar en Tam, un gos de la Vall d'en Bas, per l'intent d'assassinat del papa Joan Pau II.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
