@@ -3,85 +3,86 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261217021729 +0100" channel="tv3uhd.cat" stop="20261217040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261217080015 +0100" channel="tv3uhd.cat" stop="20261217094000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261217040000 +0100" channel="tv3uhd.cat" stop="20261217050000 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Mario Cobo</sub-title>
-    <desc>Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
-    <category>ALTRES</category>
+  <programme start="20261217094000 +0100" channel="tv3uhd.cat" stop="20261217104500 +0100">
+    <title>Comiat del president Maragall</title>
+    <sub-title>Acte institucional</sub-title>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261217021729 +0100" channel="tvi.cat" stop="20261217040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261217080015 +0100" channel="tvi.cat" stop="20261217094000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261217040000 +0100" channel="tvi.cat" stop="20261217050000 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Mario Cobo</sub-title>
-    <desc>Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
-    <category>ALTRES</category>
+  <programme start="20261217094000 +0100" channel="tvi.cat" stop="20261217104500 +0100">
+    <title>Comiat del president Maragall</title>
+    <sub-title>Acte institucional</sub-title>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261217010000 +0100" channel="324.cat" stop="20261217060000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261217080000 +0100" channel="324.cat" stop="20261217094000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261217060000 +0100" channel="324.cat" stop="20261217080000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261217094000 +0100" channel="324.cat" stop="20261217103000 +0100">
+    <title>Comiat del president Maragall</title>
+    <sub-title>Acte institucional</sub-title>
+    <desc>Ariadna Oltra condueix un programa especial per seguir la cerimònia de comiat al 127è president de la Generalitat i alcalde de Barcelona, Pasqual Maragall. Una cerimònia solemne de comiat que té lloc al Palau de la Generalitat per acomiadar una de les figures polítiques clau de la història del nostre país.</desc>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261217005216 +0100" channel="esport3.cat" stop="20261217022417 +0100">
-    <title>Onze</title>
-    <sub-title>Catalanofòbia desfermada; 'El Predicador' i 'Onzeclopèdia'</sub-title>
-    <desc>Jordi Costa, Joan Poquí, Juli Garcia i Ivan San Antonio comenten el que va succeir a Saragossa en el partit de copa contra el Barça. L'Òscar Pérez-Dolz predica els manaments del bon culer. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261217081928 +0100" channel="esport3.cat" stop="20261217100021 +0100">
+    <title>Futbol</title>
+    <sub-title>Bayern de Múnic-FC Barcelona / Champions League / J6</sub-title>
+    <desc>Última jornada amb la primera posició a la fase de Lliga en joc. Les blaugranes són líders amb 2 punts més que les bavareses, i empatades amb el Lió.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261217022417 +0100" channel="esport3.cat" stop="20261217024440 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261217100021 +0100" channel="esport3.cat" stop="20261217104413 +0100">
+    <title>Ben Fogle: Retorn a la fi del món</title>
+    <sub-title>Tailàndia</sub-title>
+    <desc>En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261217020545 +0100" channel="sx3.cat" stop="20261217022541 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Enfrontament als portals de la distorsió!</sub-title>
-    <desc>Després de viatjar a través d'uns portals misteriosos, l'Ash, el Goh, la Chloe i la Maia es troben en un món paral·lel, on el flux invers del temps ha provocat la regressió dels Pokémons fins que s'han convertit novament en ous! Juntament amb els seus homòlegs del món paral·lel, l'Ash i els seus amics investiguen l'origen dels portals i troben dos Pokémon llegendaris, el Diaga i el Palkia, que combaten amb molta força. Després de derrotar el Team Rocket del món paral·lel, als nostres herois també els afecta la inversió del temps i es tornen més petits! Desesperats per aturar el combat dels Pokémon llegendaris i restaurar l'espaitemps, els nois comparteixen els seus sentiments amb el Dialga, el Palkia i el Pokémon singular Arceus, que apareix breument per apaivagar el conflicte. Quan tot recupera la normalitat, els nostres herois tornen a casa! </desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261217081959 +0100" channel="sx3.cat" stop="20261217083145 +0100">
+    <title>Titó</title>
+    <sub-title>Excursió a la Sagrada Família</sub-title>
+    <desc>Avui anem d'excursió a la Sagrada Família de Gaudí. Descobrirem que per dins és com un bosc on nosaltres som els ocells. En JohnC ens portarà fins a on canten les corals... i cantarem!</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261217022541 +0100" channel="sx3.cat" stop="20261217024655 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Gabriel Agreste</sub-title>
-    <desc>El Nathaniel i el Marc expliquen als amics que han pensat un pla perquè la Marinette declari el seu amor a l'Adrien. El pla s'ha de dur a terme a l'institut, que és l'únic lloc on el pare de l'Adrien no el controla. Però la Chloé grava la reunió i els amenaça d'explicar-ho tot al Gabriel perquè no deixi tornar l'Adrien a l'institut mai més. La Chloé està convidada a una festa a casa del Gabriel, l'únic lloc on la Marinette no pot entrar. Per sort compten amb la imaginació del Nathaniel i del Marc. La Marinette es disfressa de cambrer i entra a casa dels Agreste d'incògnit, però també s'hi presenta un supermalvat. Aconseguirà salvar la festa, Ladybug?</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261217083145 +0100" channel="sx3.cat" stop="20261217083936 +0100">
+    <title>A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title>A jugar amb el ninot de neu</sub-title>
+    <desc>En Titó i els Fa La La coneixen el Senyor Fred, un ninot de neu que corre el perill de desfer-se amb el sol. Seran capaços d'ajudar-lo entre tots abans no sigui massa tard?</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261217021019 +0100" channel="c33.cat" stop="20261217034213 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>- Assassinats a Bayeux</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261217081420 +0100" channel="c33.cat" stop="20261217090818 +0100">
+    <title>Katalonski</title>
+    <sub-title>Budapest</sub-title>
+    <desc>El pròxim destí porta el Halldor a la part de l'alt Budapest, perquè Zoltan Lengyel el portarà a fer un volt amb una avioneta petita; després es relaxaran als banys termals i parlaran de l'amor; Halldor acabarà cantant una versió preciosa d''Hallelujah', de Leonard Cohen, amb Zoltan a l'orgue; assistiran a una presentació de Luca Radosnai a la universitat i després en Halldor aprendrà danses tradicionals amb ella; Kata Varju li ensenyarà els secrets de la traducció i li presentarà la seva entranyable parella lingüística, un mariner jubilat; amb Feri Holyba en Halldor tocarà rock-n-roll abans de descobrir que hi ha bunyols de vent; les professores Maria Flamich i Rita Hoffman li explicaran la curiosa manera com van fer-se amigues de Montserrat Caballé; i anirà a casa del gran professor Kálmán Faluba, que li parlarà del mètode audiosexual per aprendre el català.</desc>
+    <category>Docu-Entreteniment</category>
   </programme>
-  <programme start="20261217034213 +0100" channel="c33.cat" stop="20261217042621 +0100">
-    <title>Els habitants de la fi del món</title>
-    <sub-title>Lincolnshire</sub-title>
-    <desc>En Ben es queda al Regne Unit i es dirigeix al nord d'Anglaterra per conèixer un altre estil de vida: la vida en furgoneta. Passa uns dies amb el seu amfitrió, en Paul, per saber per què va canviar la vida en una casa per la vida a la carretera. Descobreix que en Paul es va unir a una comunitat de nòmades a temps complet que viuen a la carretera i fora del sistema, al Regne Unit, i també s'adona dels reptes que comporta aquest moviment en auge. En Ben es troba amb en Paul al seu camió militar de 30 anys reconvertit, la Roxy. Junts, viatgen cap a la costa per passar la nit a la platja. En Ben està familiaritzat amb la gent que viu en furgonetes als Estats Units, però té curiositat per saber com és possible aquest estil de vida al Regne Unit amb les estrictes lleis d'acampada que té el país.</desc>
+  <programme start="20261217090818 +0100" channel="c33.cat" stop="20261217093508 +0100">
+    <title>Viure als Pirineus</title>
+    <sub-title>Un arqueòleg dels Pirineus (Tardor - Hivern)</sub-title>
+    <desc>La tardor, amb els seus càlids colors, acaba d'arribar a la Vall d'Aran, i la Maria Pau i en Pèir Cóts participen activament en tota activitat destinada a la recuperació i preservació de la cultura i llengua araneses.En Pèir està content, ha rebut un nou encàrrec, una nova obra d'excavació arqueològica que posarà a l'abast del públic fragments nous de la vida als Pirineus, però l'equip ha de treballar a contracorrent abans que les primeres neus ho impossibilitin i els aturin.Quan la neu dels cims ja ha aturat els treballs arqueològics, però encara no n'hi ha prou per provocar l'arribada del turisme de neu a la casa rural Helipa, la Maria Pau i en Pèir encara no tenen clients i ell ho aprofita per seguir investigant com van viure els seus avantpassats i en quina indústria havien de treballar per guanyar-se la vida.</desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
