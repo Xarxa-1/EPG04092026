@@ -3,84 +3,88 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261217143000 +0100" channel="tv3uhd.cat" stop="20261217153010 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261217201505 +0100" channel="tv3uhd.cat" stop="20261217210000 +0100">
+    <title>Està passant</title>
+    <desc>La Núria i el Jair parlen del comiat a Pasqual Maragall. L'Òscar Dalmau ens parla de ciència i l'Oye Sherman ens porta coses meravelloses de la televisió.</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
-  <programme start="20261217153010 +0100" channel="tv3uhd.cat" stop="20261217155223 +0100">
-    <title>Cuines</title>
-    <sub-title>Cremadet de torró</sub-title>
-    <desc>En Marc Ribas fa cremadets, unes postres tradicionals de les illes Balears. Són una pasta de full farcida de crema, però en Marc Ribas els farceix també de torró.</desc>
-    <category>CUINA</category>
+  <programme start="20261217210000 +0100" channel="tv3uhd.cat" stop="20261217220006 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261217143000 +0100" channel="tvi.cat" stop="20261217153010 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261217201505 +0100" channel="tvi.cat" stop="20261217210000 +0100">
+    <title>Està passant</title>
+    <desc>La Núria i el Jair parlen del comiat a Pasqual Maragall. L'Òscar Dalmau ens parla de ciència i l'Oye Sherman ens porta coses meravelloses de la televisió.</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
-  <programme start="20261217153010 +0100" channel="tvi.cat" stop="20261217155223 +0100">
-    <title>Cuines</title>
-    <sub-title>Cremadet de torró</sub-title>
-    <desc>En Marc Ribas fa cremadets, unes postres tradicionals de les illes Balears. Són una pasta de full farcida de crema, però en Marc Ribas els farceix també de torró.</desc>
-    <category>CUINA</category>
+  <programme start="20261217210000 +0100" channel="tvi.cat" stop="20261217220006 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261217143000 +0100" channel="324.cat" stop="20261217153000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261217200000 +0100" channel="324.cat" stop="20261217210000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261217153000 +0100" channel="324.cat" stop="20261217160000 +0100">
-    <title>3CatInfo en aranès</title>
-    <desc>Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
+  <programme start="20261217210000 +0100" channel="324.cat" stop="20261217220500 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261217150441 +0100" channel="esport3.cat" stop="20261217153133 +0100">
-    <title>GR Barcelona</title>
-    <sub-title>Menjant-nos la ciutat</sub-title>
-    <desc>'Som hereus d'una tradició centenària, cuinada a foc lent generació rere generació'.Res a dir-hi, perquè la cuina de Barcelona, i de Catalunya, és coneguda arreu del món i cada vegada és més important el turisme que arriba mogut per la gastronomia. Amb aquest gran recorregut el programa intentarà menjar-se la ciutat a través dels seus restaurants, mercats i terrasses. 'Menjant-nos la ciutat' entrarà a l'obrador del Daniel Jordà, un dels forners més creatius que hi ha actualment, anirà al mercat amb l'àvia Remei i aprendrà a fer el seu mític arròs amb bacallà sec, i acabarà de tapes per Ciutat Vella amb un dels cuiners més representatius de la gastronomia barcelonina, Carles Abellan.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261217190000 +0100" channel="esport3.cat" stop="20261217203043 +0100">
+    <title>Tot Costa</title>
+    <sub-title>Naufragi a Múnic</sub-title>
+    <desc>El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261217153133 +0100" channel="esport3.cat" stop="20261217155655 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>El Sakurajima. Viure sota la cendra</sub-title>
-    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta aI Japó, a l'illa de Kyushu, on hi ha el volcà Sakurajima. Entre d'altres coses, l'acompanyarem en la seva visita a la ciutat de Kagoshima, un lloc on els seus habitants han de netejar cada dia la cendra que els arriba del volcà i on es conreen els raves més grossos del món. També el seguirem per un túnel de 200 metres que s'endinsa dins del volcà fins a tocar del magma i en un simulacre d'evacuació que mobilitza cada any 7.000 persones.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261217203043 +0100" channel="esport3.cat" stop="20261217210431 +0100">
+    <title>Esport Club</title>
+    <sub-title>La Copa, derrota del Barça a Múnic i tertúlia</sub-title>
+    <desc>Sant Andreu, Reus i Girona, eliminats de la Copa. El Barça femení acaba la fase de grups de la Champions quart després de perdre al camp del Bayern de Múnic (4-2). En parlem amb Mireia Vera. 'Històries del futbol' amb Marc Mayola i tertúlia. Ens acompanyen Joanjo Pallàs, Laia Cervelló i Raúl Fuentes</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261217151005 +0100" channel="sx3.cat" stop="20261217153224 +0100">
-    <title>Bola de drac</title>
-    <sub-title>La primera part del viatge</sub-title>
-    <desc>La Bulma i en Son Goku fan quilòmetres fins que es fa fosc. Ella fa una casa amb una altra de les càpsules i en Son Goku es pensa que és una bruixa. Un cop dins, la Bulma banya en Son Goku i s'adona que la cua del nen no és un adorn extravagant, tal com havia cregut, sinó una cua de veritat. En Son Goku entra al lavabo mentre la Bulma es banya i li pregunta per què té un segon darrere al pit. La Bulma li explica que no és un darrere, que, justament, es diuen 'pits' i li clava una escridassada i li llança una ampolla de xampú al cap. En Son Goku constata que la Bulma menja coses molt estranyes i surt a caçar-se el sopar. Topa amb dos dels agents del malvat emperador Pilaf que també busquen les Boles de Drac. En Son Goku caça un llop i se'l fa a l'ast. Ja amb la panxa plena, torna a la casa-càpsula i se'n va a dormir. Es desperta en plena nit i recorda amb enyorança que, de més petit, feia servir el seu avi de coixí. Intenta fer el mateix posant el cap entre les cames de la Bulma i s'adona que hi ha alguna diferència anatòmica. Li treu les calces a la noia per inspeccionar-la detingudament i queda horroritzat en veure que li falta una cosa. La Bulma es desperta alarmada pel crit d'en Son Goku, però de seguida comprova que no falta cap bola de drac. Finalment es fa de dia i en Son Goku surt a fer una mica d'exercici. Troba la tortuga marina Umigame, que ja fa un any que es va perdre i demana a en Son Goku que l'ajudi a tornar a casa. En Son Goku hi accedeix i la Bulma, que sap que, si no vol renunciar a la Bola de Drac d'en Son Goku, no li queda altre remei, els acompanya.     </desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261217201713 +0100" channel="sx3.cat" stop="20261217203912 +0100">
+    <title>Henry Danger</title>
+    <sub-title>Capità Mankini</sub-title>
+    <desc>El Capità Man i en Kid Danger recorren a en Frankini i a un arriscat intercanvi de cossos per intentar aturar els perillosos plans del videobloguer Go-Bro.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261217153224 +0100" channel="sx3.cat" stop="20261217155016 +0100">
-    <title>Bola de drac</title>
-    <sub-title>Els núvols del Follet Tortuga</sub-title>
-    <desc>En Son Goku porta Umigame cap al mar. Topen amb un monstre que els ataca amb una espasa, però en Son Goku el derrota fàcilment. Finalment, en Son Goku i la Bulma arriben al mar, i Umigame els diu que s'esperin, que va a buscar un amic. En Son Goku queda meravellat per la quantitat d'aigua que hi ha en el 'gran riu'. La Bulma s'ho passa molt bé jugant a la sorra. Umigame torna amb un curios ermità a sobre la closca. La tortuga explica al Follet Tortuga que en Son Goku l'ha ajudat a tornar al mar, i aquest, com a premi, dóna a en Son Goku el núvol Kinton, que només transporta persones de cor pur. La Bulma veu que l'ancià té una Bola de Drac i li demana que la hi doni, però el Follet Tortuga vol alguna cosa a canvi. La Bulma s'aixeca les faldilles creient que li ensenyarà les calces però, és clar, en Goku les hi ha tret durant la nit. El Follet Tortuga, molt agraït, li dóna la Bola de Drac.  </desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261217203912 +0100" channel="sx3.cat" stop="20261217210005 +0100">
+    <title>Henry Danger</title>
+    <sub-title>Escales amunt!</sub-title>
+    <desc>En Henry i en Ray intenten superar una interminable pujada d'escales per arribar a temps a un programa de cuina que s'està gravant a Andròmines i Més.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261217145934 +0100" channel="c33.cat" stop="20261217154626 +0100">
-    <title>La Renaixença</title>
-    <sub-title>El piano</sub-title>
-    <desc>Ens agrada el risc. Ens agrada tant que de tant en tant decidim dedicar els capítols a un instrument, per posar a prova la paciència dels músics del programa. Avui dediquem el capítol al piano, i només començar l'Arnau ja ens ha hagut de renyar. Ens visita un expert en aquest tema: en Jaume Norberto, afinador de pianos. Ens explica com és la seva feina, quants pianos té a casa seva i també una afició que l'ha portat a ser dels millors del món. Sortim amb en Brioix a passejar pels disturbis de Toronto del 1855.</desc>
-    <category>ALTRES</category>
+  <programme start="20261217200904 +0100" channel="c33.cat" stop="20261217205950 +0100">
+    <title>El gran camí</title>
+    <sub-title>El Camí de Sant Jaume</sub-title>
+    <desc>El camí de Santiago és la ruta de pelegrinatge més important d'Europa. L'han fet milions de persones durant segles per arribar fins a Santiago de Compostel·la i Fisterra (la fi del món), a Espanya. </desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261217154626 +0100" channel="c33.cat" stop="20261217161831 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Incendis forestals, adaptar-s'hi o morir</sub-title>
-    <desc>La superfície forestalActualment, la superfície forestal de Catalunya és del 61%, una de les més altes d'Europa. Aquesta situació que aparentment sembla beneficiosa pel medi ambient, se'ns pot girar en contra. Està comprovat que, quan la superfície forestal sobrepassa el 59% d'un territori, l'incendi pot ser devastador. I és que com més a prop estiguin els boscos entre si, més alt és el risc de propagació. Per tant, tenir bosc és bo però cal tenir en compte que com més bosc tinguem, més perill hi haurà. Com controlar el focEl foc té tres potes i les necessita totes tres, ja que si n'hi falta una, no hi ha flama. La primera pota és el combustible, hi ha d'haver alguna cosa per cremar. La segona és l'oxigen, perquè la combustió és una forma ràpida d'oxidació i sense oxigen no hi ha flama. I la tercera és la temperatura. En conseqüència, hi ha tres estratègies per apagar el foc: una consisteix a treure combustible del bosc, es fan tallafocs i cremes controlades. L'altra és baixar la temperatura, utilitzant un bon refrigerant, l'aigua. I l´última, asfixiar el foc, que és el que fa l'extintor. A plató, Jaume Vilalta representa les tres potes del foc amb tres espelmes. Per extreure combustible, talla el ble de l'espelma. Per baixar la temperatura utilitza aigua i l'espelma s'apaga. I per asfixiar el foc usa una campana de vidre que debilita la flama fins a apagar-la, ja que l'oxigen es consumeix. Comportament dels arbres davant del focSi, per una banda, tenim un tronc i, per l'altra, tenim un grapat de branquillons, quin dels dos cremarà abans? Els branquillons, efectivament, però, per què? El que crema són els gasos i no pas la fusta mentre encara és sòlida. Per això, els branquillons, en escalfar-se més ràpidament que un tronc, desprenen abans gasos, els quals reaccionen amb l'oxigen i produeixen la flama. Tanmateix, és important tenir present la forma de l'arbre, de les seves branques i les fulles en relació amb el seu comportament davan</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261217205950 +0100" channel="c33.cat" stop="20261217210207 +0100">
+    <title>SENSE FI CANAL 33</title>
+    <desc>Sense Descripció</desc>
+  </programme>
+  <channel id="oca3.cat">
+    <display-name>OCA3</display-name>
+  </channel>
+  <programme start="20261217185949 +0100" channel="oca3.cat" stop="20261217202944 +0100">
+    <title>Tot Costa</title>
+    <desc>El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
 </tv>
