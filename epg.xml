@@ -3,101 +3,85 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261216205000 +0100" channel="tv3uhd.cat" stop="20261216230232 +0100">
-    <title>Futbol</title>
-    <sub-title>Bayern de Múnic-FC Barcelona / Champions League / J6</sub-title>
-    <desc>Última jornada amb la primera posició a la fase de Lliga en joc. Les blaugranes són líders amb 2 punts més que les bavareses, i empatades amb el Lió.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261217021729 +0100" channel="tv3uhd.cat" stop="20261217040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261216230232 +0100" channel="tv3uhd.cat" stop="20261217002531 +0100">
-    <title>Joc de cartes</title>
-    <sub-title>El millor restaurant d'especialitat de Lleida</sub-title>
-    <desc>Aquesta setmana, 'Joc de cartes' fa parada a Lleida per descobrir quin restaurant defensa millor la seva especialitat. Quatre establiments amb propostes molt diferents competiran per convèncer els seus rivals i el nostre presentador i xef  Marc Ribas, que també puntuarà els participants i que, amb el mig punt del Plat Estrella, podria capgirar el resultat final. El primer destí és l'Amoca, on el gerent, Joan Gómez, lidera un restaurant amb història, obert des del 1961, que combina sabors autèntics amb un estil modern i una carta que evoluciona sense perdre les arrels. La segona parada és el Limo Restaurant, on Margot Rayme, propietària, vol consolidar el local com un referent de la cuina peruana a Lleida, amb una proposta que uneix producte fresc, tradició i tècnica. La tercera visita ens porta a l'Eat the World, on Alfonso Medina, copropietari, ofereix un viatge gastronòmic amb sabors d'arreu del món reunits en un sol lloc. Plats elaborats amb dedicació i servits en un espai que desprèn caràcter i personalitat. Finalment, el recorregut acaba al Tremola, on Iván Ruiz, copropietari, aposta per hamburgueses i milaneses casolanes, amb la voluntat de fer créixer el concepte i portar-lo més enllà de Lleida. Quatre restaurants, quatre estils i un únic repte: demostrar que la seva especialitat és insuperable. En joc hi ha el reconeixement, l'honor davant la competència i els 5.000 euros del premi. Qui aconseguirà convèncer rivals i jurat per alçar el títol de millor restaurant d'especialitat de Lleida? La resposta, en aquest nou episodi de 'Joc de cartes'. </desc>
+  <programme start="20261217040000 +0100" channel="tv3uhd.cat" stop="20261217050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Mario Cobo</sub-title>
+    <desc>Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
     <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261216204604 +0100" channel="tvi.cat" stop="20261216220136 +0100">
-    <title>Documental</title>
-    <sub-title>Em dic Violeta</sub-title>
-    <desc>'Em dic Violeta' (2019), una producció de THE MEDIAPRO STUDIO i POLAR STAR FILMS amb la col·laboració de DKISS, MOVISTAR+ i TELEVISIÓ DE CATALUNYAVioleta porta una vida normal en una família acomodada, amb uns pares afectuosos i amb tot el que el cor d'una noia de 11 anys podria desitjar. Però no sempre va ser la bonica nena que és avui: va néixer nen. Als 6 anys va desconcertar als seus pares (les famoses estrelles de cinema adult Nacho Vidal i Franceska Jaimes) en dir-los que volia dir-se i vestir-se com una nena. Ells, després del xoc inicial, van decidir acompanyar-la en el llarg i difícil camí que la portarà, algun dia, a convertir-se en dona.L'Alan no va tenir aquesta sort: tot i que la seva família li donava suport, la seva història va acabar en una tragèdia que va sacsejar el seu institut i la seva ciutat. Centrada sobretot en aquestes dues famílies, aquesta pel·lícula profundament emotiva mostra que hem avançat molt com a societat en acceptar els nens trans, però que encara queda molt camí per recórrer.Direcció: David Fernández de Castro i Marc ParramonGuió: David Fernández de CastroRealització: Marc ParramonProductors: Carles Brugueras i Joan ÚbedaProductor executiu TVC: Jodri AmbròsProductor delegat TVC: Daniel BareaDirectora fotografia: Anna MolinsMuntatge: Xavi ViñasDirectora de producció: Marieke van den Bersselaar i Pilar RazquínMúsica: Odil BrightLingüista: Núria ValldeperasGrafisme: Clara Pons</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261217021729 +0100" channel="tvi.cat" stop="20261217040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261216220136 +0100" channel="tvi.cat" stop="20261216225137 +0100">
-    <title>Gran Nord</title>
-    <sub-title>La línia</sub-title>
-    <desc>Arriba el temps de la sega de l'herba dels prats. I com cada any, tornen les disputes entre l'Ermengol i el Cullera -un habitant de la comarca amb molt mala fama- pel repartiment de l'herba del prat de la línia. L'Anna i el Pep proven de posar-hi pau, però la situació es complica de tal manera que no tindran més remei que recórrer a les solucions particulars del 'Llibre de privilegis'.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261217040000 +0100" channel="tvi.cat" stop="20261217050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Mario Cobo</sub-title>
+    <desc>Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261216200000 +0100" channel="324.cat" stop="20261216220500 +0100">
-    <title>Telenotícies vespre</title>
+  <programme start="20261217010000 +0100" channel="324.cat" stop="20261217060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261216220500 +0100" channel="324.cat" stop="20261217000000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261217060000 +0100" channel="324.cat" stop="20261217080000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261216195610 +0100" channel="esport3.cat" stop="20261216215251 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Telekom Bonn-Asisa Joventut / Champions League / J5</sub-title>
-    <desc>La Penya lidera el grup amb una victòria més que el conjunt alemany i, si torna a guanyar-lo com a Badalona (76-74), es classificaria directament per a la següent fase.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261217005216 +0100" channel="esport3.cat" stop="20261217022417 +0100">
+    <title>Onze</title>
+    <sub-title>Catalanofòbia desfermada; 'El Predicador' i 'Onzeclopèdia'</sub-title>
+    <desc>Jordi Costa, Joan Poquí, Juli Garcia i Ivan San Antonio comenten el que va succeir a Saragossa en el partit de copa contra el Barça. L'Òscar Pérez-Dolz predica els manaments del bon culer. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
+    <category>MAGAZINE</category>
   </programme>
-  <programme start="20261216215251 +0100" channel="esport3.cat" stop="20261216230000 +0100">
-    <title>Bàsquet</title>
-    <sub-title>FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
-    <desc>Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261217022417 +0100" channel="esport3.cat" stop="20261217024440 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261216203908 +0100" channel="sx3.cat" stop="20261216210010 +0100">
-    <title>Henry Danger</title>
-    <sub-title>Lletrejar no és fàcil</sub-title>
-    <desc>El Capità Man accepta el repte del doctor Minyak en un concurs de lletrejar, tot i que la seva poca traça amb les paraules l'obliga a buscar una manera ben peculiar de competir.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261217020545 +0100" channel="sx3.cat" stop="20261217022541 +0100">
+    <title>Viatges Pokémon</title>
+    <sub-title>Enfrontament als portals de la distorsió!</sub-title>
+    <desc>Després de viatjar a través d'uns portals misteriosos, l'Ash, el Goh, la Chloe i la Maia es troben en un món paral·lel, on el flux invers del temps ha provocat la regressió dels Pokémons fins que s'han convertit novament en ous! Juntament amb els seus homòlegs del món paral·lel, l'Ash i els seus amics investiguen l'origen dels portals i troben dos Pokémon llegendaris, el Diaga i el Palkia, que combaten amb molta força. Després de derrotar el Team Rocket del món paral·lel, als nostres herois també els afecta la inversió del temps i es tornen més petits! Desesperats per aturar el combat dels Pokémon llegendaris i restaurar l'espaitemps, els nois comparteixen els seus sentiments amb el Dialga, el Palkia i el Pokémon singular Arceus, que apareix breument per apaivagar el conflicte. Quan tot recupera la normalitat, els nostres herois tornen a casa! </desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261216210010 +0100" channel="sx3.cat" stop="20261216212257 +0100">
-    <title>One piece</title>
-    <sub-title>El combat de l'amor! El nou líder, en Sai, contra la Baby 5!</sub-title>
-    <desc>En Lao G i en Don Chinjao s'enfronten en un combat en què cada un mostra els seus atacs més forts, però un malentès provocat per la Baby 5 distreu en Sai i en Don Chinjao: aquesta distracció ajudarà en Lao G a sortir-ne victoriós?</desc>
+  <programme start="20261217022541 +0100" channel="sx3.cat" stop="20261217024655 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Gabriel Agreste</sub-title>
+    <desc>El Nathaniel i el Marc expliquen als amics que han pensat un pla perquè la Marinette declari el seu amor a l'Adrien. El pla s'ha de dur a terme a l'institut, que és l'únic lloc on el pare de l'Adrien no el controla. Però la Chloé grava la reunió i els amenaça d'explicar-ho tot al Gabriel perquè no deixi tornar l'Adrien a l'institut mai més. La Chloé està convidada a una festa a casa del Gabriel, l'únic lloc on la Marinette no pot entrar. Per sort compten amb la imaginació del Nathaniel i del Marc. La Marinette es disfressa de cambrer i entra a casa dels Agreste d'incògnit, però també s'hi presenta un supermalvat. Aconseguirà salvar la festa, Ladybug?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261216203347 +0100" channel="c33.cat" stop="20261216205954 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>- Islàndia. La màgia de la lava de Reykjanes</sub-title>
+  <programme start="20261217021019 +0100" channel="c33.cat" stop="20261217034213 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- Assassinats a Bayeux</sub-title>
     <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261216205954 +0100" channel="c33.cat" stop="20261216210219 +0100">
-    <title>SENSE FI CANAL 33</title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="oca3.cat">
-    <display-name>OCA3</display-name>
-  </channel>
-  <programme start="20261216183000 +0100" channel="oca3.cat" stop="20261216214505 +0100">
-    <title>Capella ardent del president Maragall</title>
-    <category>RETRANSMISSIONS ACTUALITAT</category>
-  </programme>
-  <channel id="oca4.cat">
-    <display-name>OCA4</display-name>
-  </channel>
-  <programme start="20261216195500 +0100" channel="oca4.cat" stop="20261216215955 +0100">
-    <title>Bàsquet</title>
-    <sub-title>- FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
-    <desc>Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261217034213 +0100" channel="c33.cat" stop="20261217042621 +0100">
+    <title>Els habitants de la fi del món</title>
+    <sub-title>Lincolnshire</sub-title>
+    <desc>En Ben es queda al Regne Unit i es dirigeix al nord d'Anglaterra per conèixer un altre estil de vida: la vida en furgoneta. Passa uns dies amb el seu amfitrió, en Paul, per saber per què va canviar la vida en una casa per la vida a la carretera. Descobreix que en Paul es va unir a una comunitat de nòmades a temps complet que viuen a la carretera i fora del sistema, al Regne Unit, i també s'adona dels reptes que comporta aquest moviment en auge. En Ben es troba amb en Paul al seu camió militar de 30 anys reconvertit, la Roxy. Junts, viatgen cap a la costa per passar la nit a la platja. En Ben està familiaritzat amb la gent que viu en furgonetes als Estats Units, però té curiositat per saber com és possible aquest estil de vida al Regne Unit amb les estrictes lleis d'acampada que té el país.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
