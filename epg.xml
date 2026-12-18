@@ -3,85 +3,84 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261218080012 +0100" channel="tv3uhd.cat" stop="20261218103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+  <programme start="20261218143000 +0100" channel="tv3uhd.cat" stop="20261218153010 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218103000 +0100" channel="tv3uhd.cat" stop="20261218135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261218153010 +0100" channel="tv3uhd.cat" stop="20261218155221 +0100">
+    <title>Cuines</title>
+    <sub-title>Arròs maqluba</sub-title>
+    <desc>L'arròs maqluba és un plat tradicional palestí que es cuina fent capes de verdures, carn i arròs en una cassola. Quan se serveix, es gira al revés i el resultat final es veu com un pastís. Si al tombar la cassola, surt bé, tothom us aplaudirà. Si surt malament, sempre podreu dir que heu inventat l'arròs maqluba desconstruït. </desc>
+    <category>CUINA</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261218080012 +0100" channel="tvi.cat" stop="20261218103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+  <programme start="20261218143000 +0100" channel="tvi.cat" stop="20261218153010 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218103000 +0100" channel="tvi.cat" stop="20261218135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261218153010 +0100" channel="tvi.cat" stop="20261218155221 +0100">
+    <title>Cuines</title>
+    <sub-title>Arròs maqluba</sub-title>
+    <desc>L'arròs maqluba és un plat tradicional palestí que es cuina fent capes de verdures, carn i arròs en una cassola. Quan se serveix, es gira al revés i el resultat final es veu com un pastís. Si al tombar la cassola, surt bé, tothom us aplaudirà. Si surt malament, sempre podreu dir que heu inventat l'arròs maqluba desconstruït. </desc>
+    <category>CUINA</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261218080000 +0100" channel="324.cat" stop="20261218090000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+  <programme start="20261218143000 +0100" channel="324.cat" stop="20261218153000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218090000 +0100" channel="324.cat" stop="20261218120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261218153000 +0100" channel="324.cat" stop="20261218160000 +0100">
+    <title>3CatInfo en aranès</title>
+    <desc>Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261218082316 +0100" channel="esport3.cat" stop="20261218090750 +0100">
-    <title>Aire Lliure</title>
-    <sub-title>Pedraforca, amb Joel Joan i Kilian Jornet</sub-title>
-    <desc>Joel Joan i Kilian Jornet seran els dos primers convidats de Núria Picas en l'estrena d 'Aire Lliure'. Amb l'actor pujarem fins el cim del Pedraforca i després viurem la Patum de Berga des de primera línia. Amb Kilian Jornet practicarem la modalitat l'slackline</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261218150024 +0100" channel="esport3.cat" stop="20261218153001 +0100">
+    <title>GR Barcelona</title>
+    <sub-title>Pedres que parlen</sub-title>
+    <desc>'El poble que oblida la seva història està condemnat a repetir-la'.Farem un gran recorregut pels indrets que han marcat la història de la ciutat, des de l'època romana fins a l'actualitat, veient com estem rodejats de pedres que ens diuen molt més del que sembla. Amb l'historiador Dani Cortijo passejarem per racons amagats de Barcelona que han tingut una rellevància clau en la nostra evolució, respirarem l'aroma de la Barcino romana al MUHBA, aprendrem com es fa el trencadís al taller de la Llívia Garreta després d'haver visitat el Park Güell, farem un taller de cuina de 1714 al bell mig del Born amb la jove cuinera Rais Esteve, visitarem el Refugi 307, un búnquer antiaeri de la Guerra Civil i acabarem en una botiga de diaris antics.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261218090750 +0100" channel="esport3.cat" stop="20261218095327 +0100">
-    <title>Aire Lliure</title>
-    <sub-title>Montsec, amb Antonio Orozco</sub-title>
-    <desc>El congost de Mont-rebei i el cantant Antonio Orozco seran els protagonistes del segon programa Aire Lliure. Orozco practicarà caiac en un lloc idíl·lic, el congost que separa les dues parets del Montsec. Precisament en una d'aquestes parets, Núria Picas passarà una nit penjada a més de cent mestres d'alçada al costat de Silvia Vidal.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261218153001 +0100" channel="esport3.cat" stop="20261218155532 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Hawaii. Les laves del Kilauea</sub-title>
+    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Hawaii. Entre d'altres coses, l'acompanyarem en la seva visita amb helicòpter per damunt del llac de lava del cràter d'Halema'uma'u, al volcà Kilauea. També visitarem Kalapana Gardens, on la lava va destruir totes les cases de la població, excepte una, que es va salvar miraculosament. I coneixerem també els nous habitants de Kalapana, partidaris d'una forma de vida alternativa.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261218081900 +0100" channel="sx3.cat" stop="20261218083506 +0100">
-    <title>Titó</title>
-    <sub-title>Excursió al molí paperer</sub-title>
-    <desc>Avui farem una excursió al passat! Entrarem en un molí paperer i descobrirem com es feia el paper antigament. I nosaltres també farem el nostre propi full de paper!</desc>
-    <category>ALTRES</category>
+  <programme start="20261218150643 +0100" channel="sx3.cat" stop="20261218152556 +0100">
+    <title>One piece</title>
+    <sub-title>Moviment sota terra! La maniobra sorpresa de l'estàtua d'en Pica!</sub-title>
+    <desc>En Pica deixa caure tota la seva ira sobre el rei Riku, a qui espera destruir per tal de posar fi a la revolució contra en Doflamingo. Mentrestant, en Zoro, que ha quedat molt allunyat del seu oponent, ha d'idear un pla per salvar el rei!</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261218083506 +0100" channel="sx3.cat" stop="20261218084527 +0100">
-    <title>A jugar! Amb en Titó i els Fa la la</title>
-    <sub-title>A jugar amb en Titó real</sub-title>
-    <desc>En Titó real havia de signar autògrafs per tothom al parc, però… ha desaparegut! O no ben bé: les tres germanes capibares l'han capturat perquè el volen només per a elles. Els Fa La La el podran rescatar? </desc>
-    <category>ALTRES</category>
+  <programme start="20261218152556 +0100" channel="sx3.cat" stop="20261218153251 +0100">
+    <title>En Grizzy i els Lèmmings</title>
+    <sub-title>Una família d'ossos</sub-title>
+    <desc>En Grizzy troba un os polar que ha caigut d'un contenidor frigorífic del zoològic. Després de consultar l'enciclopèdia, s'adona que ell i l'os són germans de la mateixa espècie. Decideix seguir al peu de la lletra com diu l'enciclopèdia que s'ha de cuidar un os polar durant la hibernació, la qual cosa va en contra de les activitats preferides dels Lèmmings. Els rosegadors decideixen crear una pàgina falsa a l'enciclopèdia que diu que ells també ho són, d'ossos. Ara en Grizzy es veu obligat a tractar-los també com a germans.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261218080828 +0100" channel="c33.cat" stop="20261218090240 +0100">
-    <title>Katalonski</title>
-    <sub-title>Amsterdam</sub-title>
-    <desc>El Halldor anirà a Amsterdam per conèixer una família que viu en un vaixell, la d'Hugo Niesing, l'home que tot ho fa sostenible; seguirà a l'aigua remant amb Vir Mellado, que li presentarà la seva família nòmada, nombrosa i molt trapella; jugarà al billar a casa de Joris van Santen, tot un bon partit: té el millor pis d'estudiants que es coneix, té una banda de rock que sona de meravella i, a més, és jove, guapo i vol ser president d'Holanda; la seva mare, professora de català, el deixarà entrar a la classe de la universitat, on Halldor coneixerà el primer macedoni de la seva vida; i finalment es relaxarà amb Ezma Luna, de pare holandès i mare italiana, que parla un català perfecte i amb qui acabarà ballant danses africanes i sardanes desconstruïdes.</desc>
-    <category>Docu-Entreteniment</category>
+  <programme start="20261218144839 +0100" channel="c33.cat" stop="20261218153540 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La maleta</sub-title>
+    <desc>Sou dels que heu perdut la maleta a algun aeroport del món o sou dels que la porteu plena de bitllets? La maleta és d'aquells objectes que tots fem servir, però que tenen utilitats infinites. Avui li dediquem el capítol. Ens visita la Mari Pau Huguet, segurament una de les tres persones més estimades de Catalunya. Recordem amb ella una visita força accidentada en aquest mateix local. Sortim a passejar amb en Brie per l'abducció del matrimoni Hill.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261218090240 +0100" channel="c33.cat" stop="20261218095714 +0100">
-    <title>This Is Art</title>
-    <sub-title>Odi</sub-title>
-    <desc>L'odi és una emoció devastadora i gairebé irracional de la qual l'art tampoc se n'escapa. Els nazis van ser els que van saber aplicar millor aquesta màxima i es van dedicar a perseguir i castigar totes aquelles obres i artistes que s'allunyaven de la seva moral imposada. Ramon Gener ens desgranarà els motius que van portar els nazis a renegar de l'art de Kandinsky, Otto Dix o Franz Marc o de la música de Mahler o Béla Bartók. Descobrirem que potser l'odi i la persecució de Hitler van néixer del seu propi passat frustrat com a artista. Amb la historiadora de l'art Susie Hodge intentarem entendre per què l'art modern acostuma a ser el blanc de totes les ires. Parlarem de l'art atacat, però també de l'art que ataca i genera odi, com el dels antics retaules medievals. Mirarem el 'Guernica' amb uns altres ulls per intentar comprendre com l'art també pateix i reacciona a l'horror. I viatjarem a l'infern amb Jurgen Kaumkötter. L'historiador i expert en Auschwitz ens descobrirà l'autèntic sentit de l'art. Veurem com, enmig de tot l'horror d'aquell camp de concentració, l'art es va convertir en una manera d'aferrar-se a la vida i en una cosa, en definitiva, molt més forta que l'odi. </desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261218153540 +0100" channel="c33.cat" stop="20261218160541 +0100">
+    <title>Quèquicom</title>
+    <sub-title>Som romans</sub-title>
+    <desc>'Som romans'Un reportatge de: Georgina Pujol i Lluís De BaldomeroLa reportera Georgina Pujol dispara una gran catapulta, una de les armes més potents de l'exèrcit romà. I era un exèrcit professional amb grans coneixements de tecnologia i enginyeria. Sota el casc urbà de Tarragona hi una cova natural amb un gran llac subterrani d'aigua dolça. La reportera hi baixa acompanyada d'espeleòlegs i hi descobreix el primer aqüeducte romà de l'antiga Tarraco, excavat a la roca. Jaume Vilalta explica com es va dissenyar l'aqüeducte del Pont del Diable, que abastia els cent mil habitants de Tarraco. També visitem el pont romà de Martorell, construït per les legions l'any 10 abans de Crist, aprenem com els soldats feien la Via Augusta i coneixem l'Eutiques, un conductor de quadrigues que competia al Circ romà, el que equivaldria a un pilot de fórmula 1 actual. Per acabar, assistim a un banquet d'un pater familias romà. Allà descobrim que les dones es depilaven amb cera, es tenyien els cabells i també feien dieta per estar més primes. O sigui, que els rituals de bellesa tampoc no han canviat tant des de llavors.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
 </tv>
