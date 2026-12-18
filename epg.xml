@@ -3,84 +3,92 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261218143000 +0100" channel="tv3uhd.cat" stop="20261218153010 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261218190917 +0100" channel="tv3uhd.cat" stop="20261218201241 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
-  <programme start="20261218153010 +0100" channel="tv3uhd.cat" stop="20261218155221 +0100">
-    <title>Cuines</title>
-    <sub-title>Arròs maqluba</sub-title>
-    <desc>L'arròs maqluba és un plat tradicional palestí que es cuina fent capes de verdures, carn i arròs en una cassola. Quan se serveix, es gira al revés i el resultat final es veu com un pastís. Si al tombar la cassola, surt bé, tothom us aplaudirà. Si surt malament, sempre podreu dir que heu inventat l'arròs maqluba desconstruït. </desc>
-    <category>CUINA</category>
+  <programme start="20261218201241 +0100" channel="tv3uhd.cat" stop="20261218210000 +0100">
+    <title>Està passant</title>
+    <desc>L'Òscar Andreu i el Queco repassen totes les notícies importants del 2026. L'Andrés Fajngold fa el seu discurs de Nadal i la Judit Martín torna a ser la nostra sexòloga de confiança.</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261218143000 +0100" channel="tvi.cat" stop="20261218153010 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261218190917 +0100" channel="tvi.cat" stop="20261218201241 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
-  <programme start="20261218153010 +0100" channel="tvi.cat" stop="20261218155221 +0100">
-    <title>Cuines</title>
-    <sub-title>Arròs maqluba</sub-title>
-    <desc>L'arròs maqluba és un plat tradicional palestí que es cuina fent capes de verdures, carn i arròs en una cassola. Quan se serveix, es gira al revés i el resultat final es veu com un pastís. Si al tombar la cassola, surt bé, tothom us aplaudirà. Si surt malament, sempre podreu dir que heu inventat l'arròs maqluba desconstruït. </desc>
-    <category>CUINA</category>
+  <programme start="20261218201241 +0100" channel="tvi.cat" stop="20261218210000 +0100">
+    <title>Està passant</title>
+    <desc>L'Òscar Andreu i el Queco repassen totes les notícies importants del 2026. L'Andrés Fajngold fa el seu discurs de Nadal i la Judit Martín torna a ser la nostra sexòloga de confiança.</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261218143000 +0100" channel="324.cat" stop="20261218153000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261218200000 +0100" channel="324.cat" stop="20261218210000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218153000 +0100" channel="324.cat" stop="20261218160000 +0100">
-    <title>3CatInfo en aranès</title>
-    <desc>Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
+  <programme start="20261218210000 +0100" channel="324.cat" stop="20261218220500 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261218150024 +0100" channel="esport3.cat" stop="20261218153001 +0100">
-    <title>GR Barcelona</title>
-    <sub-title>Pedres que parlen</sub-title>
-    <desc>'El poble que oblida la seva història està condemnat a repetir-la'.Farem un gran recorregut pels indrets que han marcat la història de la ciutat, des de l'època romana fins a l'actualitat, veient com estem rodejats de pedres que ens diuen molt més del que sembla. Amb l'historiador Dani Cortijo passejarem per racons amagats de Barcelona que han tingut una rellevància clau en la nostra evolució, respirarem l'aroma de la Barcino romana al MUHBA, aprendrem com es fa el trencadís al taller de la Llívia Garreta després d'haver visitat el Park Güell, farem un taller de cuina de 1714 al bell mig del Born amb la jove cuinera Rais Esteve, visitarem el Refugi 307, un búnquer antiaeri de la Guerra Civil i acabarem en una botiga de diaris antics.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261218190000 +0100" channel="esport3.cat" stop="20261218202500 +0100">
+    <title>Tot Costa</title>
+    <sub-title>Històric Europa-Madrid a la Copa</sub-title>
+    <desc>Els escapulats jugaran els vuitens de final de la Copa amb el Madrid. En donarem tots els detalls i ho analitzarem amb Gerard Autet, Gemma Herrero i Oriol Domènech. També farem 'La caçatalents' de la Copa amb Andrea Orts i sentirem els ciclistes Sepp Kuss i Pogacar. </desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218153001 +0100" channel="esport3.cat" stop="20261218155532 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>Hawaii. Les laves del Kilauea</sub-title>
-    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Hawaii. Entre d'altres coses, l'acompanyarem en la seva visita amb helicòpter per damunt del llac de lava del cràter d'Halema'uma'u, al volcà Kilauea. També visitarem Kalapana Gardens, on la lava va destruir totes les cases de la població, excepte una, que es va salvar miraculosament. I coneixerem també els nous habitants de Kalapana, partidaris d'una forma de vida alternativa.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261218202500 +0100" channel="esport3.cat" stop="20261218222440 +0100">
+    <title>Futbol</title>
+    <sub-title>FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final</sub-title>
+    <desc>Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261218150643 +0100" channel="sx3.cat" stop="20261218152556 +0100">
-    <title>One piece</title>
-    <sub-title>Moviment sota terra! La maniobra sorpresa de l'estàtua d'en Pica!</sub-title>
-    <desc>En Pica deixa caure tota la seva ira sobre el rei Riku, a qui espera destruir per tal de posar fi a la revolució contra en Doflamingo. Mentrestant, en Zoro, que ha quedat molt allunyat del seu oponent, ha d'idear un pla per salvar el rei!</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261218195005 +0100" channel="sx3.cat" stop="20261218201450 +0100">
+    <title>Fuet</title>
+    <sub-title>GAME OVER a Constantinoble i a l'edat mitjana</sub-title>
+    <desc>Després de desviar-se del rumb, la Kiry i el Jau Coloma han perdut el rastre del Fuet i l'expedició Mixeta els ha avançat. Però el Fuet s'ha amagat a l'època de l'imperi Bizantí, darrere les muralles infranquejables de Constantinoble. Allà, els nostres protagonistes viuran la caiguda d'aquesta ciutat emblemàtica i el pas de l'edat mitjana a l'edat moderna. </desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261218152556 +0100" channel="sx3.cat" stop="20261218153251 +0100">
-    <title>En Grizzy i els Lèmmings</title>
-    <sub-title>Una família d'ossos</sub-title>
-    <desc>En Grizzy troba un os polar que ha caigut d'un contenidor frigorífic del zoològic. Després de consultar l'enciclopèdia, s'adona que ell i l'os són germans de la mateixa espècie. Decideix seguir al peu de la lletra com diu l'enciclopèdia que s'ha de cuidar un os polar durant la hibernació, la qual cosa va en contra de les activitats preferides dels Lèmmings. Els rosegadors decideixen crear una pàgina falsa a l'enciclopèdia que diu que ells també ho són, d'ossos. Ara en Grizzy es veu obligat a tractar-los també com a germans.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261218201450 +0100" channel="sx3.cat" stop="20261218203746 +0100">
+    <title>Henry Danger</title>
+    <sub-title>Els jocs del perill (part 2)</sub-title>
+    <desc>Mentre Doble G prepara un gran concert benèfic, Henry i els seus amics es veuen embolicats en una situació inesperada quan comparteixen casa amb uns visitants.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261218144839 +0100" channel="c33.cat" stop="20261218153540 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La maleta</sub-title>
-    <desc>Sou dels que heu perdut la maleta a algun aeroport del món o sou dels que la porteu plena de bitllets? La maleta és d'aquells objectes que tots fem servir, però que tenen utilitats infinites. Avui li dediquem el capítol. Ens visita la Mari Pau Huguet, segurament una de les tres persones més estimades de Catalunya. Recordem amb ella una visita força accidentada en aquest mateix local. Sortim a passejar amb en Brie per l'abducció del matrimoni Hill.</desc>
-    <category>ALTRES</category>
+  <programme start="20261218194138 +0100" channel="c33.cat" stop="20261218200734 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Mayotte. El naixement d'un gegant submarí</sub-title>
+    <desc>Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat.Página 1 de 1</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261218153540 +0100" channel="c33.cat" stop="20261218160541 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Som romans</sub-title>
-    <desc>'Som romans'Un reportatge de: Georgina Pujol i Lluís De BaldomeroLa reportera Georgina Pujol dispara una gran catapulta, una de les armes més potents de l'exèrcit romà. I era un exèrcit professional amb grans coneixements de tecnologia i enginyeria. Sota el casc urbà de Tarragona hi una cova natural amb un gran llac subterrani d'aigua dolça. La reportera hi baixa acompanyada d'espeleòlegs i hi descobreix el primer aqüeducte romà de l'antiga Tarraco, excavat a la roca. Jaume Vilalta explica com es va dissenyar l'aqüeducte del Pont del Diable, que abastia els cent mil habitants de Tarraco. També visitem el pont romà de Martorell, construït per les legions l'any 10 abans de Crist, aprenem com els soldats feien la Via Augusta i coneixem l'Eutiques, un conductor de quadrigues que competia al Circ romà, el que equivaldria a un pilot de fórmula 1 actual. Per acabar, assistim a un banquet d'un pater familias romà. Allà descobrim que les dones es depilaven amb cera, es tenyien els cabells i també feien dieta per estar més primes. O sigui, que els rituals de bellesa tampoc no han canviat tant des de llavors.</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261218200734 +0100" channel="c33.cat" stop="20261218205956 +0100">
+    <title>Viure amb els volcans</title>
+    <sub-title>Els habitants dels extrems</sub-title>
+    <desc>Arreu del món s'han establert societats humanes al peu de volcans actius. Viure en aquestes terres inestables té un preu. D'un dia per l'altre, els volcans es poden endur el que han permès que es construís. Per als homes i dones que viuen en aquestes terres, anar-se'n no és una opció. Estan decidits a continuar vivint on han viscut, passi el que passi. En aquest documental coneixerem aquests habitants dels extrems.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  </programme>
+  <channel id="oca3.cat">
+    <display-name>OCA3</display-name>
+  </channel>
+  <programme start="20261218190000 +0100" channel="oca3.cat" stop="20261218202955 +0100">
+    <title>Tot Costa</title>
+    <desc>Els escapulats jugaran els vuitens de final de la Copa amb el Madrid. En donarem tots els detalls i ho analitzarem amb Gerard Autet, Gemma Herrero i Oriol Domènech. També farem 'La caçatalents' de la Copa amb Andrea Orts i sentirem els ciclistes Sepp Kuss i Pogacar. </desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
 </tv>
