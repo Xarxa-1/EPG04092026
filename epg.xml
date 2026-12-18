@@ -3,40 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261218023000 +0100" channel="tv3uhd.cat" stop="20261218040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261218080012 +0100" channel="tv3uhd.cat" stop="20261218103000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218040000 +0100" channel="tv3uhd.cat" stop="20261218050012 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Quico Pi de la Serra</sub-title>
-    <desc>Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
-    <category>ALTRES</category>
+  <programme start="20261218103000 +0100" channel="tv3uhd.cat" stop="20261218135500 +0100">
+    <title>Tot es mou</title>
+    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261218023000 +0100" channel="tvi.cat" stop="20261218040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261218080012 +0100" channel="tvi.cat" stop="20261218103000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218040000 +0100" channel="tvi.cat" stop="20261218050012 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Quico Pi de la Serra</sub-title>
-    <desc>Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
-    <category>ALTRES</category>
+  <programme start="20261218103000 +0100" channel="tvi.cat" stop="20261218135500 +0100">
+    <title>Tot es mou</title>
+    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261218010000 +0100" channel="324.cat" stop="20261218060000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261218080000 +0100" channel="324.cat" stop="20261218090000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261218060000 +0100" channel="324.cat" stop="20261218080000 +0100">
+  <programme start="20261218090000 +0100" channel="324.cat" stop="20261218120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,44 +42,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261218022647 +0100" channel="esport3.cat" stop="20261218035741 +0100">
-    <title>Tot Costa</title>
-    <sub-title>Naufragi a Múnic</sub-title>
-    <desc>El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261218082316 +0100" channel="esport3.cat" stop="20261218090750 +0100">
+    <title>Aire Lliure</title>
+    <sub-title>Pedraforca, amb Joel Joan i Kilian Jornet</sub-title>
+    <desc>Joel Joan i Kilian Jornet seran els dos primers convidats de Núria Picas en l'estrena d 'Aire Lliure'. Amb l'actor pujarem fins el cim del Pedraforca i després viurem la Patum de Berga des de primera línia. Amb Kilian Jornet practicarem la modalitat l'slackline</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261218035741 +0100" channel="esport3.cat" stop="20261218040909 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261218090750 +0100" channel="esport3.cat" stop="20261218095327 +0100">
+    <title>Aire Lliure</title>
+    <sub-title>Montsec, amb Antonio Orozco</sub-title>
+    <desc>El congost de Mont-rebei i el cantant Antonio Orozco seran els protagonistes del segon programa Aire Lliure. Orozco practicarà caiac en un lloc idíl·lic, el congost que separa les dues parets del Montsec. Precisament en una d'aquestes parets, Núria Picas passarà una nit penjada a més de cent mestres d'alçada al costat de Silvia Vidal.</desc>
+    <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261218025024 +0100" channel="sx3.cat" stop="20261218031123 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Llàgrima letal</sub-title>
-    <desc>La Marinette és una adolescent molt normal que està enamorada de l'Adrien, un company de classe. Però sense que ells dos en siguin conscients, tots dos es converteixen en superherois quan hi ha problemes a París, normalment provocats per l'odi del súpermalvat Esfinx. Aleshores, la Marinette es converteix en Ladybug i l'Adrien en el Gat Negre, dos herois capaços de fer tornar la normalitat a la ciutat.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261218081900 +0100" channel="sx3.cat" stop="20261218083506 +0100">
+    <title>Titó</title>
+    <sub-title>Excursió al molí paperer</sub-title>
+    <desc>Avui farem una excursió al passat! Entrarem en un molí paperer i descobrirem com es feia el paper antigament. I nosaltres també farem el nostre propi full de paper!</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261218031123 +0100" channel="sx3.cat" stop="20261218033217 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Complidor</sub-title>
-    <desc>La Marinette és una adolescent molt normal que està enamorada de l'Adrien, un company de classe. Però sense que ells dos en siguin conscients, tots dos es converteixen en superherois quan hi ha problemes a París, normalment provocats per l'odi del súpermalvat Esfinx. Aleshores, la Marinette es converteix en Ladybug i l'Adrien en el Gat Negre, dos herois capaços de fer tornar la normalitat a la ciutat.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261218083506 +0100" channel="sx3.cat" stop="20261218084527 +0100">
+    <title>A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title>A jugar amb en Titó real</sub-title>
+    <desc>En Titó real havia de signar autògrafs per tothom al parc, però… ha desaparegut! O no ben bé: les tres germanes capibares l'han capturat perquè el volen només per a elles. Els Fa La La el podran rescatar? </desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261218010632 +0100" channel="c33.cat" stop="20261218030440 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>- Viudes</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261218080828 +0100" channel="c33.cat" stop="20261218090240 +0100">
+    <title>Katalonski</title>
+    <sub-title>Amsterdam</sub-title>
+    <desc>El Halldor anirà a Amsterdam per conèixer una família que viu en un vaixell, la d'Hugo Niesing, l'home que tot ho fa sostenible; seguirà a l'aigua remant amb Vir Mellado, que li presentarà la seva família nòmada, nombrosa i molt trapella; jugarà al billar a casa de Joris van Santen, tot un bon partit: té el millor pis d'estudiants que es coneix, té una banda de rock que sona de meravella i, a més, és jove, guapo i vol ser president d'Holanda; la seva mare, professora de català, el deixarà entrar a la classe de la universitat, on Halldor coneixerà el primer macedoni de la seva vida; i finalment es relaxarà amb Ezma Luna, de pare holandès i mare italiana, que parla un català perfecte i amb qui acabarà ballant danses africanes i sardanes desconstruïdes.</desc>
+    <category>Docu-Entreteniment</category>
   </programme>
-  <programme start="20261218030440 +0100" channel="c33.cat" stop="20261218035640 +0100">
-    <title>La Camarga, salvatge i fràgil</title>
-    <sub-title>El regne de l'aigua dolça</sub-title>
-    <desc>L'Alta Camarga és el regne de l'aigua dolça, amb una densa xarxa de canals que abasteixen cultius, i zones protegides amb la seva fauna i flora. Al delta del Roine hi fan escala moltes aus migratòries, que conviuen amb espècies amenaçades que pateixen els efectes de la contaminació ambiental i de les espècies invasores. El futur de la Camarga d'aigua dolça depèn, doncs, de l'equilibri entre l'activitat humana i la conservació de la natura.</desc>
+  <programme start="20261218090240 +0100" channel="c33.cat" stop="20261218095714 +0100">
+    <title>This Is Art</title>
+    <sub-title>Odi</sub-title>
+    <desc>L'odi és una emoció devastadora i gairebé irracional de la qual l'art tampoc se n'escapa. Els nazis van ser els que van saber aplicar millor aquesta màxima i es van dedicar a perseguir i castigar totes aquelles obres i artistes que s'allunyaven de la seva moral imposada. Ramon Gener ens desgranarà els motius que van portar els nazis a renegar de l'art de Kandinsky, Otto Dix o Franz Marc o de la música de Mahler o Béla Bartók. Descobrirem que potser l'odi i la persecució de Hitler van néixer del seu propi passat frustrat com a artista. Amb la historiadora de l'art Susie Hodge intentarem entendre per què l'art modern acostuma a ser el blanc de totes les ires. Parlarem de l'art atacat, però també de l'art que ataca i genera odi, com el dels antics retaules medievals. Mirarem el 'Guernica' amb uns altres ulls per intentar comprendre com l'art també pateix i reacciona a l'horror. I viatjarem a l'infern amb Jurgen Kaumkötter. L'historiador i expert en Auschwitz ens descobrirà l'autèntic sentit de l'art. Veurem com, enmig de tot l'horror d'aquell camp de concentració, l'art es va convertir en una manera d'aferrar-se a la vida i en una cosa, en definitiva, molt més forta que l'odi. </desc>
     <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
