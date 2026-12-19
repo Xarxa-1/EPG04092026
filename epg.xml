@@ -3,84 +3,87 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261219134839 +0100" channel="tv3uhd.cat" stop="20261219143000 +0100">
-    <title>Gent de Primera</title>
-    <sub-title>El valor de fer-ho diferent</sub-title>
-    <desc>La diversitat és un dels èxits de la nostra pagesia. La Marta i en Martin demostren que un altre model de cria de porcs és possible; en Josep Maria cultiva verdures minis; en Joaquim germina la llavor del futur; en Marc i l'Oriol treballen el camp des de les altures, i l'Eva sembra estima pels aliments a les aules.</desc>
-    <category>ALTRES</category>
+  <programme start="20261219181640 +0100" channel="tv3uhd.cat" stop="20261219195708 +0100">
+    <title>Tarda de cine</title>
+    <sub-title>- Pau amb xocolata</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261219143000 +0100" channel="tv3uhd.cat" stop="20261219153615 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261219195708 +0100" channel="tv3uhd.cat" stop="20261219202256 +0100">
+    <title>Atrapa'm si pots. Els millors moments.</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261219134839 +0100" channel="tvi.cat" stop="20261219143000 +0100">
-    <title>Gent de Primera</title>
-    <sub-title>El valor de fer-ho diferent</sub-title>
-    <desc>La diversitat és un dels èxits de la nostra pagesia. La Marta i en Martin demostren que un altre model de cria de porcs és possible; en Josep Maria cultiva verdures minis; en Joaquim germina la llavor del futur; en Marc i l'Oriol treballen el camp des de les altures, i l'Eva sembra estima pels aliments a les aules.</desc>
-    <category>ALTRES</category>
+  <programme start="20261219182535 +0100" channel="tvi.cat" stop="20261219185307 +0100">
+    <title>Jet lag</title>
+    <sub-title>TIBIDABO</sub-title>
+    <desc>La Carla surt amb un home separat que té un fill i comença a descobrir que els nens li agraden més del que ella es pensava. Per la seva banda la Mariona vol convèncer a la Sílvia de posar-se les dues un piercing.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261219143000 +0100" channel="tvi.cat" stop="20261219153615 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261219185307 +0100" channel="tvi.cat" stop="20261219194538 +0100">
+    <title>Sota terra</title>
+    <sub-title>Drassanes de Barcelona: Una joia gòtica?</sub-title>
+    <desc>De quina època són, realment, les Drassanes?En diferents gravats històrics, les Drassanes gòtiques de Barcelona apareixen representades de manera diferent a l'actual. Fins i tot en una situació diferent de l'actual. L'equip de 'Sota terra' treballarà per tal de saber si les actuals Drassanes són les que va construir Pere el Gran -com sempre s'ha dit- o si han patit alguna modificació important al llarg dels anys. Es tracta, com diuen tots els manuals, de l'edifici estendard del gòtic civil català, i el millor conservat del món? En tres dies intentarem esbrinar tota la veritat sobre les Drassanes reials de Barcelona.A mig programa, l'aparició d'enterraments romans ens farà replantejar una altra veritat històrica establerta fa anys: la línia de costa de la ciutat en temps dels romans.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261219120000 +0100" channel="324.cat" stop="20261219143000 +0100">
+  <programme start="20261219183000 +0100" channel="324.cat" stop="20261219200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261219143000 +0100" channel="324.cat" stop="20261219163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261219200000 +0100" channel="324.cat" stop="20261219210000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261219135841 +0100" channel="esport3.cat" stop="20261219142542 +0100">
-    <title>E3</title>
-    <sub-title>Matchday Champions Women J6</sub-title>
-    <desc>El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261219181100 +0100" channel="esport3.cat" stop="20261219185427 +0100">
+    <title>Handbol</title>
+    <sub-title>Barça-Ademar / Lliga Asobal / J14</sub-title>
+    <desc>El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261219142542 +0100" channel="esport3.cat" stop="20261219145220 +0100">
-    <title>Espòiler</title>
-    <sub-title>El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
-    <desc>En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261219185427 +0100" channel="esport3.cat" stop="20261219190242 +0100">
+    <title>Esport Club Cap de Setmana</title>
+    <sub-title>Esport Club</sub-title>
+    <desc>Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261219133758 +0100" channel="sx3.cat" stop="20261219141313 +0100">
-    <title>Manduka Duo</title>
-    <sub-title>Galets trapelles</sub-title>
-    <desc>Si diem galet, segur que penseu en el brou de Nadal de tota la vida. Doncs avui serem trapelles i preparem uns galets farcits de carn amb una salsa ben saborosa d'olives, tàperes, anxoves i tomàquet. Ens visiten Núria Marín i Jair Dominguez, que faran parella amb la Nora i en Jan, de 10 anys. Entre farcir galets amb la mànega pastissera, cantar nadales amb el Kazoo o beure amb una neula de canyeta, veurem qui s'emporta la victòria!</desc>
-    <category>ALTRES</category>
+  <programme start="20261219182951 +0100" channel="sx3.cat" stop="20261219183631 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Abracadabra</sub-title>
+    <desc>El granger ha llançat un joc vell de trucs de màgia i en Shaun ja està pensant d'organitzar un espectacle. S'ha convertit en un mag extraordinari, o això es pensa ell, i només necessita uns quants voluntaris. Els conills no estan per brocs i haurà de fer desaparèixer ovelles, és clar. Però, com es fa perquè tornin a aparèixer?! Ai, que això s'acabarà malament...</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261219141313 +0100" channel="sx3.cat" stop="20261219144713 +0100">
-    <title>Manduka family</title>
-    <sub-title>Sopa de galets</sub-title>
-    <desc>Complim 100 programes del Manduka! I per celebrar-ho, la Paula ha convidat a uns concursants molt especials: a la Laura, l'Scorpio, la Valèria i el Grangel d'Eufòria. Aquests cantants tenen molt de talent sobre l'escenari, però en tindran tant darrere dels fogons? Per demostrar-ho, la Paula els farà cuinar un clàssic del Nadal: la sopa de galets!</desc>
-    <category>ALTRES</category>
+  <programme start="20261219183631 +0100" channel="sx3.cat" stop="20261219184231 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Encontres amb en Shaun</sub-title>
+    <desc>En Shaun i en Bitzer no saben pas la nit que els espera. A la granja acaben d'aterrar dos marrecs extraterrestres amb moltes ganes de gresca... i de fer la vida impossible a tothom qui se'ls posi al davant! Com s'ho faran per aturar-los abans que es desperti el granger?! A veure quina una se n'empesca aquesta vegada en Shaun...!</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261219132731 +0100" channel="c33.cat" stop="20261219141359 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La pissarra</sub-title>
-    <desc>Si parlem del Departament d'Educació hi ha dos grans debats populars: les vacances, i les pissarres. Ben bé el mateix. Tenen massa vacances? Aquesta pregunta avui no és la protagonista del programa. Dediquem el capítol a la pissarra. Pissarres de tota la vida o pissarres digitals? El guix o el llapis tàctil? Ho discutim. Ens visita l'Òscar Camps per parlar de com està la situació al mar Mediterrani el dia d'avui. També ens ha explicat per què és recordat a Torelló. I sortim a passejar amb en Cadafalch per la construcció del mur de Berlín.</desc>
-    <category>ALTRES</category>
+  <programme start="20261219180918 +0100" channel="c33.cat" stop="20261219190821 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Reykjavík</sub-title>
+    <desc>En Rick Stein va a Reykjavík al pic de l'hivern, a la recerca del bacallà perfecte, i farà diverses excursions fora vila, envoltat d'un paisatge glaçat. Es banyarà en una piscina termal a l'aire lliure, visitarà l'espectacular Strokkur, un dels guèisers més actius del país, i tastarà un pa de sègol cuit amb sorra volcànica. A la seva cuina de Padstow, ens farà un gratinat de bacallà amb salsa bearnesa, costelles de xai arrebossades, amb col llombarda especiada i nabius, i una sopa d'escamarlans molt bona.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261219141359 +0100" channel="c33.cat" stop="20261219144229 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Aprendre a escriure</sub-title>
-    <desc>'Quèquicom' explicarà el procés d'aprenentatge de l'escriptura que fem les persones. Amb el títol genèric 'Aprendre a escriure', el programa científic del 33 farà un repàs de l'origen i la història de l'escriptura, a través d'un reportatge de Pere Renom i Cari Pardo, en què s'exposen casos concrets i es recullen opinions de científics.L'escriptura és, sens dubte, el progrés cultural més rellevant de la humanitat. De fet, és tan important que la seva aparició serveix per separar la prehistòria de la història. Avui, més de 3.000 anys després de la seva aparició, continua sent el tret cultural més destacat en l'ensenyament, en totes les llengües i de totes les formes possibles.El reportatge posa l'exemple de la Gal·la, una nena de 4 anys, que comença a aprendre a escriure. El seu pare, el reporter Pere Renom, en fa el seguiment durant 7 mesos i grava els seus progressos en la identificació de síl·labes, dels fonemes i la seva representació en grafemes, les lletres de l'alfabet. A plató, Jaume Vilalta explicarà la curiosa història de la lletra B des del jeroglífic egipci ¿que representava conceptes- fins a l'alfabet llatí, que representa sons.La maduració del cervell i l'escripturaEls nens aprenen moltes coses per imitació, i la Gal·la imita els seus pares a l'hora d'escriure. Però l'escriptura és massa complexa per aprendre-la únicament per imitació. Cal un mètode. L'escola és la institució on tradicionalment s'aprèn a llegir i a escriure. L'alfabetització és essencial ja que, de fet, esdevé l'instrument amb què s'adquireixen la resta de coneixements. És per tant comprensible que comencem a familiaritzar-nos-hi des de ben aviat. Rufi Millán, la directora de l'Escola Minguella, on estudia la Gal·la, explica que sovint els pares tenen pressa i volen que els seus fiIls siguin els primers d'aprendre a escriure. Això pot ser contraproduent, perquè d'alguna manera si el nen no arriba a les expectatives dels seus pares, es pot inhibir i frenar el s</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261219190821 +0100" channel="c33.cat" stop="20261219200724 +0100">
+    <title>Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title>Bolonya</sub-title>
+    <desc>A Bolonya, en Rick descobreix que els espaguetis a la bolonyesa, que per ell eren el plat bolonyès per excel·lència, allà són considerats gairebé una heretgia. Però aprendrà quina és la versió dels espaguetis que sí que mengen a Bolonya. Allà tastarà, entre altres plats, uns ravionlini deliciosos farcits de ceba dolça, calamarsos farcits, un parmesà madurat tretze anys, conill farcit de truita i pernil de Parma o la famosa mortadel·la. Per als bolonyesos, menjar bé és molt important.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
