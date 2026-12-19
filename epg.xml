@@ -3,12 +3,12 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261219020707 +0100" channel="tv3uhd.cat" stop="20261219033000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261219070000 +0100" channel="tv3uhd.cat" stop="20261219100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261219033000 +0100" channel="tv3uhd.cat" stop="20261219050000 +0100">
+  <programme start="20261219100000 +0100" channel="tv3uhd.cat" stop="20261219115212 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -16,12 +16,12 @@
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261219020707 +0100" channel="tvi.cat" stop="20261219033000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261219070000 +0100" channel="tvi.cat" stop="20261219100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261219033000 +0100" channel="tvi.cat" stop="20261219050000 +0100">
+  <programme start="20261219100000 +0100" channel="tvi.cat" stop="20261219115212 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -29,12 +29,12 @@
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261219010000 +0100" channel="324.cat" stop="20261219060000 +0100">
+  <programme start="20261219070000 +0100" channel="324.cat" stop="20261219100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261219060000 +0100" channel="324.cat" stop="20261219070000 +0100">
+  <programme start="20261219100000 +0100" channel="324.cat" stop="20261219120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,45 +42,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261219024215 +0100" channel="esport3.cat" stop="20261219043830 +0100">
-    <title>Futbol</title>
-    <sub-title>FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final</sub-title>
-    <desc>Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
-  </programme>
-  <programme start="20261219043830 +0100" channel="esport3.cat" stop="20261219045500 +0100">
+  <programme start="20261219075706 +0100" channel="esport3.cat" stop="20261219081255 +0100">
     <title>3CatInfo Esports</title>
     <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
+  <programme start="20261219081255 +0100" channel="esport3.cat" stop="20261219083910 +0100">
+    <title>E3</title>
+    <sub-title>Matchday Champions Women J6</sub-title>
+    <desc>El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
+    <category>REPORTATGES</category>
+  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261219023037 +0100" channel="sx3.cat" stop="20261219025201 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Efímer</sub-title>
-    <desc>Ladybug demana ajuda a nou superherois per lluitar contra un malvat tot i que de fet n'hauria tingut prou amb el Gat Noir i el seu cataclisme. Però no l'ha pogut avisar perquè no coneix la seva identitat secreta. El Guardià Celestial dels Prodigis considera que aquesta situació no pot continuar així. És massa perillós deixar el prodigi del Gat Noir en mans d'un desconegut sense poder-lo controlar. Si Ladybug vol continuar sent la Guardiana, ha de buscar la manera de dir-li a Su-han qui és realment el Gat Noir. Algú ho ha de saber, per controlar-lo. Què farà Ladybug davant d'aquest ultimàtum?</desc>
+  <programme start="20261219075243 +0100" channel="sx3.cat" stop="20261219080235 +0100">
+    <title>El Mic i els seus amics</title>
+    <sub-title>El caganer amagat al camí de Nadal</sub-title>
+    <desc>'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261219025201 +0100" channel="sx3.cat" stop="20261219031305 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Kuro Neko</sub-title>
-    <desc>Vespèria, Escurçó, Cuirassa, Pigella, Tigressa Porpra, Pegàs... Ladybug ha convocat un equip de superherois impressionant... sense el Gat Noir! Últimament el superheroi se sent una mica oblidat. Convençut que Ladybug ja no el considera important perquè té molts d'altres superherois, acaba tornant-li el seu prodigi. Ladybug no l'hi pot impedir i es troba perduda sense la seva mixeta. Sort que el Plagg l'animarà i l'ajudarà a trobar una solució: li proposa aprofitar l'oportunitat per reclutar un nou Gat Noir.</desc>
+  <programme start="20261219080235 +0100" channel="sx3.cat" stop="20261219081451 +0100">
+    <title>El Mic i els seus amics</title>
+    <sub-title>L'espantamosques</sub-title>
+    <desc>'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261219023135 +0100" channel="c33.cat" stop="20261219031409 +0100">
-    <title>Ben Fogle: Retorn a la fi del món</title>
-    <sub-title>Bulgària</sub-title>
-    <desc>Ben torna a visitar els nòmades Miriam i Peter als boscos de les muntanyes Ròdopes a Bulgària, després d'haver conegut la parella el 2016. Se'ls uneix a la seva casa de camp fora de la xarxa i escolta com van fer front quan en Peter va patir una insuficiència renal aguda.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261219073020 +0100" channel="c33.cat" stop="20261219080104 +0100">
+    <title>Quèquicom</title>
+    <sub-title>El motor de bat a bat</sub-title>
+    <desc>El motor de cotxe se sotmetrà a estudi, 'Quèquicom'. Amb el reportatge de Pere Renom i Cari Pardo 'El motor de bat a bat', el programa científic del 33 buscarà respostes a una sèrie de preguntes: Què és el que fa que un cotxe 'tingui nervi' com un Fórmula 1? ABS, ESP... Què signifiquen aquestes sigles? Quan es va fabricar el primer cotxe? Com és un motor per dins? Per trobar respostes, Pere Renom munta un motor peça a peça, visita el banc de proves de SEAT i rep una classe pràctica de conducció segura en un circuit. Al llarg del reportatge, el mecànic i expilot de ral·lis Cesc Vives ensenya al reporter Pere Renom com es munta un motor d'explosió de quatre temps peça per peça. Explica quina és la funció, el moviment i la finalitat de cada peça, com es refrigera i amb quines peces s'ha de tenir molta cura a l'hora de muntar-les, com el cigonyal, la junta de culata, l'eix de lleves o el volant d'inèrcia. Mostren quines són les peces clau per obtenir-ne un bon funcionament. A plató, Jaume Vilalta explica què és el parell motor. Un cilindre té un pistó a l'interior i quan fa l'explosió de mescla entre aire i combustible, el pistó baixa i transmet la força a través del cigonyal i altres mecanismes fins a les rodes. Un cotxe pot tenir més o menys parell motor segons la proporció dels cilindres.A més, aclareix què és el diàmetre per carrera. Aquest determina la 'personalitat' del motor ja, que depenent de la forma del pistó i els cilindres, presenta més o menys inèrcia. Quan el cilindre és estret i de carrera llarga té més inèrcia perquè té més recorregut i perd part de la seva potència per compensar aquestes inèrcies. En canvi, si el cilindre és ample i de carrera curta en té menys, d'inèrcia, per compensar i pot aconseguir més revolucions més ràpidament. Per tant, si volem un tractor, cilindres llargs i de carrera llarga, i si volem un Fórmula 1, cilindres curts i de carrera curta.L'electrònicaActualment, els motors de cotxe estan controlats p</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
-  <programme start="20261219031409 +0100" channel="c33.cat" stop="20261219035719 +0100">
-    <title>Ben Fogle: Retorn a la fi del món</title>
-    <sub-title>Tailàndia</sub-title>
-    <desc>En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261219080104 +0100" channel="c33.cat" stop="20261219084735 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La guardiola</sub-title>
+    <desc>Tots hem tingut una guardiola amb forma de porquet i heu de saber que té aquesta forma per una confusió lingüística: a Anglaterra s'anomenava 'pygg' un tipus d'argila i algú va entendre 'pig' (porc en anglès). 'Apreneu idiomes', deien. I així es va confondre tota la humanitat. Ens visita la Maria Nicolau, que esmorza tres tasses de cafè. Potser això té molt a veure amb l'energia que porta a sobre sempre la que veiem. Sortim a passejar en Winter, un gos d'Irlanda, per l'accident de la plataforma Byford Dolphin, el novembre del 1983.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
