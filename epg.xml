@@ -3,40 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261220023001 +0100" channel="tv3uhd.cat" stop="20261220040001 +0100">
+  <programme start="20261220070000 +0100" channel="tv3uhd.cat" stop="20261220101240 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261220040001 +0100" channel="tv3uhd.cat" stop="20261220050001 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Amadeu Casas</sub-title>
-    <desc>Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
-    <category>ALTRES</category>
+  <programme start="20261220101240 +0100" channel="tv3uhd.cat" stop="20261220104313 +0100">
+    <title>Signes dels temps</title>
+    <sub-title>La comunitat ecumènica de Taizé i els joves</sub-title>
+    <desc>Entrevistem el germà Matthew, anglicà i prior de la comunitat ecumènica de Taizé, a França. Aquesta comunitat acull cada any milers de joves cristians d'arreu del món per fer-hi una estada de silenci, reflexió i comunió. Fa poc han estat a la Sagrada Família de Barcelona. I aquestes festes, milers de joves assistiran a la Trobada Europea de Taizé, que enguany se celebra a Polònia. 'Molts joves diuen que el temps de silenci, trobada i pregària els ajuda a valorar les relacions humanes, no les virtuals, sinó les veritables. Hem d'estar molt agraïts per això', explica el germà Matthew. També parla de la visita del papa Lleó XIV a França, de les manifestacions i les reivindicacions 'pacífiques i legítimes', diu dels joves, i de la relació de l'Església catòlica francesa amb la comunitat musulmana. La comunitat de Taizé també és present a Ucraïna, Bangladesh, Cuba, el Senegal i l'Iraq, per escoltar i acompanyar el patiment dels joves i les famílies.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261220023001 +0100" channel="tvi.cat" stop="20261220040001 +0100">
+  <programme start="20261220070000 +0100" channel="tvi.cat" stop="20261220101240 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261220040001 +0100" channel="tvi.cat" stop="20261220050001 +0100">
-    <title>Blues a l'estudi</title>
-    <sub-title>Amadeu Casas</sub-title>
-    <desc>Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
-    <category>ALTRES</category>
+  <programme start="20261220101240 +0100" channel="tvi.cat" stop="20261220104313 +0100">
+    <title>Signes dels temps</title>
+    <sub-title>La comunitat ecumènica de Taizé i els joves</sub-title>
+    <desc>Entrevistem el germà Matthew, anglicà i prior de la comunitat ecumènica de Taizé, a França. Aquesta comunitat acull cada any milers de joves cristians d'arreu del món per fer-hi una estada de silenci, reflexió i comunió. Fa poc han estat a la Sagrada Família de Barcelona. I aquestes festes, milers de joves assistiran a la Trobada Europea de Taizé, que enguany se celebra a Polònia. 'Molts joves diuen que el temps de silenci, trobada i pregària els ajuda a valorar les relacions humanes, no les virtuals, sinó les veritables. Hem d'estar molt agraïts per això', explica el germà Matthew. També parla de la visita del papa Lleó XIV a França, de les manifestacions i les reivindicacions 'pacífiques i legítimes', diu dels joves, i de la relació de l'Església catòlica francesa amb la comunitat musulmana. La comunitat de Taizé també és present a Ucraïna, Bangladesh, Cuba, el Senegal i l'Iraq, per escoltar i acompanyar el patiment dels joves i les famílies.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261220010000 +0100" channel="324.cat" stop="20261220060000 +0100">
+  <programme start="20261220070000 +0100" channel="324.cat" stop="20261220100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261220060000 +0100" channel="324.cat" stop="20261220070000 +0100">
+  <programme start="20261220100000 +0100" channel="324.cat" stop="20261220120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261220024610 +0100" channel="esport3.cat" stop="20261220040230 +0100">
-    <title>Handbol</title>
-    <sub-title>Barça-Ademar / Lliga Asobal / J14</sub-title>
-    <desc>El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261220083619 +0100" channel="esport3.cat" stop="20261220090319 +0100">
+    <title>E3</title>
+    <sub-title>Matchday Champions Women J6</sub-title>
+    <desc>El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261220040230 +0100" channel="esport3.cat" stop="20261220042138 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261220090319 +0100" channel="esport3.cat" stop="20261220093616 +0100">
+    <title>Zona zàping</title>
+    <sub-title>El Barça goleja a la Lliga i a la Copa</sub-title>
+    <desc>El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261220025601 +0100" channel="sx3.cat" stop="20261220030601 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>El pastís del Hooper</sub-title>
-    <desc>En l'aventura poptàstica d'avui, els amics competeixen per veure qui fa el plat del dia del cafè de Pop, la ciutat de paper. El Hooper ha decidit fer, ajudat per la Fly, un pastís de gelatina espectacular, però el vol fer massa de pressa. Aguantarà bé, el pastís?</desc>
+  <programme start="20261220085421 +0100" channel="sx3.cat" stop="20261220090454 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla salva una polissona</sub-title>
+    <desc>La Patrulla Peluda se'n va a comptar pingüins i es troba una polissona al Patrullabús que s'escapa amb una màquina llevaneu!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261220030601 +0100" channel="sx3.cat" stop="20261220031601 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>La llista dels sís</sub-title>
-    <desc>En l'aventura poptàstica d'avui, és l'aniversari del Plom! Per celebrar-ho, els seus amics li han promès que faran realitat tot el que desitgi durant tot el dia. Però el Plom té unes expectatives una mica altes. Els amics podran fer-li la celebració que vol?</desc>
+  <programme start="20261220090454 +0100" channel="sx3.cat" stop="20261220091527 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>Les aventures de la Patrulla fent de cangur</sub-title>
+    <desc>L'alcaldessa truca a la Patrulla Peluda perquè ajudi els seus nebots a baixar d'un arbre i de passada els facin de cangur.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261220025932 +0100" channel="c33.cat" stop="20261220032445 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>L'illa de Pantel·leria. La perla negra del Mediterrani</sub-title>
-    <desc>A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
-  </programme>
-  <programme start="20261220032445 +0100" channel="c33.cat" stop="20261220041050 +0100">
+  <programme start="20261220080908 +0100" channel="c33.cat" stop="20261220085523 +0100">
     <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 15</sub-title>
-    <desc>Aquí us deixem un resum dels últims quatre capítols. Hem parlat de la medalla, del ratolí d'ordinador, del diccionari i del globus aerostàtic. I ens han visitat l'Anna Barrachina, actriu; la Violant Bonet, restauradora i conservadora d'art; l'Alidé Sans, cantautora aranesa; i en Toni Arbonés, escalador. Si us agrada el resum, aprofiteu per mirar els capítols sencers, que sempre hi ha més moments que mereixen ser vistos.</desc>
+    <sub-title>El bastonet de les orelles</sub-title>
+    <desc>Creieu que els metges han dit prou vegades que els bastonets de les orelles no s'han de fer servir mai? Per què es continuen comercialitzant si són tan dolents? Us sentiu rebels quan en feu servir? Feu-ho bé, que acabareu sense poder escoltar 'La Renaixença'. Avui els hi dediquem aquest capítol. Passa per l'escó en Víctor Amat, que s'autodefineix com a 'psicòleg punk'. Posem a prova la seva paciència amb frases motivacionals. A 'Històries per passejar el gos', anem amb la Mia fins a l'operació Gatet Acústic, que va tenir lloc a Washington el 1965.</desc>
+    <category>ALTRES</category>
+  </programme>
+  <programme start="20261220085523 +0100" channel="c33.cat" stop="20261220094523 +0100">
+    <title>Estàs igual!</title>
+    <sub-title>De colònies!</sub-title>
+    <desc>'Estàs igual!', un espai de televisió original, emotiu i sorprenent, en què els protagonistes tindran l'oportunitat de retrobar-se amb el seu passat.Presentat per l'actriu Cristina Brondo, l'objectiu de cada capítol és repetir una fotografia de grup que es va fer anys enrere. Les persones que protagonitzen el programa es van perdre la pista fa molt de temps, i per aconseguir reunir-les, ha calgut investigar, viatjar i convèncer-les.Pel camí, 'Estàs igual!' descobrirà com han canviat les vides dels protagonistes, comprovarà si tots afrontem amb la mateixa il·lusió la retrobada i també retirarà l'època en què es va fer la fotografia.</desc>
     <category>ALTRES</category>
   </programme>
 </tv>
