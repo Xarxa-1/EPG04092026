@@ -3,80 +3,84 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261221001910 +0100" channel="tv3uhd.cat" stop="20261221015406 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>Dos són multitud</sub-title>
-    <desc>DOS SÓN MULTITUD 'La tres tres grande classe'Direcció: Frédéric QuiringGuió: Frédéric QuiringProducció: TF1 Films Production, Les Films du 24, Umedia, Union Générale cinématographiqueAny: 2022Durada: 105País: FrançaMúsica: Matthieu GonetFotografia: Frédéric NoirhommeIntèrprets: Melha Bedia, Audrey Fleurot, François Berléand, Arié Elmaleh, Nissim Renard, Matteo Salamone, Vincent LecuyerDesprés de cinc anys suportant unes condicions laborals terribles, amb uns alumnes adolescents que li fan la vida impossible, la Sofia, una professora de francès de secundària, per fi veu com li accepten la sol·licitud de trasllat a l'Institut Francès de Barcelona. Però, quan ja està a punt de fer les maletes per començar una nova vida, li diuen que hi ha una altra candidata a la plaça, una professora d'una escola catòlica amb un currículum impecable i més qualificada que ella. La Sofia, que ja no aguanta més a la plaça actual, estarà disposada a tot per imposar-se a la rival, encara que calgui recórrer a mètodes poc ortodoxos, com ara inventar-se una associació d'alfabetització d'adults per sumar més punts davant de les autoritats educatives o fingir una situació familiar dramàtica que justifiqui el trasllat.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
-  </programme>
-  <programme start="20261221015406 +0100" channel="tv3uhd.cat" stop="20261221040000 +0100">
+  <programme start="20261221060000 +0100" channel="tv3uhd.cat" stop="20261221080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261221080000 +0100" channel="tv3uhd.cat" stop="20261221103000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261221010000 +0100" channel="tvi.cat" stop="20261221020000 +0100">
+  <programme start="20261221060000 +0100" channel="tvi.cat" stop="20261221080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261221080000 +0100" channel="tvi.cat" stop="20261221103000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261221010000 +0100" channel="324.cat" stop="20261221060000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
-  </programme>
   <programme start="20261221060000 +0100" channel="324.cat" stop="20261221080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
+  <programme start="20261221080000 +0100" channel="324.cat" stop="20261221103000 +0100">
+    <title>Matins</title>
+    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261221005159 +0100" channel="esport3.cat" stop="20261221023129 +0100">
+  <programme start="20261221063351 +0100" channel="esport3.cat" stop="20261221081445 +0100">
     <title>Gol a gol</title>
     <sub-title>Anàlisi de la jornada / J17 / Diumenge</sub-title>
     <desc>'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
     <category>MAGAZINE</category>
   </programme>
-  <programme start="20261221023129 +0100" channel="esport3.cat" stop="20261221030259 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261221081445 +0100" channel="esport3.cat" stop="20261221095512 +0100">
+    <title>Futbol</title>
+    <sub-title>Logronyo-FC Barcelona / Copa de la Reina / Vuitens de final</sub-title>
+    <desc>Les blaugranes comencen a la Rioja la defensa del títol, que han guanyat consecutivament en les 3 últimes edicions.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261221013447 +0100" channel="sx3.cat" stop="20261221015619 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Deflagració, la decisió dels kwamis (2a part)</sub-title>
-    <desc>Al Monarca se li presenta una oportunitat que no està disposat a deixar passar. El món està a punt de canviar de dalt a baix i no sembla que hi hagi ningú capaç d'impedir-ho, perquè el kwamis han pres una decisió que ha fet que la Marinette i l'Adrien es distreguin completament de les seves responsabilitats. Per bé i per mal.</desc>
+  <programme start="20261221072049 +0100" channel="sx3.cat" stop="20261221073154 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla queda clavada</sub-title>
+    <desc>El camió de bombers d'en Marshall es torna magnètic i provoca un autèntic caos metàl·lic!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261221015619 +0100" channel="sx3.cat" stop="20261221021823 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Perfecció</sub-title>
-    <desc>Què faria la Marinette sense els seus amics? Tota la colla han decidit fer el que puguin per ajudar-la a acostar-se a l'Adrien. Aquesta vegada, els ha de sortir bé. Però la Marinette sempre és capaç de sorprendre. Ningú li ha explicat res i ningú sap que ella també té un pla infal·lible per dir-li a l'Adrien el que sent per ell. Tots descobriran que és millor dir les coses clares als amics per evitar malentesos... que podrien provocar que algú acabés akumatitzat!</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261221073154 +0100" channel="sx3.cat" stop="20261221075300 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>- La Patrulla Marina salva el Patrullaveixell piratejat</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261221011003 +0100" channel="c33.cat" stop="20261221015942 +0100">
-    <title>1979: L'any de la Revolució Islamista</title>
-    <sub-title>1r episodi: Del gener al juny</sub-title>
-    <desc>Aquesta primera part del documental explica que la dècada del 1970 va portar una ràpida modernització i una ràpida liberalització social als països de l'Orient Mitjà. Però l'any 1979, un seguit d'esdeveniments van esvair les ideologies que ho havien fet possible. L'Iran, sumit en l'anarquia després del col·lapse del règim prooccidental del xa, va viure el retorn triomfal de Ruhollah Khomeini, que tornava de l'exili. Els islamistes de tota la regió estaven exultants. Mentrestant, a Egipte, la tensa preparació de la firma d'un tractat de pau amb Israel per part del president Sadat va desencadenar una violenta reacció dels islamistes egipcis. En aquest context, van sorgir dues crisis més: una al govern comunista de l'Afganistan, s'havia d'enfrontar amb els insurgents, i una altra al govern de l'Aràbia Saudita, que havia d'afrontar les conseqüències de la Revolució Iraniana a casa seva.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261221070309 +0100" channel="c33.cat" stop="20261221072911 +0100">
+    <title>Quèquicom</title>
+    <sub-title>Nutrició: buscant l’equilibri</sub-title>
+    <desc>Fa nou anys, en Joel Lafiguera era un nen obès. Va arribar a pesar 95 quilos. Ara que té 18 anys, la reportera Georgina Pujol el retroba per veure com ha evolucionat. En aquest capítol, entenem per què els aliments més greixosos i calòrics, enganxen tant. I per què el sucre és l'enemic més dolç, que fins i tot altera l'estat anímic. Els nens canvien l'entrepà de berenar per brioixeria industrial. I aquest només és un dels motius que fan que a Catalunya, un de cada 4 nens, d'entre 3 i 12 anys, tingui un excés de pes i de greix.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
-  <programme start="20261221015942 +0100" channel="c33.cat" stop="20261221024738 +0100">
-    <title>1979: L'any de la Revolució Islamista</title>
-    <sub-title>2n episodi: Del juliol al desembre</sub-title>
-    <desc>Aquesta segona part del documental explica que l'estiu del 1979, Khomeini va consolidar el seu poder a l'Iran i que, influïda per la propaganda del govern revolucionari, la població xiïta d'Al-Qatif, a l'Aràbia Saudita, es va rebel·lar. Paral·lelament a aquesta revolta i impulsat pel mateix fervor revolucionari que s'havia estès per la regió, es va produir el setge de la Meca. Un grup extremista va tenir dues setmanes ocupada la Gran Mesquita de la Meca i va proclamar l'arribada del mahdí. El govern va resoldre la crisi però posteriorment va decidir adoptar polítiques més radicals i antiliberals per apaivagar els islamistes i els conservadors. El documental també explica que els últims dies del 1979, la Unió Soviètica va ocupar l'Afganistan i que a partir d'aquí, es va intensificar un conflicte que va portar la insurgència jihadista a tot el món.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261221072911 +0100" channel="c33.cat" stop="20261221081431 +0100">
+    <title>El Foraster</title>
+    <sub-title>Arsèguel</sub-title>
+    <desc>Aquesta setmana el Foraster arriba a Arsèguel, el poble més petit de tots els que ha visitat fins ara. Arsèguel és com una escala de veïns, només hi viuen 40 persones. En aquest poblet de l'Alt Urgell el Foraster viatjarà a través del temps. Amb la Neus de la fàbrica de llanes retrocedirà fins al 1850, on descobrirà el primer ordinador de la història, i amb l'última lletera del poble saltarà fins al 1986. Per cert, una lletera que servia per transportar llet, persones i, també, morts. A Arsèguel el Foraster no només aprendrà història. També farà classes de llengua i descobrirà un verb nou que serveix per a tot: funyir. Aquest poblet del Pirineu lleidatà és petit, petit, però està sota un decorat enorme, extraordinari: el Cadí.</desc>
+    <category>VARIETATS</category>
   </programme>
 </tv>
