@@ -3,42 +3,41 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261222183244 +0100" channel="tv3uhd.cat" stop="20261222184603 +0100">
-    <title>Magnesi per compassió</title>
-    <sub-title>La neuròloga</sub-title>
-    <desc>La Susi, després d'una classe de ioga al parc, rep una trucada en què li diuen que el seu pare no s'ha presentat a la visita amb la neuròloga. Ella també ho havia oblidat i prova de localitzar el seu pare sense èxit, el telèfon se li apaga i... també ha oblidat el codi PIN. Desesperada, s'acosta a un vell amic de Manresa que casualment s'ha trobat al parc, a qui feia anys que no veia, per demanar-li el nom d'una botiga que també ha oblidat i l'home li acaba deixant el seu telèfon per fer una trucada. La Nora li diu que es va enrotllar amb aquest home de joves. I ella... és incapaç de recordar-ho. </desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261222221126 +0100" channel="tv3uhd.cat" stop="20261222233401 +0100">
+    <title>Nits Sense ficció</title>
+    <sub-title>Pau Casals</sub-title>
+    <desc>Darrere el cèlebre discurs de l''I am a Catalan' i d''El cant dels ocells', dos símbols de l'imaginari popular del país, s'hi amaga una vida veritablement excepcional: la de Pau Casals, un nen d'origen humil que va esdevenir una estrella internacional del violoncel i un brillant director d'orquestra entestat a fer arribar la música clàssica a les classes populars. Però la història de Pau Casals també és la d'un exiliat del franquisme que es va dedicar incansablement a ajudar els refugiats de la Guerra Civil espanyola. Va alçar sempre la veu contra el feixisme, fins que la complicitat dels aliats amb la dictadura de Franco el va empènyer a renunciar a la seva carrera musical i a protestar davant del món amb el seu silenci. Ni les pressions polítiques i artístiques, ni les ofertes milionàries que rebia, el van moure de la seva posició. Anys després, Pau Casals trencaria el seu silenci per tornar a escena ja com un símbol de pau. Des dels principals escenaris musicals del planeta fins a la Casa Blanca o l'Assemblea General de les Nacions Unides, el Mestre del Vendrell va convertir la seva veu i la seva música en un clam contra la injustícia social i el bel·licisme.Un extraordinari material d'arxiu de gran valor documental, restaurat amb les últimes tecnologies, ens convida a recórrer gairebé un segle de la vida de Pau Casals (1876-1973). Ho fem a través del seu propi testimoni i de les aportacions d'especialistes com Núria Ballester, Joan Esculies o Ígor Saénz, entre d'altres. Artistes de la talla de Joan Manuel Serrat, Sílvia Pérez Cruz, Jordi Savall o Lluís Claret ens acosten a la dimensió més humana de Pau Casals i reivindiquen un llegat musical i humanista que, en un present marcat per la confrontació i els discursos d'odi, resulta més necessari que mai.</desc>
+    <category>SÈRIE DOCUMENTAL</category>
   </programme>
-  <programme start="20261222184603 +0100" channel="tv3uhd.cat" stop="20261222185652 +0100">
-    <title>Magnesi per compassió</title>
-    <sub-title>El soparet</sub-title>
-    <desc>Després de molts dies sense aconseguir quedar totes quatre soles per posar-se al dia, per fi van a sopar a casa de la Nora. Un cop arriben, truquen a la porta i... sorpresa: obre el Víctor, la parella de la Nora. El que havia de ser un sopar íntim d'amigues passa a ser un sopar incòmode amb un satèl·lit que, tot i que no vol molestar, no se n'acaba de sortir. Les seves anades i vingudes a la cuina interrompent constantment les converses de les quatre dones converteixen el sopar en una cursa d'obstacles. Sembla que el Víctor no té intenció de deixar-les en pau. O sí, perquè una nit d'amigues se sap com comença, però no com acaba. </desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261222233401 +0100" channel="tv3uhd.cat" stop="20261223003954 +0100">
+    <title>Nits Sense ficció</title>
+    <sub-title>- Duel a 8.000 metres</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261222183244 +0100" channel="tvi.cat" stop="20261222184603 +0100">
-    <title>Magnesi per compassió</title>
-    <sub-title>La neuròloga</sub-title>
-    <desc>La Susi, després d'una classe de ioga al parc, rep una trucada en què li diuen que el seu pare no s'ha presentat a la visita amb la neuròloga. Ella també ho havia oblidat i prova de localitzar el seu pare sense èxit, el telèfon se li apaga i... també ha oblidat el codi PIN. Desesperada, s'acosta a un vell amic de Manresa que casualment s'ha trobat al parc, a qui feia anys que no veia, per demanar-li el nom d'una botiga que també ha oblidat i l'home li acaba deixant el seu telèfon per fer una trucada. La Nora li diu que es va enrotllar amb aquest home de joves. I ella... és incapaç de recordar-ho. </desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261222221126 +0100" channel="tvi.cat" stop="20261222233401 +0100">
+    <title>Nits Sense ficció</title>
+    <sub-title>Pau Casals</sub-title>
+    <desc>Darrere el cèlebre discurs de l''I am a Catalan' i d''El cant dels ocells', dos símbols de l'imaginari popular del país, s'hi amaga una vida veritablement excepcional: la de Pau Casals, un nen d'origen humil que va esdevenir una estrella internacional del violoncel i un brillant director d'orquestra entestat a fer arribar la música clàssica a les classes populars. Però la història de Pau Casals també és la d'un exiliat del franquisme que es va dedicar incansablement a ajudar els refugiats de la Guerra Civil espanyola. Va alçar sempre la veu contra el feixisme, fins que la complicitat dels aliats amb la dictadura de Franco el va empènyer a renunciar a la seva carrera musical i a protestar davant del món amb el seu silenci. Ni les pressions polítiques i artístiques, ni les ofertes milionàries que rebia, el van moure de la seva posició. Anys després, Pau Casals trencaria el seu silenci per tornar a escena ja com un símbol de pau. Des dels principals escenaris musicals del planeta fins a la Casa Blanca o l'Assemblea General de les Nacions Unides, el Mestre del Vendrell va convertir la seva veu i la seva música en un clam contra la injustícia social i el bel·licisme.Un extraordinari material d'arxiu de gran valor documental, restaurat amb les últimes tecnologies, ens convida a recórrer gairebé un segle de la vida de Pau Casals (1876-1973). Ho fem a través del seu propi testimoni i de les aportacions d'especialistes com Núria Ballester, Joan Esculies o Ígor Saénz, entre d'altres. Artistes de la talla de Joan Manuel Serrat, Sílvia Pérez Cruz, Jordi Savall o Lluís Claret ens acosten a la dimensió més humana de Pau Casals i reivindiquen un llegat musical i humanista que, en un present marcat per la confrontació i els discursos d'odi, resulta més necessari que mai.</desc>
+    <category>SÈRIE DOCUMENTAL</category>
   </programme>
-  <programme start="20261222184603 +0100" channel="tvi.cat" stop="20261222185652 +0100">
-    <title>Magnesi per compassió</title>
-    <sub-title>El soparet</sub-title>
-    <desc>Després de molts dies sense aconseguir quedar totes quatre soles per posar-se al dia, per fi van a sopar a casa de la Nora. Un cop arriben, truquen a la porta i... sorpresa: obre el Víctor, la parella de la Nora. El que havia de ser un sopar íntim d'amigues passa a ser un sopar incòmode amb un satèl·lit que, tot i que no vol molestar, no se n'acaba de sortir. Les seves anades i vingudes a la cuina interrompent constantment les converses de les quatre dones converteixen el sopar en una cursa d'obstacles. Sembla que el Víctor no té intenció de deixar-les en pau. O sí, perquè una nit d'amigues se sap com comença, però no com acaba. </desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261222233401 +0100" channel="tvi.cat" stop="20261223003954 +0100">
+    <title>Nits Sense ficció</title>
+    <sub-title>Duel a 8.000 metres</sub-title>
+    <desc>'Duel a 8.000 metres' una coproducció de NSN MEDIA PRODUCTIONS, RTVE, 3Cat i la Xarxa, amb el suport de l' ICEC, Generalitat de Catalunya, FEEC.L'any 2017, els alpinistes catalans Ferran Latorre i Òscar Cadiach arriben empatats a tretze dels catorze vuit mils del planeta. A Latorre li falta l'Everest; a Cadiach, el Broad Peak. Duel a 8000 metres reconstrueix la cursa per esdevenir el primer català a completar els catorze cims més alts de la Terra, una rivalitat marcada per la polèmica de l'oxigen i que és, alhora, el testimoni del nivell extraordinari de l'alpinisme català. Per sobre del duel, però, emergeix la història d'una germanor que cap cursa no pot trencar.Equip:Direcció: Raül Llimós i Àlvaro SanzGuió: Raül Llimós, Pau MitjansRealització: Àlvaro SanzProductor: Adriana Sabata i Oriol BoschProductor executiu 3Cat: David Bassa Cabanas i Silvia Pairó VilaCoordinació de continguts 3Cat: Ricard Belis GarciaProductor delegat 3Cat: Daniel Barea DelgadoDirector fotografia: Àlvaro SanzMuntatge: Aitor FustéDirectora de producció: Tatiana Iriarte SanllehíCap de producció: Lor Garcia BarrenaLingüista: Berta CreusGrafisme: Nuri Yebra© Copyright: La Xarxa de comunicació local, 3Cat, RTVE i Nsn Media - 2026</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261222183000 +0100" channel="324.cat" stop="20261222200000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261222220500 +0100" channel="324.cat" stop="20261223000000 +0100">
+    <title>Mésnit</title>
+    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <category>DEBAT</category>
   </programme>
-  <programme start="20261222200000 +0100" channel="324.cat" stop="20261222210000 +0100">
+  <programme start="20261223000000 +0100" channel="324.cat" stop="20261223003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -46,46 +45,44 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261222182740 +0100" channel="esport3.cat" stop="20261222185500 +0100">
-    <title>Top gols La Lliga</title>
-    <sub-title>Jornada 17</sub-title>
-    <desc>'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <category>ESPECIALS</category>
+  <programme start="20261222230000 +0100" channel="esport3.cat" stop="20261223003142 +0100">
+    <title>Onze</title>
+    <sub-title>Raphinha-Lamine, dupla letal; Vini en hores baixes i 'Onzeclopèdia'</sub-title>
+    <desc>Ivan San Antonio, Maria Josep Hostalrich, Fernando Polo, Víctor Lozano i Joaquín Maroto comenten la sensacional parella d'atac del Barça i el mal moment de Vinicius. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
+    <category>MAGAZINE</category>
   </programme>
-  <programme start="20261222185500 +0100" channel="esport3.cat" stop="20261222195810 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Patrioti Levice-FIATC Girona / Fiba Europe Cup / J10</sub-title>
-    <desc>Última jornada en aquesta fase de grups. Amb la victòria a Levice, els gironins tindrien garantida la classificació per a la següent fase. En el precedent de Fontajau, els catalans van guanyar els eslovacs per 90-66.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261223003142 +0100" channel="esport3.cat" stop="20261223005030 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261222183924 +0100" channel="sx3.cat" stop="20261222190246 +0100">
-    <title>Pat, el gos (especials)</title>
-    <sub-title>El Pat Noel</sub-title>
-    <desc>És el dia abans de Nadal i a casa de la Lola enllesteixen els preparatius per mirar de passar unes festes fantàstiques. Però al Víctor li truquen els seus pares i li diuen que per culpa d'una nevada estan bloquejats a l'aeroport i no arribaran a temps per passar junts la nit de Nadal, i que s'haurà de quedar a casa de la Lola.</desc>
+  <programme start="20261222233100 +0100" channel="sx3.cat" stop="20261222235245 +0100">
+    <title>Els germans Kratt</title>
+    <sub-title>Bandits emmascarats</sub-title>
+    <desc>Mentre en Martin i en Chris estudien els llops per aconseguir-ne una bona disfressa per al ball d'aquesta nit, en Jimmy ha tingut una experiència molt estranya i ha quedat convençut que per la nau Tortuga hi volta un fantasma o un monstre de 8 ulls. Pot ser que hi tinguin alguna cosa a veure els óssos rentadors?! Avui la festa serà animada!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261222190246 +0100" channel="sx3.cat" stop="20261222192516 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Papu Noel</sub-title>
-    <desc>La Marinette i tots els seus amics es preparen per celebrar la nit de Nadal, en família. Però per l'Adrien és un Nadal trist perquè és el primer que passa sense la seva mare. Enfadat perquè creu que el seu pare no el vol celebrar amb ell, s'escapa de casa disposat a eliminar tots els símbols de Nadal.</desc>
+  <programme start="20261222235245 +0100" channel="sx3.cat" stop="20261223001344 +0100">
+    <title>Els germans Kratt</title>
+    <sub-title>L'efecte dragó</sub-title>
+    <desc>Mentre en Martin i en Chris estudien el secret del dragó per caminar damunt d'una superfície tan fina com el vidre, en Zach ha aprofitat per robar-los el miniaturitzador i els ha tancat a tots dins d'un terrari. L'única manera que tenen de sortir-ne és fent servir l'efecte dragó, que fins i tot utilitzen les càrregues elèctriques per aferrar-se!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261222181824 +0100" channel="c33.cat" stop="20261222190306 +0100">
-    <title>This Is Art</title>
-    <sub-title>Empatia</sub-title>
-    <desc>L'art encarna moltes emocions; però, sobretot, és empatia. Ens ajuda a sentir el que senten els altres i a posar-nos en la seva pell. Amb Ramon Gener, comprovarem que, en el món de l'art, l'empatia ha estat i és un sentiment recurrent, necessari per posar-se en la pell dels altres.Veurem com l'empatia es va convertir en l'ànima de les pintures de Giotto o Jean-François Millet i en part fonamental de personatges com Quasimodo, el geperut protagonista de la novel·la del francès Victor Hugo. Rubens, Van Dyck o Sofonisba Anguissola són altres artistes que van descobrir que, gràcies a aquesta emoció, un simple retrat podia arribar a tancar l'essència d'un rei.L'empatia en l'art, a més, pot ser un fil invisible a través del temps que uneix les pintures d'El Greco amb Picasso, Cézanne o William Blake.El fotògraf Samuel Aranda, guardonat amb el World Press Photo, ens revelarà com n'és, de necessari, que una instantània ens desperti i serveixi per enderrocar barreres amb aquell que la contempla. Una idea –la de buscar la catarsi en l'espectador amb l'empatia– que també és molt present en l'òpera verista 'Pagliacci'.Aprendrem, doncs, que l'art és una porta oberta a l'empatia, una oportunitat indiscutible per no deixar-nos indiferents, sentir el que altres senten i viure el que altres viuen.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261222230157 +0100" channel="c33.cat" stop="20261223004208 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Barcelona, nit d'hivern</sub-title>
+    <desc>BARCELONA NIT D'HIVERNProductores: Barcelona nit de Films, Playtime Movies, Sábado Películas i el Terrat de Produccions, 2015Director: Dani de la OrdenGuió: Eduard Sola, Daniel González i Eric NavarroDirector de fotografia: Ricard CanyellasMúsica: Joan DausàIntèrprets: David Bages (Francesc), Asunción Balaguer (Julia), Artur Busquets (Angel), Montserrat Carulla (Carme), Aina Clotet (Silvia), Andrea Compton (Lola), José Corbacho (Ernest), Laura de la Isla (Anna), Miki Esparbé (Carles), Abel Folk (Enric), Fanny Gautier (Dona francesa), David Guapo (Curro), Alexandra Jiménez (Alba), Antón Lofer (Sergio), Vicky Luengo (Olga), Roger Martín (Albert), Alex Maruny (Óscar), Alex Monner (Jordi), Jordi Pérez (Josep), Yolanda Ramos (Rosa), Fermí Reixach (Jaume), Alberto San Juan (Miguel), Bárbara Santa Cruz (Laura), Clara Segura (Fina), Cristian Valencia (Adrián), Tina Sainz (mare Laura), Mariano Venancio (Padre Laura) i Laura Yuste (Berta)Descobrirem noves històries protagonitzades per l'Adrián, un jove de trenta anys irresponsable, que organitza una festa esbojarrada per intentar recuperar la seva exnòvia; l'Oscar, de vint anys, que vol deixar-se estar de nòvies i només pensa a sortir de marxa; un rei Melcior temerari, que deixa atònits els nens i adults quan salta de la carrossa enmig de la cavalcada de Reis per seguir una misteriosa noia; la Carme, una àvia entranyable amb ganes de compartir amb la seva família el secret que porta amagat des de fa temps, i finalment, en Jaume, un avi rondinaire a qui la inesperada visita d'una jove francesa durà a recordar l'amor de la seva vida.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261222190306 +0100" channel="c33.cat" stop="20261222193019 +0100">
-    <title>Artistes</title>
-    <sub-title>Gisela</sub-title>
-    <desc>La Gisela és una magnífica cantant que compartirà a Artistes el seu punt de vista de l'art i la música. Farà un duet musical que ens farà volar, però també amb els nostres artistes aprendrem coses del pintor valencià Joaquim Sorolla, intentarem pintar com ell i tindrem de convidada una descendent seva. Però, sobretot, veurem com ens ho podem passar bé compartint activitats artístiques amb la Gisela, des del cant fins a la pintura i la fotografia.</desc>
-    <category>ALTRES</category>
+  <programme start="20261223004208 +0100" channel="c33.cat" stop="20261223022339 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- Tren de nit a Lisboa</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
 </tv>
