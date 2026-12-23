@@ -3,38 +3,34 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261223080007 +0100" channel="tv3uhd.cat" stop="20261223103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261223170242 +0100" channel="tv3uhd.cat" stop="20261223174914 +0100">
+    <title>El paradís de les senyores</title>
+    <desc>En aquest episodi, entre altres coses, la Marta ha decidit ser la tutora legal de la Rita per evitar que li prenguin el nen perquè és menor d'edat, però quan li arriben els papers que li calen per poder fer els tràmits tindrà una sorpresa molt inesperada. Avui és el dia que hi ha les dues desfilades alhora, tant a Milà Moda com al Paradís. En Vittorio i en Roberto veuen que la Flora i la Maria es desitgen bona sort mútuament, i això els suggereix una sèrie de reflexions. L'Adelaide assistirà a la del Paradís però el que veurà a la passarel·la li farà abandonar la desfilada abans d'hora.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261223103000 +0100" channel="tv3uhd.cat" stop="20261223135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261223174914 +0100" channel="tv3uhd.cat" stop="20261223183617 +0100">
+    <title>El paradís de les senyores</title>
+    <desc>En aquest episodi, entre altres coses, la Marta i l'Adelaide intenten resoldre l'inesperat problema burocràtic que ha aparegut, però l'assumpte es complica i ara serà necessari informar-ne a en Vittorio. En Roberto li diu a la Rosa si voldria fer articles per al Paradís Market, ocasionalment. La Maria rep una trucada: l'avisen que en Vito ha tingut un accident. L'Adelaide es mostra molt suspicaç pel que fa a la relació d'en Marcello i la Rosa. I avui és el dia del concurs del ball, i la Delia i la Irene continuen desitjant que l'Elvira no pugui ballar amb en Tullio.</desc>
+    <category>TELESÈRIE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261223080007 +0100" channel="tvi.cat" stop="20261223103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <category>INFORMATIU DIÀRI</category>
-  </programme>
-  <programme start="20261223103000 +0100" channel="tvi.cat" stop="20261223135500 +0100">
-    <title>Tot es mou</title>
-    <desc>El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261223174122 +0100" channel="tvi.cat" stop="20261223183618 +0100">
+    <title>Documental</title>
+    <sub-title>Els plans de Cerdà</sub-title>
+    <desc>'ELS PLANS DE CERDÀ' (2020), una producció de Minoria Absoluta, SL, en coproducció amb Televisió de Catalunya, amb la col·laboració de la Diputació de Barcelona i el suport de l'ICEClldefons Cerda, un revolucionari que va canviar Barcelona per sempre, molt més que un simple arquitecte, i molt més que el creador de l'Eixample.Es parla molt del pla Cerda, tothom coneix l'Eixample de Barcelona, però ben poca gent sap qui va ser en realitat aquest home singularDirecció: Francesc Escribano – Josep Serra MateuGuió: Francesc Escribano – Albert Val Realització: Josep Serra MateuProductor: David FelaniProductor executiu TVC: Jordi AmbròsEdició continguts TVC: Montse Armengou MartínProductor delegat TVC: Daniel BareaDirector fotografia: Marc JuanMuntatge: Roger GispertDirector de producció: Mireia Gaitán Música: Emi Music (llibrería)Lingüista: Pep CornudellaGrafisme: Joan M. CelorioVeu en off: Francesc Orella</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261223080000 +0100" channel="324.cat" stop="20261223103000 +0100">
-    <title>Matins</title>
-    <desc>'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+  <programme start="20261223170000 +0100" channel="324.cat" stop="20261223183000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261223103000 +0100" channel="324.cat" stop="20261223120000 +0100">
+  <programme start="20261223183000 +0100" channel="324.cat" stop="20261223200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,53 +38,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261223101519 +0100" channel="esport3.cat" stop="20261223104032 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>El Santiaguito. Volcans en terra Maia</sub-title>
-    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María, que és l'únic lloc des d'on els científics poden observar el Santiaguito. També visitarem El Palmar, una ciutat destruïda per les colades de fang, i assistirem al llac Atitlan, i acompanyats d'un xaman, a una cerimònia per rebre l'any nou de tradició maia, que duen a terme els seus descendents, els quitxés. </desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261223174000 +0100" channel="esport3.cat" stop="20261223194131 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Bnei Penlink-Asisa Joventut / Champions League / J6</sub-title>
+    <desc>Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261223104032 +0100" channel="esport3.cat" stop="20261223110508 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>Guatemala. Sota l'amenaça del gegant Fuego</sub-title>
-    <desc>En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, a l'Amèrica Central. Entre d'altres coses, l'acompanyarem en la seva visita als vessants del volcà Fuego, juntament amb un equip de vulcanòlegs. També veurem els efectes d'una colada de fang que va destruir uns edificis, i com es du a terme el manteniment de la ciutat d'Antigua, l'antiga capital de Guatemala, abandonada a causa dels terratrèmols i ara Patrimoni de la Humanitat. </desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261223194131 +0100" channel="esport3.cat" stop="20261223200622 +0100">
+    <title>Espòiler</title>
+    <sub-title>El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
+    <desc>En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
+    <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261223094706 +0100" channel="sx3.cat" stop="20261223102142 +0100">
-    <title>Manduka Duo</title>
-    <sub-title>Galets trapelles</sub-title>
-    <desc>Si diem galet, segur que penseu en el brou de Nadal de tota la vida. Doncs avui serem trapelles i preparem uns galets farcits de carn amb una salsa ben saborosa d'olives, tàperes, anxoves i tomàquet. Ens visiten Núria Marín i Jair Dominguez, que faran parella amb la Nora i en Jan, de 10 anys. Entre farcir galets amb la mànega pastissera, cantar nadales amb el Kazoo o beure amb una neula de canyeta, veurem qui s'emporta la victòria!</desc>
+  <programme start="20261223173759 +0100" channel="sx3.cat" stop="20261223174748 +0100">
+    <title>A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title>A jugar per Nadal</sub-title>
+    <desc>És Nadal! En Titó i els Fa La La ho tenen tot a punt per cantar nadales al parc. Però la màgia del Ruquicorn ha fet caure tanta neu que el públic no hi pot arribar. Aconseguiran salvar la funció nadalenca?</desc>
     <category>ALTRES</category>
   </programme>
-  <programme start="20261223102142 +0100" channel="sx3.cat" stop="20261223105113 +0100">
-    <title>Manduka family</title>
-    <sub-title>Canelons</sub-title>
-    <desc>Avui farem canelons, una de les receptes catalanes més tradicionals, en un capítol molt nadalenc. L'Iu i el Ton jugaran contra la Queralt i la Conxita per demostrar quina de les dues parelles fa la millor versió dels canelons. Seran les mandúkers Mar i Júlia, juntament amb el xef Eduard Xatruch, del restaurant Disfrutar --considerat el segon millor del mon--, qui decidirà quina de les dues receptes és la millor.</desc>
-    <category>ALTRES</category>
+  <programme start="20261223174748 +0100" channel="sx3.cat" stop="20261223175900 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla a la neu</sub-title>
+    <desc>En Ryder i la Patrulla Peluda han de rescatar l'Alex i en Jake, que han quedat encallats en un pendent de la muntanya.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261223095437 +0100" channel="c33.cat" stop="20261223102149 +0100">
-    <title>Caçadors de bolets</title>
-    <sub-title>Fina Puigdevall</sub-title>
-    <desc>Hi ha alguna cosa més difícil que aconseguir una estrella Michelin? A 'Caçadors de bolets', tot i reconèixer la dificultat d'aconseguir el reconeixement de la guia de cuina més prestigiosa del món, creuen que sí, que hi ha coses més difícils. Sense anar més lluny, sortir a collir bolets en temporada de sequera, amb temperatures estivals i amb una humitat pròpia dels Monegres. Però la Fina Puigdevall no és una dona que s'espanta davant les dificultats, i amb ella vam anar a la Garrotxa, a un vessant obac que a priori oferia possibilitats de trobar els nostres estimats bolets. L'hi van acompanyar el seu cap de cuina, Pere Planagumá, i Domènec Moli, un especialista en cuina volcànica de la Garrotxa i autor d'un parell de receptaris.</desc>
-    <category>DOCUMENTAL DOCUDRAMA</category>
+  <programme start="20261223173203 +0100" channel="c33.cat" stop="20261223180348 +0100">
+    <title>Quèquicom</title>
+    <sub-title>Carreteres, bones dreceres.</sub-title>
+    <desc>Córrer més és una solució per evitar embussos? Com es calcula la distància de seguretat? Quin criteri usen per senyalitzar les carreteres? Veurem, a més, el procés de construcció d'una carretera des del desbrossament i el moviment de terres, fins a l'aglomerat. S'explica la feina dels topògrafs i el funcionament de tota la maquinària.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
-  <programme start="20261223102149 +0100" channel="c33.cat" stop="20261223111025 +0100">
-    <title>This Is Art</title>
-    <sub-title>Malenconia</sub-title>
-    <desc>En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
-  </programme>
-  <channel id="oca1.cat">
-    <display-name>OCA1</display-name>
-  </channel>
-  <programme start="20261223100000 +0100" channel="oca1.cat" stop="20261223135955 +0100">
-    <title>Sessió de constitució de les Corts Generals</title>
-    <category>RETRANSMISSIONS ACTUALITAT</category>
+  <programme start="20261223180348 +0100" channel="c33.cat" stop="20261223183045 +0100">
+    <title>Quèquicom</title>
+    <sub-title>El penis de baix a dalt</sub-title>
+    <desc>El programa mostra en exclusiva el procés d'erecció a través d'una càmera tèrmica i explica l'anatomia interna del penis que fa possible l'erecció. Quan aquesta falla, el sildenafil (Viagra) pot ser un remei contra la disfunció erèctil. La longitud del penis erecte pot anar de 10 a 18 cm. Quina és la mida normal en el nostre país?I per què uns òrgans tant sensibles com els testicles pengen d'una bossa? Sabem que els espermatozoides neixen als testicles, però quina vida tenen? Un espermatozoide fa unes 50 micres, però haurà de cobrir una travessa que proporcionalment a la seva mida seria de 3.000 quilòmetres fins a l'òvul femení. Haurà de nedar en el líquid seminal. Per generar-lo intervenen diversos òrgans interns generalment desconeguts, un d'ells és la pròstata, que pot generar càncer i problemes de micció. Per cert, resoldrem també un gran enigma: com és que els homes 'pixen fora de test'?</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
 </tv>
