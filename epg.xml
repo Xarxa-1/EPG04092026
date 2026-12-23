@@ -3,41 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261222221126 +0100" channel="tv3uhd.cat" stop="20261222233401 +0100">
-    <title>Nits Sense ficció</title>
-    <sub-title>Pau Casals</sub-title>
-    <desc>Darrere el cèlebre discurs de l''I am a Catalan' i d''El cant dels ocells', dos símbols de l'imaginari popular del país, s'hi amaga una vida veritablement excepcional: la de Pau Casals, un nen d'origen humil que va esdevenir una estrella internacional del violoncel i un brillant director d'orquestra entestat a fer arribar la música clàssica a les classes populars. Però la història de Pau Casals també és la d'un exiliat del franquisme que es va dedicar incansablement a ajudar els refugiats de la Guerra Civil espanyola. Va alçar sempre la veu contra el feixisme, fins que la complicitat dels aliats amb la dictadura de Franco el va empènyer a renunciar a la seva carrera musical i a protestar davant del món amb el seu silenci. Ni les pressions polítiques i artístiques, ni les ofertes milionàries que rebia, el van moure de la seva posició. Anys després, Pau Casals trencaria el seu silenci per tornar a escena ja com un símbol de pau. Des dels principals escenaris musicals del planeta fins a la Casa Blanca o l'Assemblea General de les Nacions Unides, el Mestre del Vendrell va convertir la seva veu i la seva música en un clam contra la injustícia social i el bel·licisme.Un extraordinari material d'arxiu de gran valor documental, restaurat amb les últimes tecnologies, ens convida a recórrer gairebé un segle de la vida de Pau Casals (1876-1973). Ho fem a través del seu propi testimoni i de les aportacions d'especialistes com Núria Ballester, Joan Esculies o Ígor Saénz, entre d'altres. Artistes de la talla de Joan Manuel Serrat, Sílvia Pérez Cruz, Jordi Savall o Lluís Claret ens acosten a la dimensió més humana de Pau Casals i reivindiquen un llegat musical i humanista que, en un present marcat per la confrontació i els discursos d'odi, resulta més necessari que mai.</desc>
-    <category>SÈRIE DOCUMENTAL</category>
+  <programme start="20261223023000 +0100" channel="tv3uhd.cat" stop="20261223040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261222233401 +0100" channel="tv3uhd.cat" stop="20261223003954 +0100">
-    <title>Nits Sense ficció</title>
-    <sub-title>- Duel a 8.000 metres</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261223040000 +0100" channel="tv3uhd.cat" stop="20261223050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Augie Burr</sub-title>
+    <desc>Aquest jove cantant barceloní, amb esforç i tenacitat, s'ha fet un lloc dins l'escena del blues i el rock'n'roll a casa nostra. Agustí Burriel es mou amb solvència dins del doo-wop i el rhythm'n'blues vocal. Ho ha fet amb formacions com els Big Jamboree o els Velvet Candles. L'acompanyen Blas Picón a la bateria, Juanma Rodríguez al contrabaix, Enma Fernández al piano, Mario Cobo a la guitarra i Big Dani Pérez al saxo tenor.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261222221126 +0100" channel="tvi.cat" stop="20261222233401 +0100">
-    <title>Nits Sense ficció</title>
-    <sub-title>Pau Casals</sub-title>
-    <desc>Darrere el cèlebre discurs de l''I am a Catalan' i d''El cant dels ocells', dos símbols de l'imaginari popular del país, s'hi amaga una vida veritablement excepcional: la de Pau Casals, un nen d'origen humil que va esdevenir una estrella internacional del violoncel i un brillant director d'orquestra entestat a fer arribar la música clàssica a les classes populars. Però la història de Pau Casals també és la d'un exiliat del franquisme que es va dedicar incansablement a ajudar els refugiats de la Guerra Civil espanyola. Va alçar sempre la veu contra el feixisme, fins que la complicitat dels aliats amb la dictadura de Franco el va empènyer a renunciar a la seva carrera musical i a protestar davant del món amb el seu silenci. Ni les pressions polítiques i artístiques, ni les ofertes milionàries que rebia, el van moure de la seva posició. Anys després, Pau Casals trencaria el seu silenci per tornar a escena ja com un símbol de pau. Des dels principals escenaris musicals del planeta fins a la Casa Blanca o l'Assemblea General de les Nacions Unides, el Mestre del Vendrell va convertir la seva veu i la seva música en un clam contra la injustícia social i el bel·licisme.Un extraordinari material d'arxiu de gran valor documental, restaurat amb les últimes tecnologies, ens convida a recórrer gairebé un segle de la vida de Pau Casals (1876-1973). Ho fem a través del seu propi testimoni i de les aportacions d'especialistes com Núria Ballester, Joan Esculies o Ígor Saénz, entre d'altres. Artistes de la talla de Joan Manuel Serrat, Sílvia Pérez Cruz, Jordi Savall o Lluís Claret ens acosten a la dimensió més humana de Pau Casals i reivindiquen un llegat musical i humanista que, en un present marcat per la confrontació i els discursos d'odi, resulta més necessari que mai.</desc>
-    <category>SÈRIE DOCUMENTAL</category>
+  <programme start="20261223023000 +0100" channel="tvi.cat" stop="20261223040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261222233401 +0100" channel="tvi.cat" stop="20261223003954 +0100">
-    <title>Nits Sense ficció</title>
-    <sub-title>Duel a 8.000 metres</sub-title>
-    <desc>'Duel a 8.000 metres' una coproducció de NSN MEDIA PRODUCTIONS, RTVE, 3Cat i la Xarxa, amb el suport de l' ICEC, Generalitat de Catalunya, FEEC.L'any 2017, els alpinistes catalans Ferran Latorre i Òscar Cadiach arriben empatats a tretze dels catorze vuit mils del planeta. A Latorre li falta l'Everest; a Cadiach, el Broad Peak. Duel a 8000 metres reconstrueix la cursa per esdevenir el primer català a completar els catorze cims més alts de la Terra, una rivalitat marcada per la polèmica de l'oxigen i que és, alhora, el testimoni del nivell extraordinari de l'alpinisme català. Per sobre del duel, però, emergeix la història d'una germanor que cap cursa no pot trencar.Equip:Direcció: Raül Llimós i Àlvaro SanzGuió: Raül Llimós, Pau MitjansRealització: Àlvaro SanzProductor: Adriana Sabata i Oriol BoschProductor executiu 3Cat: David Bassa Cabanas i Silvia Pairó VilaCoordinació de continguts 3Cat: Ricard Belis GarciaProductor delegat 3Cat: Daniel Barea DelgadoDirector fotografia: Àlvaro SanzMuntatge: Aitor FustéDirectora de producció: Tatiana Iriarte SanllehíCap de producció: Lor Garcia BarrenaLingüista: Berta CreusGrafisme: Nuri Yebra© Copyright: La Xarxa de comunicació local, 3Cat, RTVE i Nsn Media - 2026</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261223040000 +0100" channel="tvi.cat" stop="20261223050000 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Augie Burr</sub-title>
+    <desc>Aquest jove cantant barceloní, amb esforç i tenacitat, s'ha fet un lloc dins l'escena del blues i el rock'n'roll a casa nostra. Agustí Burriel es mou amb solvència dins del doo-wop i el rhythm'n'blues vocal. Ho ha fet amb formacions com els Big Jamboree o els Velvet Candles. L'acompanyen Blas Picón a la bateria, Juanma Rodríguez al contrabaix, Enma Fernández al piano, Mario Cobo a la guitarra i Big Dani Pérez al saxo tenor.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261222220500 +0100" channel="324.cat" stop="20261223000000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261223010000 +0100" channel="324.cat" stop="20261223060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261223000000 +0100" channel="324.cat" stop="20261223003000 +0100">
+  <programme start="20261223060000 +0100" channel="324.cat" stop="20261223080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -45,44 +44,44 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261222230000 +0100" channel="esport3.cat" stop="20261223003142 +0100">
-    <title>Onze</title>
-    <sub-title>Raphinha-Lamine, dupla letal; Vini en hores baixes i 'Onzeclopèdia'</sub-title>
-    <desc>Ivan San Antonio, Maria Josep Hostalrich, Fernando Polo, Víctor Lozano i Joaquín Maroto comenten la sensacional parella d'atac del Barça i el mal moment de Vinicius. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261223023540 +0100" channel="esport3.cat" stop="20261223044231 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Roma-Kids&amp;Us Manresa / Eurocup / J11</sub-title>
+    <desc>Els partits del Bàsquet Manresa a Europa.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261223003142 +0100" channel="esport3.cat" stop="20261223005030 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261223044231 +0100" channel="esport3.cat" stop="20261223062429 +0100">
+    <title>Bàsquet</title>
+    <sub-title>- Patrioti Levice-FIATC Girona / Fiba Europe Cup / J10</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261222233100 +0100" channel="sx3.cat" stop="20261222235245 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>Bandits emmascarats</sub-title>
-    <desc>Mentre en Martin i en Chris estudien els llops per aconseguir-ne una bona disfressa per al ball d'aquesta nit, en Jimmy ha tingut una experiència molt estranya i ha quedat convençut que per la nau Tortuga hi volta un fantasma o un monstre de 8 ulls. Pot ser que hi tinguin alguna cosa a veure els óssos rentadors?! Avui la festa serà animada!</desc>
+  <programme start="20261223034301 +0100" channel="sx3.cat" stop="20261223040522 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Emoció</sub-title>
+    <desc>L'Adrien ha d'assistir al Ball de Diamants que organitzen el seu pare i la senyora Tsurugi. Serà el Rei del Ball i farà parella amb la Kagami, que ha estat escollida per ser la reina d'aquest any. Ni l'Adrien ni la Kagami hi volen anar, però es veuen obligats a respectar la voluntat dels pares. Quan la Marinette descobreix que l'Adrien no s'ha atrevit a dir-li res del ball, decideix anar-hi, també. Però com podrà entrar en una festa privada on sembla que no l'hi volen?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261222235245 +0100" channel="sx3.cat" stop="20261223001344 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>L'efecte dragó</sub-title>
-    <desc>Mentre en Martin i en Chris estudien el secret del dragó per caminar damunt d'una superfície tan fina com el vidre, en Zach ha aprofitat per robar-los el miniaturitzador i els ha tancat a tots dins d'un terrari. L'única manera que tenen de sortir-ne és fent servir l'efecte dragó, que fins i tot utilitzen les càrregues elèctriques per aferrar-se!</desc>
+  <programme start="20261223040522 +0100" channel="sx3.cat" stop="20261223041717 +0100">
+    <title>La família Teixó-Guineu</title>
+    <sub-title>El Cracaüt</sub-title>
+    <desc>L'avi guineu s'inventa un conte de por per la canalla. Tots, en Pinxo inclòs, se'l creuen i agafen tanta por que decideixen parar una trampa al cau abandonat per caçar el monstre del conte. L'endemà al matí descobreixen molt sorpresos que el monstre, que en teoria no existeix, ha caigut a la trampa.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261222230157 +0100" channel="c33.cat" stop="20261223004208 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>Barcelona, nit d'hivern</sub-title>
-    <desc>BARCELONA NIT D'HIVERNProductores: Barcelona nit de Films, Playtime Movies, Sábado Películas i el Terrat de Produccions, 2015Director: Dani de la OrdenGuió: Eduard Sola, Daniel González i Eric NavarroDirector de fotografia: Ricard CanyellasMúsica: Joan DausàIntèrprets: David Bages (Francesc), Asunción Balaguer (Julia), Artur Busquets (Angel), Montserrat Carulla (Carme), Aina Clotet (Silvia), Andrea Compton (Lola), José Corbacho (Ernest), Laura de la Isla (Anna), Miki Esparbé (Carles), Abel Folk (Enric), Fanny Gautier (Dona francesa), David Guapo (Curro), Alexandra Jiménez (Alba), Antón Lofer (Sergio), Vicky Luengo (Olga), Roger Martín (Albert), Alex Maruny (Óscar), Alex Monner (Jordi), Jordi Pérez (Josep), Yolanda Ramos (Rosa), Fermí Reixach (Jaume), Alberto San Juan (Miguel), Bárbara Santa Cruz (Laura), Clara Segura (Fina), Cristian Valencia (Adrián), Tina Sainz (mare Laura), Mariano Venancio (Padre Laura) i Laura Yuste (Berta)Descobrirem noves històries protagonitzades per l'Adrián, un jove de trenta anys irresponsable, que organitza una festa esbojarrada per intentar recuperar la seva exnòvia; l'Oscar, de vint anys, que vol deixar-se estar de nòvies i només pensa a sortir de marxa; un rei Melcior temerari, que deixa atònits els nens i adults quan salta de la carrossa enmig de la cavalcada de Reis per seguir una misteriosa noia; la Carme, una àvia entranyable amb ganes de compartir amb la seva família el secret que porta amagat des de fa temps, i finalment, en Jaume, un avi rondinaire a qui la inesperada visita d'una jove francesa durà a recordar l'amor de la seva vida.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261223031138 +0100" channel="c33.cat" stop="20261223035858 +0100">
+    <title>El Sàhara verd</title>
+    <desc>Conèixer el passat del Sàhara ens podria ajudar a preveure el futur i tenir més eines per afrontar el canvi climàtic que ja sembla inevitable. Qui eren els humans que hi vivien quan el Sàhara era un paradís verd poblat d'animals salvatges? Quin gran canvi climàtic van viure, com va repercutir en la flora i la fauna i com va afectar el seu estil de vida? Els científics intenten desxifrar els secrets del Sàhara verd amb l'ajuda dels últims avenços tecnològics, tant des de museus i laboratoris com sobre el terreny.Página 1 de 1</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261223004208 +0100" channel="c33.cat" stop="20261223022339 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>- Tren de nit a Lisboa</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261223035858 +0100" channel="c33.cat" stop="20261223044604 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La uralita</sub-title>
+    <desc>La uralita i el fibrociment són el mateix, literalment, però la uralita també és el nom que se li dona a un mineral preciós dels Urals. Òbviament, com que podem triar, hem decidit parlar de la uralita dolenta: del material que durant molts anys (i encara avui) trobem repartit per tot Catalunya. Ens visita en Mazoni, cantautor empordanès que també puja al nostre escenari per poder gaudir d'una de les seves cançons amb els arranjaments de 'La Renaixença'. I sortim a passejar la Tronca, un gos d'atura de Sabadell, per l'atac dels homes morts, a Polònia.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
