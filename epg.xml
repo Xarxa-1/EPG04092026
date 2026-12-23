@@ -3,34 +3,41 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261223170242 +0100" channel="tv3uhd.cat" stop="20261223174914 +0100">
-    <title>El paradís de les senyores</title>
-    <desc>En aquest episodi, entre altres coses, la Marta ha decidit ser la tutora legal de la Rita per evitar que li prenguin el nen perquè és menor d'edat, però quan li arriben els papers que li calen per poder fer els tràmits tindrà una sorpresa molt inesperada. Avui és el dia que hi ha les dues desfilades alhora, tant a Milà Moda com al Paradís. En Vittorio i en Roberto veuen que la Flora i la Maria es desitgen bona sort mútuament, i això els suggereix una sèrie de reflexions. L'Adelaide assistirà a la del Paradís però el que veurà a la passarel·la li farà abandonar la desfilada abans d'hora.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261223220745 +0100" channel="tv3uhd.cat" stop="20261223233250 +0100">
+    <title>Joc de cartes</title>
+    <sub-title>El millor concursant amb caràcter de Barcelona</sub-title>
+    <desc>Hi ha concursants que han deixat empremta i, en aquesta ocasió, tornen cares conegudes del Joc de Cartes que no ha coincidit entre ells: els quatre concursants amb més caràcter de Barcelona. Quatre restauradors que no es mosseguen la llengua i que defensaran el seu projecte amb la mateixa passió amb què porten els seus negocis. Els participants són la Maria Espín, de El Brau, a Sant Cugat del Vallès; l'Omar del Bar Omar i el Sergi Larregola, del Casa Blanca, a Barcelona ciutat; i el Dani de la Masia Can Guitart Vell, a Cervelló. Quatre establiments amb identitats molt diferents que hauran de superar les visites dels seus competidors i les valoracions del presentador. Les puntuacions, les crítiques i les diferents maneres d'entendre la restauració faran aflorar discrepàncies, rivalitats i algun moment de màxima tensió. Només un dels quatre concursants demostrarà que té el caràcter més fort i s'endurà la victòria del programa.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261223174914 +0100" channel="tv3uhd.cat" stop="20261223183617 +0100">
-    <title>El paradís de les senyores</title>
-    <desc>En aquest episodi, entre altres coses, la Marta i l'Adelaide intenten resoldre l'inesperat problema burocràtic que ha aparegut, però l'assumpte es complica i ara serà necessari informar-ne a en Vittorio. En Roberto li diu a la Rosa si voldria fer articles per al Paradís Market, ocasionalment. La Maria rep una trucada: l'avisen que en Vito ha tingut un accident. L'Adelaide es mostra molt suspicaç pel que fa a la relació d'en Marcello i la Rosa. I avui és el dia del concurs del ball, i la Delia i la Irene continuen desitjant que l'Elvira no pugui ballar amb en Tullio.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261223233250 +0100" channel="tv3uhd.cat" stop="20261224004946 +0100">
+    <title>Joc de cartes</title>
+    <sub-title>- El Millor Restaurant d'especialitat de Barcelona</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261223174122 +0100" channel="tvi.cat" stop="20261223183618 +0100">
-    <title>Documental</title>
-    <sub-title>Els plans de Cerdà</sub-title>
-    <desc>'ELS PLANS DE CERDÀ' (2020), una producció de Minoria Absoluta, SL, en coproducció amb Televisió de Catalunya, amb la col·laboració de la Diputació de Barcelona i el suport de l'ICEClldefons Cerda, un revolucionari que va canviar Barcelona per sempre, molt més que un simple arquitecte, i molt més que el creador de l'Eixample.Es parla molt del pla Cerda, tothom coneix l'Eixample de Barcelona, però ben poca gent sap qui va ser en realitat aquest home singularDirecció: Francesc Escribano – Josep Serra MateuGuió: Francesc Escribano – Albert Val Realització: Josep Serra MateuProductor: David FelaniProductor executiu TVC: Jordi AmbròsEdició continguts TVC: Montse Armengou MartínProductor delegat TVC: Daniel BareaDirector fotografia: Marc JuanMuntatge: Roger GispertDirector de producció: Mireia Gaitán Música: Emi Music (llibrería)Lingüista: Pep CornudellaGrafisme: Joan M. CelorioVeu en off: Francesc Orella</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261223220207 +0100" channel="tvi.cat" stop="20261223225112 +0100">
+    <title>Gran Nord</title>
+    <sub-title>La roba d'encantats</sub-title>
+    <desc>Nord es trasbalsa per l'arribada d'una antiga habitant del poble: la mestra de l'escola. Però no es tracta d'una alegria desinteressada, sinó de la ràbia cap a una família que, segons creu tothom, posseeix una peça de roba d'encantats, una roba que, segons la llegenda, permet al seu propietari no ser mai ni ric ni pobre, una roba que Nord considera que pertany a tots els habitants del poble.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
+  </programme>
+  <programme start="20261223225112 +0100" channel="tvi.cat" stop="20261223233643 +0100">
+    <title>El suplent</title>
+    <sub-title>Carme Ruscalleda</sub-title>
+    <desc>De jove, la cuinera Carme Ruscalleda tenia una il·lusió, que era ser artista, però quan ho va dir a casa la notícia va caure com una bomba.Amb aquesta i altres confessions arrencarà la classe que els ha preparat la Carme a un grup d'alumnes del batxillerat artístic de l'escola Massana de Barcelona. Els alumnes, que esperaven una filmació amb el seu professor de filosofia, es veuran sorpresos per la visita de la millor cuinera del món.La xef s'apartarà del temari de filosofia per parlar-los de poesia, del seu estimat Maresme i, sobretot, del coratge de viure i treballar des de l'honestedat.Els joves alumnes es veuran estimulats pel seu testimoni quan estan a punt de tancar la seva la seva etapa d'institut i començar les seves carreres artístiques.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261223170000 +0100" channel="324.cat" stop="20261223183000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261223220500 +0100" channel="324.cat" stop="20261224000000 +0100">
+    <title>Mésnit</title>
+    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <category>DEBAT</category>
   </programme>
-  <programme start="20261223183000 +0100" channel="324.cat" stop="20261223200000 +0100">
+  <programme start="20261224000000 +0100" channel="324.cat" stop="20261224003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -38,46 +45,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261223174000 +0100" channel="esport3.cat" stop="20261223194131 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Bnei Penlink-Asisa Joventut / Champions League / J6</sub-title>
-    <desc>Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261223223555 +0100" channel="esport3.cat" stop="20261223230000 +0100">
+    <title>Top gols La Lliga</title>
+    <sub-title>Jornada 17</sub-title>
+    <desc>'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
+    <category>ESPECIALS</category>
   </programme>
-  <programme start="20261223194131 +0100" channel="esport3.cat" stop="20261223200622 +0100">
-    <title>Espòiler</title>
-    <sub-title>El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
-    <desc>En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261223230000 +0100" channel="esport3.cat" stop="20261224003050 +0100">
+    <title>Onze</title>
+    <sub-title>Lucho contesta Mou; 'El colegiado' i 'El consultori'</sub-title>
+    <desc>Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.</desc>
+    <category>MAGAZINE</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261223173759 +0100" channel="sx3.cat" stop="20261223174748 +0100">
-    <title>A jugar! Amb en Titó i els Fa la la</title>
-    <sub-title>A jugar per Nadal</sub-title>
-    <desc>És Nadal! En Titó i els Fa La La ho tenen tot a punt per cantar nadales al parc. Però la màgia del Ruquicorn ha fet caure tanta neu que el públic no hi pot arribar. Aconseguiran salvar la funció nadalenca?</desc>
-    <category>ALTRES</category>
+  <programme start="20261223215725 +0100" channel="sx3.cat" stop="20261223233701 +0100">
+    <title>El detectiu Conan: el fantasma de Baker Street</title>
+    <sub-title>El detectiu Conan: El fantasma de Baker Street</sub-title>
+    <desc>EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261223174748 +0100" channel="sx3.cat" stop="20261223175900 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla a la neu</sub-title>
-    <desc>En Ryder i la Patrulla Peluda han de rescatar l'Alex i en Jake, que han quedat encallats en un pendent de la muntanya.</desc>
+  <programme start="20261223233701 +0100" channel="sx3.cat" stop="20261223235846 +0100">
+    <title>Els germans Kratt</title>
+    <sub-title>Un ratpenat als brownies</sub-title>
+    <desc>El ratpenat que ha aparegut als famosos brownies d'en Jimmy Z ha servit a en Martin i a en Chris per demostrar als seus companys que són uns animalons inofensius. Fins i tot se n'aniran a fer un vol nocturn amb ell, amb els Vestits de Poder Animal, esclar! Però atenció, perquè s'acosta una tempesta amb llamps i trons! Com s'ho faran per refugiar-se'n?!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261223173203 +0100" channel="c33.cat" stop="20261223180348 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Carreteres, bones dreceres.</sub-title>
-    <desc>Córrer més és una solució per evitar embussos? Com es calcula la distància de seguretat? Quin criteri usen per senyalitzar les carreteres? Veurem, a més, el procés de construcció d'una carretera des del desbrossament i el moviment de terres, fins a l'aglomerat. S'explica la feina dels topògrafs i el funcionament de tota la maquinària.</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261223220708 +0100" channel="c33.cat" stop="20261223225838 +0100">
+    <title>La Renaixença</title>
+    <sub-title>El tió</sub-title>
+    <desc>La Renaixença nadalenca! Des de l'objecte, ja que avui parlem del tió de Nadal (quan el feu cagar vosaltres? Hi ha gent que fa autèntiques barbaritats i el fa cagar el dia 25! Què foteu? S'ha de fer cagar la nit del 24!) i l'entrevista amb la Meritxell Neddermann, que té un àlbum de nadales. El passeig del gos també és dedicat a Nadal: anem fins a Vila Nadal, el primer assentament espanyol al continent Americà.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261223180348 +0100" channel="c33.cat" stop="20261223183045 +0100">
-    <title>Quèquicom</title>
-    <sub-title>El penis de baix a dalt</sub-title>
-    <desc>El programa mostra en exclusiva el procés d'erecció a través d'una càmera tèrmica i explica l'anatomia interna del penis que fa possible l'erecció. Quan aquesta falla, el sildenafil (Viagra) pot ser un remei contra la disfunció erèctil. La longitud del penis erecte pot anar de 10 a 18 cm. Quina és la mida normal en el nostre país?I per què uns òrgans tant sensibles com els testicles pengen d'una bossa? Sabem que els espermatozoides neixen als testicles, però quina vida tenen? Un espermatozoide fa unes 50 micres, però haurà de cobrir una travessa que proporcionalment a la seva mida seria de 3.000 quilòmetres fins a l'òvul femení. Haurà de nedar en el líquid seminal. Per generar-lo intervenen diversos òrgans interns generalment desconeguts, un d'ells és la pròstata, que pot generar càncer i problemes de micció. Per cert, resoldrem també un gran enigma: com és que els homes 'pixen fora de test'?</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261223225838 +0100" channel="c33.cat" stop="20261223235357 +0100">
+    <title>Serrat, el noi del Poble-sec</title>
+    <desc>Joan Manuel Serrat s'endinsa en els records de la seva infància i joventut al barri del Poble Sec. A través de les anècdotes més personals, ens traslladarem a meitats del segle passat, amb els seus costums i les seves normes, mentre Serrat ens transmet el caràcter familiar, caòtic, viu, d'una època difícil d'oblidar, i tot això amb l'ajuda del periodista Lluís Permanyer.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
 </tv>
