@@ -3,41 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261223220745 +0100" channel="tv3uhd.cat" stop="20261223233250 +0100">
-    <title>Joc de cartes</title>
-    <sub-title>El millor concursant amb caràcter de Barcelona</sub-title>
-    <desc>Hi ha concursants que han deixat empremta i, en aquesta ocasió, tornen cares conegudes del Joc de Cartes que no ha coincidit entre ells: els quatre concursants amb més caràcter de Barcelona. Quatre restauradors que no es mosseguen la llengua i que defensaran el seu projecte amb la mateixa passió amb què porten els seus negocis. Els participants són la Maria Espín, de El Brau, a Sant Cugat del Vallès; l'Omar del Bar Omar i el Sergi Larregola, del Casa Blanca, a Barcelona ciutat; i el Dani de la Masia Can Guitart Vell, a Cervelló. Quatre establiments amb identitats molt diferents que hauran de superar les visites dels seus competidors i les valoracions del presentador. Les puntuacions, les crítiques i les diferents maneres d'entendre la restauració faran aflorar discrepàncies, rivalitats i algun moment de màxima tensió. Només un dels quatre concursants demostrarà que té el caràcter més fort i s'endurà la victòria del programa.</desc>
-    <category>ALTRES</category>
+  <programme start="20261224024023 +0100" channel="tv3uhd.cat" stop="20261224040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261223233250 +0100" channel="tv3uhd.cat" stop="20261224004946 +0100">
-    <title>Joc de cartes</title>
-    <sub-title>- El Millor Restaurant d'especialitat de Barcelona</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261224040000 +0100" channel="tv3uhd.cat" stop="20261224050039 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Dani Nel·lo</sub-title>
+    <desc>Dani Nel·lo ens presenta el seu nou repertori. Abans que la guitarra elèctrica fos l'instrument rei de la música popular, el saxo va ser l'eina més utilitzada per fer-se sentir en les formacions de rhythm'n'blues i soul. King Curtis en va ser un dels màxims exponents. Els temes que sentireu avui volen ser un homentatge a aquest gran saxofonista que ha influït tants i tants músics. L'acompanyen Mario Cobo a la guitarra, Pere Puertas també a la guitarra, Santi Ursul al baix i Anton Jarl a la bateria.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261223220207 +0100" channel="tvi.cat" stop="20261223225112 +0100">
-    <title>Gran Nord</title>
-    <sub-title>La roba d'encantats</sub-title>
-    <desc>Nord es trasbalsa per l'arribada d'una antiga habitant del poble: la mestra de l'escola. Però no es tracta d'una alegria desinteressada, sinó de la ràbia cap a una família que, segons creu tothom, posseeix una peça de roba d'encantats, una roba que, segons la llegenda, permet al seu propietari no ser mai ni ric ni pobre, una roba que Nord considera que pertany a tots els habitants del poble.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261224024023 +0100" channel="tvi.cat" stop="20261224040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261223225112 +0100" channel="tvi.cat" stop="20261223233643 +0100">
-    <title>El suplent</title>
-    <sub-title>Carme Ruscalleda</sub-title>
-    <desc>De jove, la cuinera Carme Ruscalleda tenia una il·lusió, que era ser artista, però quan ho va dir a casa la notícia va caure com una bomba.Amb aquesta i altres confessions arrencarà la classe que els ha preparat la Carme a un grup d'alumnes del batxillerat artístic de l'escola Massana de Barcelona. Els alumnes, que esperaven una filmació amb el seu professor de filosofia, es veuran sorpresos per la visita de la millor cuinera del món.La xef s'apartarà del temari de filosofia per parlar-los de poesia, del seu estimat Maresme i, sobretot, del coratge de viure i treballar des de l'honestedat.Els joves alumnes es veuran estimulats pel seu testimoni quan estan a punt de tancar la seva la seva etapa d'institut i començar les seves carreres artístiques.</desc>
+  <programme start="20261224040000 +0100" channel="tvi.cat" stop="20261224050039 +0100">
+    <title>Blues a l'estudi</title>
+    <sub-title>Dani Nel·lo</sub-title>
+    <desc>Dani Nel·lo ens presenta el seu nou repertori. Abans que la guitarra elèctrica fos l'instrument rei de la música popular, el saxo va ser l'eina més utilitzada per fer-se sentir en les formacions de rhythm'n'blues i soul. King Curtis en va ser un dels màxims exponents. Els temes que sentireu avui volen ser un homentatge a aquest gran saxofonista que ha influït tants i tants músics. L'acompanyen Mario Cobo a la guitarra, Pere Puertas també a la guitarra, Santi Ursul al baix i Anton Jarl a la bateria.</desc>
     <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261223220500 +0100" channel="324.cat" stop="20261224000000 +0100">
-    <title>Mésnit</title>
-    <desc>El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <category>DEBAT</category>
+  <programme start="20261224010000 +0100" channel="324.cat" stop="20261224060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261224000000 +0100" channel="324.cat" stop="20261224003000 +0100">
+  <programme start="20261224060000 +0100" channel="324.cat" stop="20261224080000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -45,45 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261223223555 +0100" channel="esport3.cat" stop="20261223230000 +0100">
-    <title>Top gols La Lliga</title>
-    <sub-title>Jornada 17</sub-title>
-    <desc>'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <category>ESPECIALS</category>
+  <programme start="20261224022615 +0100" channel="esport3.cat" stop="20261224040437 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Bnei Penlink-Asisa Joventut / Champions League / J6</sub-title>
+    <desc>Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261223230000 +0100" channel="esport3.cat" stop="20261224003050 +0100">
-    <title>Onze</title>
-    <sub-title>Lucho contesta Mou; 'El colegiado' i 'El consultori'</sub-title>
-    <desc>Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261224040437 +0100" channel="esport3.cat" stop="20261224054532 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Cadí La Seu-Spar Girona / Lliga / J14</sub-title>
+    <desc>Els dos equips catalans de la màxima categoria femenina del bàsquet estatal estan empatats a la classificació amb 6 victòries i 7 derrotes.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261223215725 +0100" channel="sx3.cat" stop="20261223233701 +0100">
-    <title>El detectiu Conan: el fantasma de Baker Street</title>
-    <sub-title>El detectiu Conan: El fantasma de Baker Street</sub-title>
-    <desc>EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?</desc>
-    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
+  <programme start="20261224024603 +0100" channel="sx3.cat" stop="20261224030738 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Confrontació</sub-title>
+    <desc>Falta molt poc perquè s'acabi el curs i els alumnes han de triar què volen fer a partir de l'any que ve abans del consell escolar, un pas decisiu que determinarà el seu futur. Les encarregades de defensar les aspiracions de tots els alumnes de la classe són les noves delegades, la Lila i la Chloé. La Marinette i l'Adrien estan preocupats: què faran aquestes dues manipuladores perilloses que tothom es pensa que són tan bones persones?</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261223233701 +0100" channel="sx3.cat" stop="20261223235846 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>Un ratpenat als brownies</sub-title>
-    <desc>El ratpenat que ha aparegut als famosos brownies d'en Jimmy Z ha servit a en Martin i a en Chris per demostrar als seus companys que són uns animalons inofensius. Fins i tot se n'aniran a fer un vol nocturn amb ell, amb els Vestits de Poder Animal, esclar! Però atenció, perquè s'acosta una tempesta amb llamps i trons! Com s'ho faran per refugiar-se'n?!</desc>
+  <programme start="20261224030738 +0100" channel="sx3.cat" stop="20261224032949 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Conspiració</sub-title>
+    <desc>S'acosta final de curs i es prepara una revolta. Al Monarca no li queda temps ni té gaires alternatives: decideix implementar un pla que és perillós per la seva identitat secreta i extremament perillós per Ladybug i el Gat Noir, també. Sense saber-ho, el malvat es beneficiarà de l'ajuda de la Lila, que controla d'amagat la Chloé, més dolenta que mai. Pel que fa a la Marinette, no sap que l'Adrien no s'atreveix a explicar-li un terrible secret que podria fer perillar la seva relació.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261223220708 +0100" channel="c33.cat" stop="20261223225838 +0100">
-    <title>La Renaixença</title>
-    <sub-title>El tió</sub-title>
-    <desc>La Renaixença nadalenca! Des de l'objecte, ja que avui parlem del tió de Nadal (quan el feu cagar vosaltres? Hi ha gent que fa autèntiques barbaritats i el fa cagar el dia 25! Què foteu? S'ha de fer cagar la nit del 24!) i l'entrevista amb la Meritxell Neddermann, que té un àlbum de nadales. El passeig del gos també és dedicat a Nadal: anem fins a Vila Nadal, el primer assentament espanyol al continent Americà.</desc>
-    <category>ALTRES</category>
+  <programme start="20261224023540 +0100" channel="c33.cat" stop="20261224030044 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Islàndia. La màgia de la lava de Reykjanes</sub-title>
+    <desc>Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261223225838 +0100" channel="c33.cat" stop="20261223235357 +0100">
-    <title>Serrat, el noi del Poble-sec</title>
-    <desc>Joan Manuel Serrat s'endinsa en els records de la seva infància i joventut al barri del Poble Sec. A través de les anècdotes més personals, ens traslladarem a meitats del segle passat, amb els seus costums i les seves normes, mentre Serrat ens transmet el caràcter familiar, caòtic, viu, d'una època difícil d'oblidar, i tot això amb l'ajuda del periodista Lluís Permanyer.</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261224030044 +0100" channel="c33.cat" stop="20261224032552 +0100">
+    <title>Volcans i homes</title>
+    <sub-title>Les Açores. L'energia dels volcans</sub-title>
+    <desc>A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
