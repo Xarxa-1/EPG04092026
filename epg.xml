@@ -3,39 +3,39 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261224161515 +0100" channel="tv3uhd.cat" stop="20261224165214 +0100">
-    <title>Com si fos ahir</title>
-    <desc>Un àpat improvisat per la Sílvia permet que en Xavier i en Sam comparteixin, per fi, el seu dolor. La Marta rebutja les explicacions de l'Alfred, però una visita sorpresa li retorna la il·lusió pel Nadal. En Miquel tem que l'Empar se li declari, sense imaginar fins on ella està disposada a dissimular.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261224210000 +0100" channel="tv3uhd.cat" stop="20261224220535 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261224165214 +0100" channel="tv3uhd.cat" stop="20261224173750 +0100">
-    <title>El paradís de les senyores</title>
-    <desc>En aquest episodi, entre altres coses, avui és el dia que la Marta i en Vittorio han de veure el delegat del Tribunal Eclesiàstic per aclarir què ha passat amb la seva anul·lació. I, naturalment, aquesta situació angoixa molt la Matilde. Al Paradís programen una nova activitat: un concurs de dibuix per a infants. Hauran de dibuixar què voldrien trobar fins un ou de Pasqua, i el guanyador s'endurà un ou de xocolata molt gros amb el seu regal a dintre. I, després de l'èxit que van tenir l'Elvira i en Salvatore al concurs de ball, la Delia continua fent campanya a favor d'en Salvo.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261224220535 +0100" channel="tv3uhd.cat" stop="20261224234618 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Cor de rock</sub-title>
+    <desc>COR DE ROCK 'Choeur de rockers'Direcció: Luc Bricault, Ida TecherGuió: Julie Manoukian, Ida Techer, Nemo LenoProducció: Les Films Du Premier, France 3 Cinéma, Orange Cinéma Séries, France TV, Pictanovo, Région Hauts-de-FranceAny: 2022Durada: 91País: FrançaMúsica: Mateï BratescotFotografia: Patrick BlossierIntèrprets: Mathilde Seigner, Bernard Le Coq, Anne Benoît, Andrea Ferréol, Brigitte Roüan, Myriam Boyer, Armelle Deutsch, Guillaume Marquet, Patrick Rocca, Yan Gorodetzky, Cédric Le Maoût, Samir Arab, Kelyan Kezbari, Guillaume Zeller, Benoît Julliard, Roxane Barazzuol, Nicolas Wanczycki, Zoé Garcia, Louis Berthélémy, Annette Lowcay, Denis Duval, Sarah Afchain, François Godart, Chloé Simoneau, Nathalie Manceau, Yves Marmion, Jocelyne Aubert, Francine Cambier, Annie Cordonnier, José DeswarteL'Alex, una cantant amb poca fortuna a la seva carrera, accepta una peculiar feina: assajar cançons infantils amb un grup de persones jubilades. Descobreix que només somien una cosa: cantar rock.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261224161515 +0100" channel="tvi.cat" stop="20261224165213 +0100">
-    <title>Com si fos ahir</title>
-    <desc>Un àpat improvisat per la Sílvia permet que en Xavier i en Sam comparteixin, per fi, el seu dolor. La Marta rebutja les explicacions de l'Alfred, però una visita sorpresa li retorna la il·lusió pel Nadal. En Miquel tem que l'Empar se li declari, sense imaginar fins on ella està disposada a dissimular.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261224210000 +0100" channel="tvi.cat" stop="20261224220535 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261224165258 +0100" channel="tvi.cat" stop="20261224173041 +0100">
-    <title>La Riera</title>
-    <sub-title>En Joan amenaça d'esbombar el secret de l'Oriol</sub-title>
-    <desc>En Joan exigeix al seu cunyat que expliqui la veritat a la Mireia. L'Oriol necessita ajuda, i la busca a casa del sogre. L'Anna porta notícies de l'Estel a en Claudi, notícies preocupants. En Mauri és al parc del poble, a punt d'actuar, però es posa en evidència davant de testimonis especials...</desc>
-    <category>TELENOVEL·LA</category>
+  <programme start="20261224220141 +0100" channel="tvi.cat" stop="20261224231734 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Cantant pels terrats</sub-title>
+    <desc>CANTANDO EN LAS AZOTEASProductora: Inicia FilmsAmb la participació de l'ICAA, l'ICEC, TV3 i la col·laboració de l'Institut Ramon LlullDirecció: Enric RibesGuió: Xenia PuiggrósDirecció fotografia: Anna Franquesa SolanoIntèrprets: Eduardo Rondón (Gilda Love) i Chloe Romero (Chloe)SinopsiGilda Love / Eduardo (95) és l'últim transformista del barri xinès de Barcelona que sobreviu amb una petita pensió mentre continua actuant als escenaris.Les seves prioritats es veuran alterades amb l'arribada de la Chloe (2) i de la seva mare, la Hanna (25) amb les quals tindrà l'oportunitat de formar la família que mai ha tingut.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261224160000 +0100" channel="324.cat" stop="20261224170000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261224210000 +0100" channel="324.cat" stop="20261224230000 +0100">
+    <title>Missatge del rei</title>
+    <sub-title>Missatge de Nadal del rei Felip VI</sub-title>
+    <desc>Des del palau de La Zarzuela, a Madrid, missatge institucional del rei d'Espanya, Felip VI, amb motiu de les festes de Nadal del 2026.</desc>
+    <category>MISSATGES INSTITUCIONALS</category>
   </programme>
-  <programme start="20261224170000 +0100" channel="324.cat" stop="20261224183000 +0100">
+  <programme start="20261224230000 +0100" channel="324.cat" stop="20261225003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -43,46 +43,43 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261224162755 +0100" channel="esport3.cat" stop="20261224171941 +0100">
-    <title>Viure amb els volcans</title>
-    <sub-title>Terres de descobriments</sub-title>
-    <desc>En molts aspectes, la història de la humanitat està lligada a la història dels volcans. Estudiant els volcans, els científics no només en revelen els misteris, sinó que revolucionen la nostra visió del món. Els investigadors treballen incansablement perquè les societats humanes puguin, de descobriment en descobriment, aprofitar al màxim aquestes muntanyes vives. En la nostra eterna recerca de coneixement i de progrés, els volcans són els nostres millors aliats i el terreny d'una infinitat de descobriments.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261224214654 +0100" channel="esport3.cat" stop="20261224224224 +0100">
+    <title>Més enllà de les muntanyes</title>
+    <desc>Més enllà de les muntanyes és un documental coproduït per TV3 i el Centre Excursionista de Catalunya per commemorar els 150 anys de la fundació d'una de les entitats excursionistes més antigues del món. Al llarg de 55 minuts, el documental ens convida a fer un viatge per la història d'una institució que ha anat molt més enllà de l'excursionisme i l'alpinisme. Durant aquest segle i mig, el Centre Excursionista de Catalunya ha estat testimoni i protagonista de grans fites esportives, científiques i culturals, contribuint decisivament al coneixement del territori. Però la seva petjada va molt més enllà dels cims conquerits i dels camins recorreguts. El Centre ha estat també un espai de trobada, de pensament i de divulgació cultural, estretament vinculat a la història contemporània de Catalunya i a la voluntat de preservar-ne la llengua, la identitat i el patrimoni. Més enllà de les muntanyes és, en definitiva, un recorregut per 150 anys d'esport, coneixement i compromís amb el país. El documental ha estat dirigit pel periodista de TV3 Antoni Real, i realitzat per Àlex Gonzalo amb col·laboració d'Abacusidea.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
-  <programme start="20261224171941 +0100" channel="esport3.cat" stop="20261224174758 +0100">
-    <title>Els hotels més remots del món</title>
-    <sub-title>Budir - Islàndia</sub-title>
-    <desc>Situat enmig d'un camp de lava a la part oest més remota d'Islàndia, l'hotel Budir existeix des dels anys 40. Propietat d'un empresari local, dur al damunt la història d'aquestes terres desolades, i el personal, que no ha canviat des de fa anys, prové del mateix poble de la península. Atrau clients habituals que utilitzen l'hotel com un lloc de retir davant de l'oceà Atlàntic. Es creu que Jules Vernes va localitzar l'escenari d'un dels seus llibres, 'Viatge al centre de la terra', just al costat de la icònica església negra que hi ha al davant de l'hotel.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261224224224 +0100" channel="esport3.cat" stop="20261224234848 +0100">
+    <title>I l'Àliga vola: Sergi Mingote, K2</title>
+    <sub-title>L'Àliga vola</sub-title>
+    <desc>'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261224160631 +0100" channel="sx3.cat" stop="20261224164105 +0100">
-    <title>Tik Tak Factory</title>
-    <sub-title>Decoració de Nadal per a casa</sub-title>
-    <desc>Al taller de Tik Tak Factory arriba una competició d'allò més especial: una trobada de campions! En Luke, el Joan i l'Arlet, guanyadors de les tres temporades del concurs, tornen a la factoria per demostrar el seu talent fent manualitats de Nadal. El nivell serà altíssim! En aquesta ocasió tindran el repte de crear la millor decoració de Nadal per a casa. Hauran d'estar atents, també, al Follet Entremaliat, que un capítol més en farà de les seves i els deixarà literalment glaçats amb un dels seus regals.</desc>
-    <category>ALTRES</category>
-  </programme>
-  <programme start="20261224164105 +0100" channel="sx3.cat" stop="20261224165100 +0100">
-    <title>El Mic i els seus amics</title>
-    <sub-title>Els pastors reposen al camí de Nadal</sub-title>
-    <desc>'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
+  <programme start="20261224214102 +0100" channel="sx3.cat" stop="20261224220009 +0100">
+    <title>One piece</title>
+    <sub-title>Mentre respirem no ens rendirem! Aturem la Gàbia de la mort!</sub-title>
+    <desc>En Ruffy continua recuperant-se per poder a utilitzar el haki, mentre la Gàbia es fa cada cop més i més petita. Ara tant els pirates, com també l'Armada i els habitants de Dressrosa faran tot el possible per detenir que continuï destrossant-ho tot.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
+  </programme>
+  <programme start="20261224220009 +0100" channel="sx3.cat" stop="20261224234259 +0100">
+    <title>El detectiu Conan: El perseguidor negre</title>
+    <desc>EL DETECTIU CONAN: EL PERSEGUIDOR NEGRE 'Meitantei Conan: Shikkoku no Chaser'Direcció: Yasuichiro YamamotoGuió: Kazunari KouchiProducció: NTVAny: 2009Durada: 107País: JapóMúsica: Katsuo OnoFotografia: AnimacióUn nombrós grup de policies es reuneix a Tòquio per tractar d'esbrinar qui hi ha darrere d'una onada de crims. El Detectiu Conan també és cridat a la reunió i descobreix que un membre de l'organització criminal d'Els Homes de Negre vol robar un disc de memòria amb informació sobre el cas.</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261224162828 +0100" channel="c33.cat" stop="20261224165436 +0100">
-    <title>Volcans i homes</title>
-    <sub-title>L'illa de Pantel·leria. La perla negra del Mediterrani</sub-title>
-    <desc>A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261224210206 +0100" channel="c33.cat" stop="20261224221529 +0100">
+    <title>Teatre</title>
+    <sub-title>Slastic</sub-title>
+    <desc>Slastic, es el nom d'una marca d'articles esportius imaginària que posa títol al tercer espectacle de Tricicle i que els serveix d'excusa perfecta per presentar el tema de l'esport sense caure en la reiteració de la competitivitat i la violència.El tema esportiu es presta amb facilitat a presentar-lo en forma d'esquetx o gag fugaç i al mateix temps a una relació de complicitat amb el públic al qual es dirigeix obertament l'obra, que pren la forma de publireportatge d'una hora i mitja. No es pot parlar d'històries, sinó de situacions que, més que resoldre's, se superen sobre la marxa.Slastic no és un argument o un guió farcit de gags, és un espectacle de tres actors que s'han de donar al 100% perquè les actuacions resultin increïblement lògiques, tres actors que busquen arrencar la rialla del somriure permanent del públic.Amb aquesta obra es destinen, per tant, tots els mitjans a aquesta única finalitat: fer riure la gent</desc>
   </programme>
-  <programme start="20261224165436 +0100" channel="c33.cat" stop="20261224172550 +0100">
-    <title>Quèquicom</title>
-    <sub-title>Arquitectura sostenible</sub-title>
-    <desc>'Arquitectura sostenible: cases km zero'Cada cop hi ha més constructors que utilitzen materials amb poca petjada de carboni, és a dir: que necessiten poca energia en la fabricació i el transport. Es tracta de cases de quilòmetre zero. I és que el sector de la construcció genera el 36% de les emissions de diòxid de carboni de la Unió Europea. També és el que consumeix més energia i el que genera més residus. La reportera Georgina Pujol busca maneres de construir sostenibles. S'arremanga per fer cases de fusta, palla i fang. Reviu el conte dels tres porquets, però aquesta vegada a l'inrevés. I al plató, el director i presentador del programa, Jaume Vilalta, ens demostra que per molt progressistes que siguem, val més fer-se una casa conservadora: amb molta inèrcia tèrmica. </desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261224221529 +0100" channel="c33.cat" stop="20261224230533 +0100">
+    <title>La Renaixença</title>
+    <sub-title>El paper de regal</sub-title>
+    <desc>En un dia com el dia d'avui no hi ha lloc per als experiments. Som a les portes de Nadal, i això significa… que és època de regalar. O més ben dit, l'època d'embolicar! Parlem del paper de regal, vaja. De convidat tenim a l'Albert Esteve, un demògraf, gent intel·ligent d'aquella que sents parlar i et preguntes com poden arribar a saber tantes coses. I el gos el passegem pel dia en què un científic es va fregir l'estómac per un bon motiu: trobar una cura per les úlceres.</desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
