@@ -3,38 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261225070000 +0100" channel="tv3uhd.cat" stop="20261225100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261225153629 +0100" channel="tv3uhd.cat" stop="20261225171955 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>El gran showman</sub-title>
+    <desc>EL GRAN SHOWMAN 'The Greatest Showman'Direcció: Michael GraceyGuió: Jenny Bicks, Bill CondonProducció: Chernin Entertainment, 20th Century Fox, TSG EntertainmentAny: 2017Durada: 105País: Estats UnitsMúsica: John Debney, Joseph Trapanese, Benj Pasek, Justin PaulFotografia: Seamus McGarveyIntèrprets: Hugh Jackman, Zac Efron, Michelle Williams, Rebecca Ferguson, Zendaya, Diahann Carroll, Fredric Lehne, Keala Settle, Yahya Abdul-Mateen II, Isaac Eshete, Katrina E. Perkins, Shawn Contois, Ethan Coskay, Jamie Jackson, Loren AllredBiografia musical de l'empresari del món de l'espectacle Phineas Taylor Barnum (Connecticut, 1810-1891). D'origen humil però carregat d'ambició i d'imaginació, Phineas es casa amb Charity Hallett, filla de l'alta burgesia de Nova York. Aconsegueix obrir un museu de cera, però aviat el converteix en un circ amb animals i persones vivents, com més estrafolàries millor, que es guanya el menyspreu de la societat benpensant. Assedegat de bona reputació, s'ho juga tot en la promoció de la sueca Jenny Lind, famosa cantant d'òpera, però deixa massa de banda la muller i les filles.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261225100000 +0100" channel="tv3uhd.cat" stop="20261225120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261225171955 +0100" channel="tv3uhd.cat" stop="20261225191635 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>- Cyrano</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261225070000 +0100" channel="tvi.cat" stop="20261225100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261225153208 +0100" channel="tvi.cat" stop="20261225160813 +0100">
+    <title>La Riera</title>
+    <sub-title>La Lídia d'ensorra més i més</sub-title>
+    <desc>Una Lídia enfonsada per la culpa no sap on trobar suports perquè tothom li gira l'esquena. En Joan es disposa a parlar amb la Mireia, però la veu feliç i dubta. Mentrestant, l'Oriol continua necessitant ajuda i canvia de tàctica. En Lluís continua amb la seva tàctica. I funciona. Ha de ser en Pol el que faci obrir els ulls a l'Ernest.</desc>
+    <category>TELENOVEL·LA</category>
   </programme>
-  <programme start="20261225100000 +0100" channel="tvi.cat" stop="20261225120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261225160813 +0100" channel="tvi.cat" stop="20261225164524 +0100">
+    <title>La Riera</title>
+    <sub-title>Corre el rumor que hi ha un pederasta a Sant Climent</sub-title>
+    <desc>Els Flaquer expliquen a la Mercè que es diu que hi ha un pederasta al poble. No triguen a descobrir de qui es tracta. La presència d'en Ricard a casa crea problemes entre la Maribel i en Carlos, ara. En Lluís proposa a la Marina el pla definitiu. Descobrim que, efectivament, algú està disposat a fer la guerra a en Joan per defensar l'Oriol.</desc>
+    <category>TELENOVEL·LA</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261225070000 +0100" channel="324.cat" stop="20261225100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261225143000 +0100" channel="324.cat" stop="20261225163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261225100000 +0100" channel="324.cat" stop="20261225120000 +0100">
+  <programme start="20261225163000 +0100" channel="324.cat" stop="20261225170000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,46 +44,43 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261225060104 +0100" channel="esport3.cat" stop="20261225090128 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261225152727 +0100" channel="esport3.cat" stop="20261225161959 +0100">
+    <title>El Bulli, l'últim vals</title>
+    <desc>El 30 de juliol de 2011, el Bulli -guanyador durant cinc edicions del guardó a millor restaurant del món- va tancar les seves portes per convertir-se, el 2014, en Fundació. El seu xef, Ferran Adrià, va servir un últim i espectacular sopar, acompanyat dels qui avui són els millors xefs del món i que en els darrers anys han passat a elBulli; René Redzepi (Noma), Joan Roca (El Celler de Can Roca), Andoni Luis Aduriz (Mugaritz), Grand Achat (Alinea), Massimo Bottura (Osteria Francescana) i José Andrés (Think Food Group).</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261225090128 +0100" channel="esport3.cat" stop="20261225095616 +0100">
-    <title>Toni Bou</title>
-    <sub-title> Els 40 de Toni Bou</sub-title>
-    <desc>Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
+  <programme start="20261225161959 +0100" channel="esport3.cat" stop="20261225173202 +0100">
+    <title>Constructing Albert</title>
+    <desc>'Constructing Albert' s'ha enregistrat durant els darrers quatre anys en els quals Albert Adrià ha construït elBarri, un innovador circuit gastronòmic a Barcelona format per sis restaurants que ja acumula diverses estrelles Michelin. El documental culmina amb l'obertura el mes de gener de l'Enigma, el seu projecte personal d'alta cuina.</desc>
     <category>DOCUMENTAL</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261225082113 +0100" channel="sx3.cat" stop="20261225083401 +0100">
-    <title>Titó</title>
-    <sub-title>Excursió amb el torró d'Agramunt</sub-title>
-    <desc>Ja tenim el Nadal aquí! Segurament algun d'aquests dies hi haurà torrons de postres: torró de xocolata, torró de crema, torró d'ametlla...voleu saber com es fa el torró d'Agramunt? A l'excursió d'avui ho descobrirem!</desc>
-    <category>ALTRES</category>
+  <programme start="20261225160111 +0100" channel="sx3.cat" stop="20261225162238 +0100">
+    <title>Masha i l'os: La llegenda dels dotze mesos</title>
+    <desc>MASHA I L'OS: LA LLEGENDA DELS DOTZE MESOS 'Masha i Medved v kino: 12 mesyatsev'Direcció: Vasiko BedoshviliGuió: Mariya BolshakovaProducció: Animaccord Animation StudioAny: 2022Durada: 22País: RússiaMúsica: Alexey Smirnov, Eugene TurutaFotografia: AnimacióArriba Nadal. La Masha, contentíssima, agafa el trineu i recorre el bosc recordant a tothom que avui han quedat per celebrar les festes a casa l'os. Els animals del bosc preparen els regals. L'os s'ha adormit i quan es desperta ha de preparar la festa a correcuita. Mentrestant, Desembre i Gener arriben a una clariana del bosc per preparar, com cada any, el lloc on hauran de carregar d'energia la vara màgica que manté l'ordre del món. Però llavors, Gener i la Masha es troben de casualitat i amb la vara màgica, capgiren els plans de tothom.</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261225083401 +0100" channel="sx3.cat" stop="20261225084341 +0100">
-    <title>A jugar! Amb en Titó i els Fa la la</title>
-    <sub-title>A jugar per Nadal</sub-title>
-    <desc>És Nadal! En Titó i els Fa La La ho tenen tot a punt per cantar nadales al parc. Però la màgia del Ruquicorn ha fet caure tanta neu que el públic no hi pot arribar. Aconseguiran salvar la funció nadalenca?</desc>
-    <category>ALTRES</category>
+  <programme start="20261225162238 +0100" channel="sx3.cat" stop="20261225163256 +0100">
+    <title>El Mic i els seus amics</title>
+    <sub-title>El carreter va pel camí de Nadal</sub-title>
+    <desc>'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261225080602 +0100" channel="c33.cat" stop="20261225090212 +0100">
-    <title>Katalonski</title>
-    <sub-title>Un katalonski a la família</sub-title>
-    <desc>Al darrer capítol veurem katalonskis que venen a Catalunya per conviure uns dies en famílies i entorns catalans. Es va fer una crida i desenes de persones hi van respondre per acollir.Adrián Maximiliano Liwaj és un argentí d'origen polonès que va aprendre català per poder entendre el programa 'Polònia' de TV3. El va conèixer el Halldor en la primera temporada a Buenos Aires. Mai no ha sortit del seu país ni ha agafat un avió; per tant, és la primera vegada que vindrà a Catalunya. Conviu amb la família Saumell Serra de Rodonyà. Visitarà la comarca, veurà com funciona una vinya, ajudarà el fill petit, en Jordà, que treballa de projeccionista al cinema de Valls, i la filla gran, la Janina, el porta a l'assaig de la Colla Vella, on forma part d'un castell. Al final s'acomiada dels seus amfitrions amb un típic 'asado' argentí.Svetlana Rúdnik és una noia de Moscou que van conèixer cantant i ballant en un local on fan flamenc . Ara vindrà a Sant Andreu de Llavaneres per conviure amb en Santiago, escriptor, i l'Ariadna, metgessa, i vuit gossos huskies. Passegen, mengen i li ensenyen a fer meditació zazen. I aprèn també el que és el silenci català.A Chloe Phillips la va trobar el Halldor per casualitat la temporada anterior a la universitat de Georgetown, a Washington. Estava enamorada de Catalunya per un intercanvi que havia fet mentre feia batxillerat. Arran de sortir a 'Katalonski' i de l'èxit que va tenir a les xarxes, va decidir venir a viure a Barcelona i provar sort amb la música. Ara ha actuat a les festes de la Mercè i ensenyarà on viu i com és la seva vida. Ella i el Halldor acabaran cantant a la plaça del Sol la cançó 'Boig per tu', amb què el va encisar la primera vegada.</desc>
-    <category>Docu-Entreteniment</category>
+  <programme start="20261225155420 +0100" channel="c33.cat" stop="20261225162242 +0100">
+    <title>Plats bruts</title>
+    <sub-title>Tinc un dia normal</sub-title>
+    <desc>El Lopes i el David es troben que les famílies respectives tenen plans per celebrar el Nadal que no els inclouen a ells. Decideixen que passaran de les festes i que faran que el Nadal sigui un dia normal. Per la seva part, el Ramon i la Mercedes juguen al mateix número de loteria. L'Emma té una feina de missatgeria per repartir regals de Nadal, però, com que es posa malalta, demana a la Carbonell que la substitueixi.Actors convidats: Pau Miró i Glòria Casas</desc>
+    <category>SITCOM (COMÈDIA DE SITUACIÓ)</category>
   </programme>
-  <programme start="20261225090212 +0100" channel="c33.cat" stop="20261225095026 +0100">
-    <title>This Is Art</title>
-    <sub-title>Desamor</sub-title>
-    <desc>En el capítol de 'This is art' dedicat al desamor, explicarem la història de diversos cors trencats d'artistes i sabrem si l'art els va servir, o no, de consol. Començarem pels casos més greus, com el de l'escriptora i mecenes Antonieta Rivas, que es va disparar al cor a la catedral de Notre-Dame per culpa d'un desamor. El mateix final tràgic que va tenir Werther, el personatge de Goethe, que també es va llevar la vida. Ramon Gener conversarà sobre Werther amb el músic Gino Paoli.Continuarem amb les dones que Pablo Picasso va estimar al llarg de la seva vida. L'altra cara de la moneda va ser Ludwig van Beethoven. L'artista no va aconseguir tenir una relació de parella, tot i que es va enamorar moltes vegadesI Elizabeth Siddal, pintora i musa dels prerafaelites, casada amb el pintor i poeta Dante Gabriel Rossetti, la seva relació es va anar marcint fins a la mort d'ella, per sobredosi. Rossetti va enterrar tots els seus poemes amb el cos de la seva estimada. Decisió de la qual després es va penedir. I va arribar a exhumar el cos de l'Elizabeth per recuperar els poemes. Un dels pares del dadaisme, Man Ray, i la fotògrafa Lee Miller van protagonitzar la història amorosa més fogosa del París dels anys vint. Una altra relació que no va acabar bé va ser la del pintor Francisco Goya amb una de les espanyoles més influents de l'època, la duquessa d'Alba. Els que sí que van donar un bon final a la seva relació van ser els personatges de l'òpera 'La bohème', de Giacomo Puccini. Per acabar, parlarem amb Marina Abramovi? i Ulay, que van tancar 12 anys de relació amb un recorregut, a peu, per la Muralla xinesa. Cadascun va començar per un extrem i es van trobar al mig, després de caminar tres mesos, per fer-se l'última abraçada. </desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261225162242 +0100" channel="c33.cat" stop="20261225165504 +0100">
+    <title>Plats bruts</title>
+    <sub-title>Tinc ritme</sub-title>
+    <desc>'Plats bruts' gira al voltant de la vida de dos personatges amb estils de vida totalment diferents, però amb un denominador comú, el pis on viuen. En Lopes és un locutor de ràdio, té 34 anys, és apàtic, pessimista, hipocondríac i fill de pare solter. El seu company, en David, pertany a l'alta burgesia barcelonina, estudia per a actor a l'Institut del Teatre i sembla el cul d'en Jaumet.Al voltant d'ells hi ha tota una sèrie de personatges del seu entorn laboral o personal, com l'Emma, la veïna 'hippy' que viu en una caseta de fusta al celobert, la Carbonell, l'assistenta d'en David, dedicada a cuidar-lo, tot i que ell s'ha independitzat de la família; en Ramon, un tècnic de so poc assenyat; la Mercedes, directora malcarada de la ràdio on treballa en Lopes i, finalment, en Pol, un homosexual que treballa de cambrer i que estudia teatre amb en David.Intèrprets (primera temporada): Joel Joan (David Güell), Jordi Sánchez (Josep Lopes), Mònica Glaenzel (Emma), Anna M. Barbany (La Carbonell), Montse Pérez (Mercedes), Pau Durà (Pol), Lluís X. Villanueva (Ramon) Fitxa tècnicaDirecció: Oriol Grau, Lluís ManyosesProducció TV3: Montse PoloProducció El Terrat: Xen SubiratsCoordinació guions: Joel Joan i Jordi SánchezGuionistes: Jordi Sánchez, Joel Joan, Sergi Pompermayer, Albert Plans, Mercè Sàrrias, Núria FurióIl.luminació: Martí CabraDisseny d'espai: Ester RicartAmbientació: Santi TraïdMúsica original: Quimi Portet'Plats bruts' és una producció de Televisió de Catalunya i El Terrat.</desc>
+    <category>SITCOM (COMÈDIA DE SITUACIÓ)</category>
   </programme>
 </tv>
