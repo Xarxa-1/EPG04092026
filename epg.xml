@@ -3,13 +3,12 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261225012747 +0100" channel="tv3uhd.cat" stop="20261225021912 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 5</sub-title>
-    <desc>Esprai manual, estisores, ulleres de sol i corretja de gos. Podria tractar-se del kit d'un sadomasoquista, però no, són els objectes d'aquesta setmana. Com podeu veure, amb una mica de gràcia es pot fer humor de qualsevol cosa. Els il·lustres catalans que passen pel nostre escó són l'actriu Rosa Boladeras, el campanòleg Xavier Pallàs, en Titot, el cantant de Brams i la Roser Gol, llevadora i doctora en ciències de la salut. De veritat, fa lleig que ho diguem nosaltres, però ens han quedat uns programes fantàstics.</desc>
-    <category>ALTRES</category>
+  <programme start="20261225070000 +0100" channel="tv3uhd.cat" stop="20261225100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261225021912 +0100" channel="tv3uhd.cat" stop="20261225040000 +0100">
+  <programme start="20261225100000 +0100" channel="tv3uhd.cat" stop="20261225120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -17,13 +16,12 @@
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261225012747 +0100" channel="tvi.cat" stop="20261225021912 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 5</sub-title>
-    <desc>Esprai manual, estisores, ulleres de sol i corretja de gos. Podria tractar-se del kit d'un sadomasoquista, però no, són els objectes d'aquesta setmana. Com podeu veure, amb una mica de gràcia es pot fer humor de qualsevol cosa. Els il·lustres catalans que passen pel nostre escó són l'actriu Rosa Boladeras, el campanòleg Xavier Pallàs, en Titot, el cantant de Brams i la Roser Gol, llevadora i doctora en ciències de la salut. De veritat, fa lleig que ho diguem nosaltres, però ens han quedat uns programes fantàstics.</desc>
-    <category>ALTRES</category>
+  <programme start="20261225070000 +0100" channel="tvi.cat" stop="20261225100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261225021912 +0100" channel="tvi.cat" stop="20261225040000 +0100">
+  <programme start="20261225100000 +0100" channel="tvi.cat" stop="20261225120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -31,12 +29,12 @@
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261225010000 +0100" channel="324.cat" stop="20261225060000 +0100">
+  <programme start="20261225070000 +0100" channel="324.cat" stop="20261225100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261225060000 +0100" channel="324.cat" stop="20261225070000 +0100">
+  <programme start="20261225100000 +0100" channel="324.cat" stop="20261225120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +42,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261225010554 +0100" channel="esport3.cat" stop="20261225020030 +0100">
-    <title>Canviant les regles del joc</title>
-    <desc>La història del bàsquet femení a Vic: quan el bàsquet va canviar les seves vides i elles van canviar les regles del joc.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
-  </programme>
-  <programme start="20261225020030 +0100" channel="esport3.cat" stop="20261225040741 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Roma-Kids&amp;Us Manresa / Eurocup / J11</sub-title>
-    <desc>Els partits del Bàsquet Manresa a Europa.</desc>
+  <programme start="20261225060104 +0100" channel="esport3.cat" stop="20261225090128 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
+  <programme start="20261225090128 +0100" channel="esport3.cat" stop="20261225095616 +0100">
+    <title>Toni Bou</title>
+    <sub-title> Els 40 de Toni Bou</sub-title>
+    <desc>Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261225014728 +0100" channel="sx3.cat" stop="20261225020726 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>La primera retrobada!</sub-title>
-    <desc>La Chloe se'n va a Ciutat Calaigua per trobar-se amb l'Ash i el Goh i veure com un Sylveon competeix en un concurs Pokémon. Un cop allà coneix l'Ariana, l'ídol de concursos, que l'anima a presentar-s'hi. Després coneix la Serena, l'entrenadora del Sylveon i antiga companya de viatges de l'Ash, i totes dues se'n van a l'auditori Pokémon. Mentrestant, l'Ash i el Goh van amb retard perquè el líder de gimnàs Pluvi insisteix a fer un combat contra l'Ash. La Chloe, la Serena i l'Ariana fan unes actuacions impressionants amb els seus Pokémon, i quan la Serena s'acomiada de la Chloe, finalment arriben l'Ash i el Goh. Tot i que la trobada és breu, l'Ash i la Serena prometen que continuaran animant-se l'un a l'altre per perseguir els seus objectius.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261225082113 +0100" channel="sx3.cat" stop="20261225083401 +0100">
+    <title>Titó</title>
+    <sub-title>Excursió amb el torró d'Agramunt</sub-title>
+    <desc>Ja tenim el Nadal aquí! Segurament algun d'aquests dies hi haurà torrons de postres: torró de xocolata, torró de crema, torró d'ametlla...voleu saber com es fa el torró d'Agramunt? A l'excursió d'avui ho descobrirem!</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261225020726 +0100" channel="sx3.cat" stop="20261225023034 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>L'últim dia (1a part): Configuració</sub-title>
-    <desc>El Monarca acaba de col·locar les últimes peces del seu pla maquiavèl·lic al seu escaquer del mal. No té res a perdre, perquè avui és el seu últim dia. El seu pla és més ambiciós que mai. Global, implacable, radical. Si no aconsegueix els prodigis de Ladybug i el Gat Noir, el món viurà sumit en el caos per sempre. La Marinette i l'Adrien ja han caigut víctimes d'aquest pla. Estan condemnats Ladybug i el Gat Noir? Aconseguirà el Monarca la victòria final?</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261225083401 +0100" channel="sx3.cat" stop="20261225084341 +0100">
+    <title>A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title>A jugar per Nadal</sub-title>
+    <desc>És Nadal! En Titó i els Fa La La ho tenen tot a punt per cantar nadales al parc. Però la màgia del Ruquicorn ha fet caure tanta neu que el públic no hi pot arribar. Aconseguiran salvar la funció nadalenca?</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261225011939 +0100" channel="c33.cat" stop="20261225020834 +0100">
-    <title>Montserrat Mil·lenari</title>
-    <sub-title>Ora. El naixement del santuari</sub-title>
-    <desc>Sinopsi global</desc>
-    <category>ALTRES</category>
+  <programme start="20261225080602 +0100" channel="c33.cat" stop="20261225090212 +0100">
+    <title>Katalonski</title>
+    <sub-title>Un katalonski a la família</sub-title>
+    <desc>Al darrer capítol veurem katalonskis que venen a Catalunya per conviure uns dies en famílies i entorns catalans. Es va fer una crida i desenes de persones hi van respondre per acollir.Adrián Maximiliano Liwaj és un argentí d'origen polonès que va aprendre català per poder entendre el programa 'Polònia' de TV3. El va conèixer el Halldor en la primera temporada a Buenos Aires. Mai no ha sortit del seu país ni ha agafat un avió; per tant, és la primera vegada que vindrà a Catalunya. Conviu amb la família Saumell Serra de Rodonyà. Visitarà la comarca, veurà com funciona una vinya, ajudarà el fill petit, en Jordà, que treballa de projeccionista al cinema de Valls, i la filla gran, la Janina, el porta a l'assaig de la Colla Vella, on forma part d'un castell. Al final s'acomiada dels seus amfitrions amb un típic 'asado' argentí.Svetlana Rúdnik és una noia de Moscou que van conèixer cantant i ballant en un local on fan flamenc . Ara vindrà a Sant Andreu de Llavaneres per conviure amb en Santiago, escriptor, i l'Ariadna, metgessa, i vuit gossos huskies. Passegen, mengen i li ensenyen a fer meditació zazen. I aprèn també el que és el silenci català.A Chloe Phillips la va trobar el Halldor per casualitat la temporada anterior a la universitat de Georgetown, a Washington. Estava enamorada de Catalunya per un intercanvi que havia fet mentre feia batxillerat. Arran de sortir a 'Katalonski' i de l'èxit que va tenir a les xarxes, va decidir venir a viure a Barcelona i provar sort amb la música. Ara ha actuat a les festes de la Mercè i ensenyarà on viu i com és la seva vida. Ella i el Halldor acabaran cantant a la plaça del Sol la cançó 'Boig per tu', amb què el va encisar la primera vegada.</desc>
+    <category>Docu-Entreteniment</category>
   </programme>
-  <programme start="20261225020834 +0100" channel="c33.cat" stop="20261225025603 +0100">
-    <title>Montserrat Mil·lenari</title>
-    <sub-title>Lege. El creixement de la comunitat</sub-title>
-    <desc>El segon capítol ens situa al segle XV, en un context feudal en què Montserrat s'ha expandit de manera notable, convertint-se en un monestir amb gran poder i influència, fins a aconseguir la seva independència com a abadia. Es tracta d'una etapa en què també es consolida el vessant cultural de Montserrat, amb la creació de l'Escolania i del seu propi segell editorial, iniciatives que perduren fins als nostres dies. A les portes del descobriment del Nou Món, destaca la figura de l'abat Cisneros. Cisneros, un personatge de vital importància, és considerat el segon gran pare fundador del monestir i va marcar l'inici d'una nova època per a l'abadia, gràcies a les seves aportacions pioneres i a la reforma íntegra de la comunitat.</desc>
-    <category>ALTRES</category>
+  <programme start="20261225090212 +0100" channel="c33.cat" stop="20261225095026 +0100">
+    <title>This Is Art</title>
+    <sub-title>Desamor</sub-title>
+    <desc>En el capítol de 'This is art' dedicat al desamor, explicarem la història de diversos cors trencats d'artistes i sabrem si l'art els va servir, o no, de consol. Començarem pels casos més greus, com el de l'escriptora i mecenes Antonieta Rivas, que es va disparar al cor a la catedral de Notre-Dame per culpa d'un desamor. El mateix final tràgic que va tenir Werther, el personatge de Goethe, que també es va llevar la vida. Ramon Gener conversarà sobre Werther amb el músic Gino Paoli.Continuarem amb les dones que Pablo Picasso va estimar al llarg de la seva vida. L'altra cara de la moneda va ser Ludwig van Beethoven. L'artista no va aconseguir tenir una relació de parella, tot i que es va enamorar moltes vegadesI Elizabeth Siddal, pintora i musa dels prerafaelites, casada amb el pintor i poeta Dante Gabriel Rossetti, la seva relació es va anar marcint fins a la mort d'ella, per sobredosi. Rossetti va enterrar tots els seus poemes amb el cos de la seva estimada. Decisió de la qual després es va penedir. I va arribar a exhumar el cos de l'Elizabeth per recuperar els poemes. Un dels pares del dadaisme, Man Ray, i la fotògrafa Lee Miller van protagonitzar la història amorosa més fogosa del París dels anys vint. Una altra relació que no va acabar bé va ser la del pintor Francisco Goya amb una de les espanyoles més influents de l'època, la duquessa d'Alba. Els que sí que van donar un bon final a la seva relació van ser els personatges de l'òpera 'La bohème', de Giacomo Puccini. Per acabar, parlarem amb Marina Abramovi? i Ulay, que van tancar 12 anys de relació amb un recorregut, a peu, per la Muralla xinesa. Cadascun va començar per un extrem i es van trobar al mig, després de caminar tres mesos, per fer-se l'última abraçada. </desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
