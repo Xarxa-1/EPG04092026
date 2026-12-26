@@ -3,38 +3,37 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226070000 +0100" channel="tv3uhd.cat" stop="20261226100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261226143000 +0100" channel="tv3uhd.cat" stop="20261226153625 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226100000 +0100" channel="tv3uhd.cat" stop="20261226104639 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261226153625 +0100" channel="tv3uhd.cat" stop="20261226171032 +0100">
+    <title>Teatre</title>
+    <sub-title>Un sogre de lloguer</sub-title>
+    <desc>En Marçal fa molts anys que no veu el seu pare, un hippy que viu en una autocaravana al desert d'Austràlia, així que quan es veu obligat a organitzar un sopar per presentar-lo a la seva promesa i a la seva sogra, que són de classe alta, decideix contractar un actor que es faci passar pel seu pare. La història s'embolica quan l'actor que ha de venir es posa malalt i l'agència acaba enviant un substitut d'última hora, en Ramon, un actor de doblatge amb poca feina, que s'implicarà tant en el seu paper que ho anirà embolicant tot. Un seguit de malentesos, mentides i mitges veritats provocaran embolics i situacions hilarants, i veurem com en Ramon acabarà capgirant el sopar i la vida de tots els convidats.</desc>
+    <category>TEATRE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261226070000 +0100" channel="tvi.cat" stop="20261226100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261226143000 +0100" channel="tvi.cat" stop="20261226153625 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226100000 +0100" channel="tvi.cat" stop="20261226104639 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261226153625 +0100" channel="tvi.cat" stop="20261226171032 +0100">
+    <title>Teatre</title>
+    <sub-title>Un sogre de lloguer</sub-title>
+    <desc>En Marçal fa molts anys que no veu el seu pare, un hippy que viu en una autocaravana al desert d'Austràlia, així que quan es veu obligat a organitzar un sopar per presentar-lo a la seva promesa i a la seva sogra, que són de classe alta, decideix contractar un actor que es faci passar pel seu pare. La història s'embolica quan l'actor que ha de venir es posa malalt i l'agència acaba enviant un substitut d'última hora, en Ramon, un actor de doblatge amb poca feina, que s'implicarà tant en el seu paper que ho anirà embolicant tot. Un seguit de malentesos, mentides i mitges veritats provocaran embolics i situacions hilarants, i veurem com en Ramon acabarà capgirant el sopar i la vida de tots els convidats.</desc>
+    <category>TEATRE</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261226070000 +0100" channel="324.cat" stop="20261226100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261226143000 +0100" channel="324.cat" stop="20261226163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226100000 +0100" channel="324.cat" stop="20261226120000 +0100">
+  <programme start="20261226163000 +0100" channel="324.cat" stop="20261226183000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,46 +41,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261226071938 +0100" channel="esport3.cat" stop="20261226085212 +0100">
-    <title>El Fitxatge</title>
-    <sub-title>El fitxatge</sub-title>
-    <desc>Agost del 1973, Johan Cruyff -el millor futbolista del món- arriba a l'aeroport de Barcelona on una multitud d'aficionats el rep com un ídol. El Barça fa 14 anys que no guanya la Lliga. Darrera 'del fitxatge més car de la dècada' hi ha una història d'intriga política, investigacions internacionals, xantatges i un dur enfrontament entre clubs a porta tancada als afores d'Amsterdam.</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261226143614 +0100" channel="esport3.cat" stop="20261226150241 +0100">
+    <title>Espòiler</title>
+    <sub-title>El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
+    <desc>En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261226085212 +0100" channel="esport3.cat" stop="20261226094835 +0100">
-    <title>Tenis taula</title>
-    <sub-title>Trofeu Ciutat de Barcelona 2026</sub-title>
-    <desc>Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261226150241 +0100" channel="esport3.cat" stop="20261226160119 +0100">
+    <title>Núñez</title>
+    <sub-title>No és un dels nostres</sub-title>
+    <desc>La història de Núñez des de la seva arribada a Catalunya fill d'un duaner humil, la seva ascensió a la societat catalana com a constructor immobiliari, la seva victòria a les eleccions del Barça contra pronòstic i enmig d'una de les campanyes més fosques que es recorden i el seu primer gran títol com a president. Una final que va marcar un abans i un després a la història del club i en la personalitat del propi Núñez: la final de Basilea.</desc>
+    <category>Docu-Entreteniment</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226072023 +0100" channel="sx3.cat" stop="20261226073139 +0100">
-    <title>L'abella Maia</title>
-    <sub-title>Plaga de polls</sub-title>
-    <desc>La Maia, sense saber-ho, ha portat polls al rusc i ara té la missió de trobar un remei antipolls per a abelles. Segons en Flip, la natura és tan meravellosa que té solucions per a tot. I precisament avui la Maia ha conegut una abella fustera que viu tota sola al bosc i que està convençuda que els podrà donar un cop de mà. Ara només falta tornar-la a trobar!</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261226142330 +0100" channel="sx3.cat" stop="20261226145329 +0100">
+    <title>Manduka family</title>
+    <sub-title>Crema cremada</sub-title>
+    <desc>Els plats que prefereixen cuinar els mandúkers són els dolços, i com que de tant en tant no fan mal, avui la Paula proposarà cuinar-ne un dels més icònics de Catalunya: la crema cremada! Hi haurà molts reptes: fer que qualli, cremar bé el sucre, introduir algun ingredient poc ortodox... però al final, serà el jurat qui decideixi!</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261226073139 +0100" channel="sx3.cat" stop="20261226074300 +0100">
-    <title>L'abella Maia</title>
-    <sub-title>Llicència de vol</sub-title>
-    <desc>La inspecció anual del jutge Beeswax ha començat amb un accident provocat per la Maia i en Willi, i ara totes les abelles del rusc hauran de passar un examen per obtenir la llicència de vol. La Maia i en Willi l'han aprovat sense cap problema, però la senyoreta Kassandra, que és la que cuida totes les abelles, a partir d'ara haurà de fer la feina caminant! Qui l'hi ajudarà?!</desc>
+  <programme start="20261226145329 +0100" channel="sx3.cat" stop="20261226150524 +0100">
+    <title>Les Sisters</title>
+    <sub-title>Operació divorci</sub-title>
+    <desc>La Marine creu que els fills de pares separats reben més regals, així que decideix que els seus s'han de divorciar. Només el temps just per aconseguir un nino nou! El problema és que es porten massa bé, però ella s'esforçarà per dinamitar la relació. Per inspirar-se, farà servir de model la Wendy, que sempre s'està barallant i reconciliant amb el Maxence.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226071651 +0100" channel="c33.cat" stop="20261226074704 +0100">
-    <title>Quèquicom</title>
-    <sub-title>El calendari de la fi del món</sub-title>
-    <desc>És cert que el 21 de desembre del 2012, segons el calendari maia, arribarà la fi del món? Però, i si els càlculs estan equivocats i no som a l'any que creiem? Per què Nadal se celebra la nit més curta de l'any? I com és que no coincideix amb el dia 1 de gener? Per què el dilluns es diu 'dilluns', i la setmana té set dies?Aquestes i altres preguntes sobre el calendari es resolen en aquesta edició del 'Quèquicom'.La reportera del programa Georgina Pujol en treu l'entrellat amb Francesc Clarà, expert en rellotges solars; Jordi Aloy, responsable del Planetari Cosmocaixa; Anton Aubanell, director de Creamat, i mossèn Francesc Nicolau, matemàtic i teòleg. Tots els calendaris tenen en comú una cosa: intenten ajustar l'any observant els fenòmens naturals. Des de temps remots, l'home ha estat molt pendent del Sol i del temps perquè d'això en depèn l'agricultura. Era molt important saber quan era el temps de collir i de sembrar. Per exemple, els antics egipcis van començar a observar que les crescudes del riu Nil eren periòdiques. I com que d'això en depenia la seva vida perquè hi havia inundacions, van descobrir que l'any té 365 dies. I ho van fer gràcies a l'estel Sírius, el més brillant del cel, ja que apareix arran de l'horitzó abans de la sortida diària del Sol. I de manera força precisa. Cap d'AnyEl celebrem l'1 de gener perquè Segeda, un poblet celtibèric (a prop de l'actual Calataiud) volia ampliar el seu territori, i el senat romà no s'ho va prendre bé. Per aquest motiu els romans els van declarar la guerra, i els van enviar un exèrcit de 30.000 homes, sota el comandament del cònsol d'aquell any, però no aconseguien guanyar-la, tot i que dominaven els territoris dels voltants.En aquells temps, l'inici de cada any se celebrava el 21 de març, quan a Roma es nomenava el càrrec de cònsol, però van avançar dos mesos les dates d'aquest nomenament per poder sotmetre el poble celtibèric de Segeda i després poder anar a Hispània i guanyar l'altr</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261226142849 +0100" channel="c33.cat" stop="20261226143726 +0100">
+    <title>Gran!</title>
+    <sub-title>'Mar i cel'</sub-title>
+    <desc>'Mar i cel' és el musical de la companyia Dagoll Dagom que va revolucionar el teatre català amb la seva estrena el 1988. La història d'amor entre Saïd i Blanca, les cançons i l'espectacular escenografia amb un gran vaixell ha captivat a diverses generacions d'espectadors.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261226074704 +0100" channel="c33.cat" stop="20261226081255 +0100">
+  <programme start="20261226143726 +0100" channel="c33.cat" stop="20261226150703 +0100">
     <title>Quèquicom</title>
-    <sub-title>qqc i.... l'aigua</sub-title>
-    <desc>'Quèquicom i l'aigua' és un altre dels reportatges. En aquest cas es donen dades de quanta aigua dolça hi ha al món, s'explica com es pot saber si un riu està sa amb els insectes que pesquen a l'interior del riu; si consumeix més aigua la indústria, el sector agrícola o el consum domèstic; com es pot estalviar aigua a l'hora de regar; per què l'aigua del subsòl surt calenta; quins minerals porten dissoltes les diferents aigües que es poden comprar...'Quèquicom i...' és un format que reuneix tot el coneixement acumulat pel programa sobre una matèria en concret. Cada primer dimarts de mes els espectadors podran aprofundir en un tema específic a partir dels fragments que sobre aquella temàtica s'hagin emès en diversos episodis del programa. </desc>
+    <sub-title>La primavera urbana</sub-title>
+    <desc>La primavera a Barcelona i els seus efectes serà el tema de demà de 'Quèquicom'. Amb el títol 'La primavera a Barcelona', el programa científic del 33 oferirà un reportatge de Pere Renom i Cari Pardo, en què s'expliquen les característiques generals de l'estació que està a punt de començar, i les particulars que adopta en una gran ciutat.La primavera és una explosió de vida al camp. Però sota una mirada atenta, també és una explosió de vida a la ciutat. El reporter Pere Renom es passeja per la ciutat de Barcelona, i hi descobreix una primavera espectacular. Explica la meteorologia, la vegetació i la fauna urbana a la primavera. A plató, el presentador Jaume Vilalta mostra com es mesura la pluja, i quins senyals desencadenen la floració.La meteorologiaLa primavera l'associem amb l'arribada del bon temps, el desglaç, el cant del rossinyol i l'aparició de les flors. Però també la podem detectar a partir d'una pista més subtil que ve del mar. Diego Lázaro du a terme una sèrie d'observacions meteorològiques i mesura la temperatura del mar a la Barceloneta des de fa 5 anys. Sap molt bé que: l'aigua té bastanta inèrcia tèrmica, li costa tant d'agafar com de perdre temperatura, i en aquests moments que acabem de començar la primavera, la temperatura anirà pujant lentament. L'aire, en canvi, té poca inèrcia tèrmica, i s'escalfa amb facilitat. Quan una massa d'aire càlid i humit entra en contacte amb el mar, encara fred, es condensa i forma boires just a la línia de costa. Aquestes boires poden arribar a ser molt denses, fins que la marinada les dissipa.A banda de boires costaneres i de la marinada, la primavera també es caracteritza per un altre fenomen meteorològic més difícil de pronosticar. El Servei de Meteorologia de Catalunya té, al terrat de la Facultat de Física, una estació de radiosondatge. Des d'aquí es llancen globus sonda dues vegades al dia, els 365 dies de l'any. Núria Parés explica que el globus porta diversos sensors que van mesur</desc>
     <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
 </tv>
