@@ -3,37 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226143000 +0100" channel="tv3uhd.cat" stop="20261226153625 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261226185758 +0100" channel="tv3uhd.cat" stop="20261226210000 +0100">
+    <title>Concert de Sant Esteve</title>
+    <sub-title>Concert de Sant Esteve 2026</sub-title>
+    <desc>La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
+    <category>CLÀSSICA</category>
   </programme>
-  <programme start="20261226153625 +0100" channel="tv3uhd.cat" stop="20261226171032 +0100">
-    <title>Teatre</title>
-    <sub-title>Un sogre de lloguer</sub-title>
-    <desc>En Marçal fa molts anys que no veu el seu pare, un hippy que viu en una autocaravana al desert d'Austràlia, així que quan es veu obligat a organitzar un sopar per presentar-lo a la seva promesa i a la seva sogra, que són de classe alta, decideix contractar un actor que es faci passar pel seu pare. La història s'embolica quan l'actor que ha de venir es posa malalt i l'agència acaba enviant un substitut d'última hora, en Ramon, un actor de doblatge amb poca feina, que s'implicarà tant en el seu paper que ho anirà embolicant tot. Un seguit de malentesos, mentides i mitges veritats provocaran embolics i situacions hilarants, i veurem com en Ramon acabarà capgirant el sopar i la vida de tots els convidats.</desc>
-    <category>TEATRE</category>
+  <programme start="20261226210000 +0100" channel="tv3uhd.cat" stop="20261226210546 +0100">
+    <title>Missatge del President de la Generalitat</title>
+    <sub-title>Sant Esteve 2026 - President Salvador Illa</sub-title>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261226143000 +0100" channel="tvi.cat" stop="20261226153625 +0100">
-    <title>Telenotícies migdia</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261226185758 +0100" channel="tvi.cat" stop="20261226210000 +0100">
+    <title>Concert de Sant Esteve</title>
+    <sub-title>Concert de Sant Esteve 2026</sub-title>
+    <desc>La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
+    <category>CLÀSSICA</category>
   </programme>
-  <programme start="20261226153625 +0100" channel="tvi.cat" stop="20261226171032 +0100">
-    <title>Teatre</title>
-    <sub-title>Un sogre de lloguer</sub-title>
-    <desc>En Marçal fa molts anys que no veu el seu pare, un hippy que viu en una autocaravana al desert d'Austràlia, així que quan es veu obligat a organitzar un sopar per presentar-lo a la seva promesa i a la seva sogra, que són de classe alta, decideix contractar un actor que es faci passar pel seu pare. La història s'embolica quan l'actor que ha de venir es posa malalt i l'agència acaba enviant un substitut d'última hora, en Ramon, un actor de doblatge amb poca feina, que s'implicarà tant en el seu paper que ho anirà embolicant tot. Un seguit de malentesos, mentides i mitges veritats provocaran embolics i situacions hilarants, i veurem com en Ramon acabarà capgirant el sopar i la vida de tots els convidats.</desc>
-    <category>TEATRE</category>
+  <programme start="20261226210000 +0100" channel="tvi.cat" stop="20261226210546 +0100">
+    <title>Missatge del President de la Generalitat</title>
+    <sub-title>Sant Esteve 2026 - President Salvador Illa</sub-title>
+    <category>ESPECIALS INFORMATIUS</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261226143000 +0100" channel="324.cat" stop="20261226163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261226183000 +0100" channel="324.cat" stop="20261226200000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226163000 +0100" channel="324.cat" stop="20261226183000 +0100">
+  <programme start="20261226200000 +0100" channel="324.cat" stop="20261226210000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -41,46 +44,43 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261226143614 +0100" channel="esport3.cat" stop="20261226150241 +0100">
-    <title>Espòiler</title>
-    <sub-title>El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
-    <desc>En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
+  <programme start="20261226191043 +0100" channel="esport3.cat" stop="20261226203600 +0100">
+    <title>E3</title>
+    <sub-title>Mother &amp; Footballer</sub-title>
+    <desc>BCN Sports Film 2026 Premi al millor documental. Cinc futbolistes d'elit, entre les quals Irene Paredes i Marta Corredera, comparteixen les seves experiències personals com a mares i esportistes professionals. El documental posa de manifest les dificultats físiques, emocionals i laborals que comporta conciliar la maternitat amb el futbol d'alt nivell.</desc>
     <category>REPORTATGES</category>
   </programme>
-  <programme start="20261226150241 +0100" channel="esport3.cat" stop="20261226160119 +0100">
-    <title>Núñez</title>
-    <sub-title>No és un dels nostres</sub-title>
-    <desc>La història de Núñez des de la seva arribada a Catalunya fill d'un duaner humil, la seva ascensió a la societat catalana com a constructor immobiliari, la seva victòria a les eleccions del Barça contra pronòstic i enmig d'una de les campanyes més fosques que es recorden i el seu primer gran títol com a president. Una final que va marcar un abans i un després a la història del club i en la personalitat del propi Núñez: la final de Basilea.</desc>
-    <category>Docu-Entreteniment</category>
+  <programme start="20261226203600 +0100" channel="esport3.cat" stop="20261226210444 +0100">
+    <title>E3</title>
+    <sub-title>- Esport global - Jesús Ramírez</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226142330 +0100" channel="sx3.cat" stop="20261226145329 +0100">
-    <title>Manduka family</title>
-    <sub-title>Crema cremada</sub-title>
-    <desc>Els plats que prefereixen cuinar els mandúkers són els dolços, i com que de tant en tant no fan mal, avui la Paula proposarà cuinar-ne un dels més icònics de Catalunya: la crema cremada! Hi haurà molts reptes: fer que qualli, cremar bé el sucre, introduir algun ingredient poc ortodox... però al final, serà el jurat qui decideixi!</desc>
-    <category>ALTRES</category>
-  </programme>
-  <programme start="20261226145329 +0100" channel="sx3.cat" stop="20261226150524 +0100">
-    <title>Les Sisters</title>
-    <sub-title>Operació divorci</sub-title>
-    <desc>La Marine creu que els fills de pares separats reben més regals, així que decideix que els seus s'han de divorciar. Només el temps just per aconseguir un nino nou! El problema és que es porten massa bé, però ella s'esforçarà per dinamitar la relació. Per inspirar-se, farà servir de model la Wendy, que sempre s'està barallant i reconciliant amb el Maxence.</desc>
+  <programme start="20261226191819 +0100" channel="sx3.cat" stop="20261226192648 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Qui ha perdut el cap?</sub-title>
+    <desc>Dos extraterrestres científics i una mica eixelebrats han abduït en Shaun i en Pidsley a la seva nau i, per error, els han canviat el cervell. Ara tornen a voltar per la granja l'un amb el cos de l'altre! Si els extraterrestres no tornen aviat a posar les coses a lloc, això pot acabar com el rosari de l'aurora!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
+  </programme>
+  <programme start="20261226192648 +0100" channel="sx3.cat" stop="20261226205934 +0100">
+    <title>El detectiu Conan: compte enrere cap al cel</title>
+    <sub-title>El detectiu Conan: Compte enrere cap al cel</sub-title>
+    <desc>Després de tornar d'acampada el Detectiu Conan, i els seus amics visiten l'edifici més alt, que està a punt de ser acabat. Després de visitar la nòvia de Conan i el seu pare, el detectiu Mouri, coneixen la bella Dama Tokiwa, propietària d'aquest edifici d'alta tecnologia, i altres personatges d'aspecte sospitós, que busquen la concessió per desenvolupar el valuós immoble. El primer cas d'assassinat té lloc, al mateix temps, que apareix un Porsche vermell conduït pels coneguts homes de negre. Malgrat el misteriós assassinat, aquesta atractiva dona insisteix a inaugurar l'enorme edifici.</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226142849 +0100" channel="c33.cat" stop="20261226143726 +0100">
-    <title>Gran!</title>
-    <sub-title>'Mar i cel'</sub-title>
-    <desc>'Mar i cel' és el musical de la companyia Dagoll Dagom que va revolucionar el teatre català amb la seva estrena el 1988. La història d'amor entre Saïd i Blanca, les cançons i l'espectacular escenografia amb un gran vaixell ha captivat a diverses generacions d'espectadors.</desc>
-    <category>ALTRES</category>
+  <programme start="20261226190612 +0100" channel="c33.cat" stop="20261226200025 +0100">
+    <title>Amb tots vostès, Joan Pera</title>
+    <desc>Joan Pera està a punt de complir 60 anys dalt dels escenaris. 60 anys de passió pel drama, la tragèdia i, per damunt de tot, la comèdia. Al documental 'Amb tots vostès, Joan Pera', l'actor que ha fet riure generacions senceres es despulla davant de les càmeres i es disposa a complir un dels seus somnis a l'altre costat de l'Atlàntic.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
-  <programme start="20261226143726 +0100" channel="c33.cat" stop="20261226150703 +0100">
-    <title>Quèquicom</title>
-    <sub-title>La primavera urbana</sub-title>
-    <desc>La primavera a Barcelona i els seus efectes serà el tema de demà de 'Quèquicom'. Amb el títol 'La primavera a Barcelona', el programa científic del 33 oferirà un reportatge de Pere Renom i Cari Pardo, en què s'expliquen les característiques generals de l'estació que està a punt de començar, i les particulars que adopta en una gran ciutat.La primavera és una explosió de vida al camp. Però sota una mirada atenta, també és una explosió de vida a la ciutat. El reporter Pere Renom es passeja per la ciutat de Barcelona, i hi descobreix una primavera espectacular. Explica la meteorologia, la vegetació i la fauna urbana a la primavera. A plató, el presentador Jaume Vilalta mostra com es mesura la pluja, i quins senyals desencadenen la floració.La meteorologiaLa primavera l'associem amb l'arribada del bon temps, el desglaç, el cant del rossinyol i l'aparició de les flors. Però també la podem detectar a partir d'una pista més subtil que ve del mar. Diego Lázaro du a terme una sèrie d'observacions meteorològiques i mesura la temperatura del mar a la Barceloneta des de fa 5 anys. Sap molt bé que: l'aigua té bastanta inèrcia tèrmica, li costa tant d'agafar com de perdre temperatura, i en aquests moments que acabem de començar la primavera, la temperatura anirà pujant lentament. L'aire, en canvi, té poca inèrcia tèrmica, i s'escalfa amb facilitat. Quan una massa d'aire càlid i humit entra en contacte amb el mar, encara fred, es condensa i forma boires just a la línia de costa. Aquestes boires poden arribar a ser molt denses, fins que la marinada les dissipa.A banda de boires costaneres i de la marinada, la primavera també es caracteritza per un altre fenomen meteorològic més difícil de pronosticar. El Servei de Meteorologia de Catalunya té, al terrat de la Facultat de Física, una estació de radiosondatge. Des d'aquí es llancen globus sonda dues vegades al dia, els 365 dies de l'any. Núria Parés explica que el globus porta diversos sensors que van mesur</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261226200025 +0100" channel="c33.cat" stop="20261226205922 +0100">
+    <title>Tricicle 40</title>
+    <desc>Aquesta és la història de tres nois de Barcelona que a l'inici dels anys 80 es van llençar als escenaris i van acabar revolucionant la comèdia catalana. La seva és una història d'audàcia, d'èxit, de perfeccionisme, d'amistat... I de milers i milers de gags. TRICICLE40 és el retrat vibrant i ple d'humor de la darrera gran companyia de teatre gestual, a punt d'abaixar el teló per darrera vegada. </desc>
+    <category>DOCUMENTAL</category>
   </programme>
 </tv>
