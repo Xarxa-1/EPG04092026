@@ -3,33 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261225210000 +0100" channel="tv3uhd.cat" stop="20261225220949 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261226012716 +0100" channel="tv3uhd.cat" stop="20261226021855 +0100">
+    <title>La Renaixença</title>
+    <sub-title>Millors moments - setmana 6</sub-title>
+    <desc>Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261225220949 +0100" channel="tv3uhd.cat" stop="20261225235257 +0100">
-    <title>Teatre</title>
-    <category>TEATRE</category>
+  <programme start="20261226021855 +0100" channel="tv3uhd.cat" stop="20261226040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261225210000 +0100" channel="tvi.cat" stop="20261225220949 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261226012716 +0100" channel="tvi.cat" stop="20261226021855 +0100">
+    <title>La Renaixença</title>
+    <sub-title>Millors moments - setmana 6</sub-title>
+    <desc>Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261225220949 +0100" channel="tvi.cat" stop="20261225235257 +0100">
-    <title>Teatre</title>
-    <category>TEATRE</category>
+  <programme start="20261226021855 +0100" channel="tvi.cat" stop="20261226040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261225210000 +0100" channel="324.cat" stop="20261225230000 +0100">
-    <title>Telenotícies vespre</title>
+  <programme start="20261226010000 +0100" channel="324.cat" stop="20261226060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261225230000 +0100" channel="324.cat" stop="20261226003000 +0100">
+  <programme start="20261226060000 +0100" channel="324.cat" stop="20261226070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -37,45 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261225205649 +0100" channel="esport3.cat" stop="20261225215141 +0100">
-    <title>Toni Bou</title>
-    <sub-title> Els 40 de Toni Bou</sub-title>
-    <desc>Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261226003019 +0100" channel="esport3.cat" stop="20261226015048 +0100">
+    <title>Billar a 3 bandes</title>
+    <sub-title>Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
+    <desc>28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261225215141 +0100" channel="esport3.cat" stop="20261225220502 +0100">
-    <title>Temps de neu</title>
-    <sub-title>Nadal amb esquís i barretina</sub-title>
-    <desc>Celebrem la vigília de Nadal amb els esquís posats! L'Eloi Cordomí ens descobreix com el vent redistribueix la neu, mentre que l'Elisabeth Marina i l'Aymar Navarro estrenen temporada a Baqueira Beret. En Ferriol Llibre ens explica les diferències entre els esquís de competició, de pista i els all-mountain. Des dels Alps italians, la Núria Pau ens prepara per a la primera baixada, en Gerard Sol ens explica per què les botes han de dormir amb nosaltres i la Mireia Massagué ens descobreix què passa darrere les càmeres del Freeride World Tour. I acabem amb tres Pares Noel molt nostres, esquiant amb barretina!.</desc>
+  <programme start="20261226015048 +0100" channel="esport3.cat" stop="20261226024450 +0100">
+    <title>Onze</title>
+    <sub-title>Un Onze de Cine</sub-title>
+    <desc>Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
     <category>MAGAZINE</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261225212303 +0100" channel="sx3.cat" stop="20261225214003 +0100">
-    <title>One piece</title>
-    <sub-title>L'atac celestial! La rabiosa pistola del rei Kong d'en Ruffy!</sub-title>
-    <desc>En Ruffy aconsegueix recuperar forces per tornar a utilitzar el haki i enfrontar-se de nou a en Doflamingo, però continua molt dèbil. La Gàbia continua tancant-se sobre Dressrosa, el Barret de Palla tindrà prou força per poder derrotar a en Doflamingo?</desc>
+  <programme start="20261226012841 +0100" channel="sx3.cat" stop="20261226014751 +0100">
+    <title>Viatges Pokémon</title>
+    <sub-title>El germà gran al rescat!</sub-title>
+    <desc>L'Ash i el Goh són al Parc Cirerer cuidant els Pokémon que hi viuen. També hi ha la Chloe fent fotos als Pokémon, i el Yamper amunt i avall ajudant a tothom. Llavors troben dos grups de Pokémon que es barallen perquè, com que l'aigua és bruta, hi ha un grup que se n'ha anat del seu lloc. Amb l'ajuda del Yamper, els nostres amics descobreixen la causa de la contaminació: un Grimer i el seu niu sota una cascada. ¿Com solucionaran el problema?</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261225214003 +0100" channel="sx3.cat" stop="20261225215855 +0100">
-    <title>One piece</title>
-    <sub-title>Llibertat! L'alegria de Dressrosa!</sub-title>
-    <desc>Han aconseguit derrotar en Doflamingo, la Gàbia ja no continua avançant i tots els habitants de Dressrosa ploren d'alegria quan recorden les penúries que han suportat tot aquest temps. Han sobreviscut al regnat del terror gràcies a en Lucy!</desc>
+  <programme start="20261226014751 +0100" channel="sx3.cat" stop="20261226020747 +0100">
+    <title>Viatges Pokémon</title>
+    <sub-title>Atrapant l'aura del destí!</sub-title>
+    <desc>L'Ash s'entrena amb totes les seves forces pel combat d'entrada als vuit mestres que aviat haurà de fer contra el Roy. Quan veu que el Froakie evoluciona a Frogadier se li acut una idea. S'adona que la seva amistat amb el Lucario s'assembla al lligam que té amb el Greninja i se'n va a Kalos amb el Goh. Allà, troben el Greninja, que en el combat li dona cent voltes al Lucario. Però al final, el Lucario aprèn a concentrar els seus poders aurals i a connectar-se amb l'Ash a un nivell més pròxim. Quan unes arrels gegants ataquen els nostres amics, els Pokémon han de demostrar els seus punts forts.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261225210915 +0100" channel="c33.cat" stop="20261225220413 +0100">
-    <title>Festival de Màgia de Badalona</title>
-    <sub-title>Festival de màgia de Badalona 2023</sub-title>
-    <desc>Gala del XXIII Memorial 'Li Chang', celebrat a Badalona els dies 25 i 26 de febrer de 2023, al Teatre Zorrilla.Aquesta edició reuneix sis magnífics mags de gran nivell, projecció i reconeixement internacional. Una gala que, un any més, ha dirigit Enric Magoo.La 23ena edició del Festival Internacional de Màgia de Badalona - Memorial Li-Chang- compta amb el bo i millor del món de l'il·lusionisme i amb una programació variada, cosmopolita i de qualitat. A mans de reconeguts mags i magues, tant locals i nacionals com internacionals, vinguts de països d'arreu d'Europa i del món, destaca l'ampli ventall de disciplines de màgia que s'hi podran veure: des d'espectacles de màgia de prop amb sorprenents trucs i efectes, fins a shows i cabarets nocturns, plens de ritme i humor, passant per originals manipulacions, amb tot tipus d'elements o, fins i tot, un espectacular de ballet aeri.L'espectacle inclou les actuacions de: Dario Adiletta (Itàlia) i la seva 'Màgia de l'aigua'. Des d'Alemanya, 'Les mans màgiques' d'Alana ens captiven amb elegància i molt bon humor. Álvaro Cortés, el jove mag Badaloní amb més projecció internacional, guanyador del Premi Jove Li-Chang i Premi Nacional de Màgia, presenta el seu gran xou de màgia teatral. La poesia aèria, visual i emocionant de Frères Chaix -els dos germans Gaëtan i Godefroy-, ens visiten des de la veïna França amb un espectacle aerodinàmic. Des de Corea, Hyunjoon Kim, un dels mags i més bon manipulador del món, ens torna a visitar al festival amb la seva il·lusió irrefrenable. I, de tornada a casa, després de voltar pels festivals internacionals més prestigiosos del món, el Mag Marín ens presenta un espectacle de colors, juganer i divertit.</desc>
-    <category>CIRC</category>
+  <programme start="20261226011613 +0100" channel="c33.cat" stop="20261226025603 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>L'espia anglès</sub-title>
+    <desc>L'ESPIA ANGLÈS 'The Courier'Direcció: Dominic CookeGuió: Tom O'ConnorProducció: 42, SunnyMarch, FilmNation EntertainmentAny: 2020Durada: 111País: Regne UnitMúsica: Abel KorzeniowskiFotografia: Sean BobbittIntèrprets: Benedict Cumberbatch, Merab Ninidze, Rachel Brosnahan, Jessie Buckley, Angus Wright, Kirill Pirogov, Elina Alminas, Joseph Balderrama, Russell Balogh, Deano Mitchison, Laurel Lefkow, Arthur Wilde, Andrey Kurganov, Željko Ivanek, Anton Lesser, Maria Mironova, Vladimir Chuprikov, Fred Haig, James Schofield Cox, Miles RichardsonDurant la Guerra Freda entre els Estats Units i Rússia, l'enginyer Greville Wynne s'infiltra com a espia en el MI6, servei d'intel·ligència britànic. Quan la crisi dels míssils cubans promet inclinar la balança a favor del país soviètic, Wynne començarà a treballar amb la CIA per filtrar informació sobre el pla que tenen en marxa els russos i així evitar una catàstrofe.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261225220413 +0100" channel="c33.cat" stop="20261225233338 +0100">
-    <title>Eugenio</title>
-    <desc>'EUGENIO' (2018), una producció de REC Videoproduccions, en coproducció amb TVE i Televisió de Catalunya, amb la col·laboració del Departament de Cultura de la Generalitat de Catalunya.Milions de persones de diverses generacions van riure amb els seus acudits. Tenia classe, un estil únic i una gran popularitat. No obstant, la mort prematura de la seva dona Conchita, peça clau en el seu èxit professional, va ser el punt d'inflexió que va marcar la seva vida. Es va apoderar d'ell una tristesa que el va portar a una espiral autodestructiva de la qual no va saber escapar. Dues dècades després de la seva mort, per primer cop, la seva família i els amics expliquen com va ser la vida d'Eugenio.Direcció: Xavier Baig i Jordi RoviraGuió: Òscar Moreno i Jordi RoviraRealització, fotografia i muntatge: Xavier BaigProductor: Xavier Baig i Òscar MorenoProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Elisa PlazaLingüista: Dolors SenserrichGrafisme: Xavier Dávila</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261226025603 +0100" channel="c33.cat" stop="20261226032216 +0100">
+    <title>Plats bruts</title>
+    <sub-title>Tinc família</sub-title>
+    <desc>Tot l'enrenou que suposa la preparació i la realització d'un Nadal tradicional, amb el tió, l'escudella, els regals, el pessebre, etc,. ah!, i les baralles.</desc>
+    <category>SITCOM (COMÈDIA DE SITUACIÓ)</category>
   </programme>
 </tv>
