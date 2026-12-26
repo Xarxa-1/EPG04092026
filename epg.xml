@@ -3,13 +3,12 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226012716 +0100" channel="tv3uhd.cat" stop="20261226021855 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 6</sub-title>
-    <desc>Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.</desc>
-    <category>ALTRES</category>
+  <programme start="20261226070000 +0100" channel="tv3uhd.cat" stop="20261226100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226021855 +0100" channel="tv3uhd.cat" stop="20261226040000 +0100">
+  <programme start="20261226100000 +0100" channel="tv3uhd.cat" stop="20261226104639 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -17,13 +16,12 @@
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261226012716 +0100" channel="tvi.cat" stop="20261226021855 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 6</sub-title>
-    <desc>Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.</desc>
-    <category>ALTRES</category>
+  <programme start="20261226070000 +0100" channel="tvi.cat" stop="20261226100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226021855 +0100" channel="tvi.cat" stop="20261226040000 +0100">
+  <programme start="20261226100000 +0100" channel="tvi.cat" stop="20261226104639 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -31,12 +29,12 @@
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261226010000 +0100" channel="324.cat" stop="20261226060000 +0100">
+  <programme start="20261226070000 +0100" channel="324.cat" stop="20261226100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226060000 +0100" channel="324.cat" stop="20261226070000 +0100">
+  <programme start="20261226100000 +0100" channel="324.cat" stop="20261226120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,46 +42,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261226003019 +0100" channel="esport3.cat" stop="20261226015048 +0100">
-    <title>Billar a 3 bandes</title>
-    <sub-title>Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
-    <desc>28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. </desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261226071938 +0100" channel="esport3.cat" stop="20261226085212 +0100">
+    <title>El Fitxatge</title>
+    <sub-title>El fitxatge</sub-title>
+    <desc>Agost del 1973, Johan Cruyff -el millor futbolista del món- arriba a l'aeroport de Barcelona on una multitud d'aficionats el rep com un ídol. El Barça fa 14 anys que no guanya la Lliga. Darrera 'del fitxatge més car de la dècada' hi ha una història d'intriga política, investigacions internacionals, xantatges i un dur enfrontament entre clubs a porta tancada als afores d'Amsterdam.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
-  <programme start="20261226015048 +0100" channel="esport3.cat" stop="20261226024450 +0100">
-    <title>Onze</title>
-    <sub-title>Un Onze de Cine</sub-title>
-    <desc>Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20261226085212 +0100" channel="esport3.cat" stop="20261226094835 +0100">
+    <title>Tenis taula</title>
+    <sub-title>Trofeu Ciutat de Barcelona 2026</sub-title>
+    <desc>Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226012841 +0100" channel="sx3.cat" stop="20261226014751 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>El germà gran al rescat!</sub-title>
-    <desc>L'Ash i el Goh són al Parc Cirerer cuidant els Pokémon que hi viuen. També hi ha la Chloe fent fotos als Pokémon, i el Yamper amunt i avall ajudant a tothom. Llavors troben dos grups de Pokémon que es barallen perquè, com que l'aigua és bruta, hi ha un grup que se n'ha anat del seu lloc. Amb l'ajuda del Yamper, els nostres amics descobreixen la causa de la contaminació: un Grimer i el seu niu sota una cascada. ¿Com solucionaran el problema?</desc>
+  <programme start="20261226072023 +0100" channel="sx3.cat" stop="20261226073139 +0100">
+    <title>L'abella Maia</title>
+    <sub-title>Plaga de polls</sub-title>
+    <desc>La Maia, sense saber-ho, ha portat polls al rusc i ara té la missió de trobar un remei antipolls per a abelles. Segons en Flip, la natura és tan meravellosa que té solucions per a tot. I precisament avui la Maia ha conegut una abella fustera que viu tota sola al bosc i que està convençuda que els podrà donar un cop de mà. Ara només falta tornar-la a trobar!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261226014751 +0100" channel="sx3.cat" stop="20261226020747 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Atrapant l'aura del destí!</sub-title>
-    <desc>L'Ash s'entrena amb totes les seves forces pel combat d'entrada als vuit mestres que aviat haurà de fer contra el Roy. Quan veu que el Froakie evoluciona a Frogadier se li acut una idea. S'adona que la seva amistat amb el Lucario s'assembla al lligam que té amb el Greninja i se'n va a Kalos amb el Goh. Allà, troben el Greninja, que en el combat li dona cent voltes al Lucario. Però al final, el Lucario aprèn a concentrar els seus poders aurals i a connectar-se amb l'Ash a un nivell més pròxim. Quan unes arrels gegants ataquen els nostres amics, els Pokémon han de demostrar els seus punts forts.</desc>
+  <programme start="20261226073139 +0100" channel="sx3.cat" stop="20261226074300 +0100">
+    <title>L'abella Maia</title>
+    <sub-title>Llicència de vol</sub-title>
+    <desc>La inspecció anual del jutge Beeswax ha començat amb un accident provocat per la Maia i en Willi, i ara totes les abelles del rusc hauran de passar un examen per obtenir la llicència de vol. La Maia i en Willi l'han aprovat sense cap problema, però la senyoreta Kassandra, que és la que cuida totes les abelles, a partir d'ara haurà de fer la feina caminant! Qui l'hi ajudarà?!</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226011613 +0100" channel="c33.cat" stop="20261226025603 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>L'espia anglès</sub-title>
-    <desc>L'ESPIA ANGLÈS 'The Courier'Direcció: Dominic CookeGuió: Tom O'ConnorProducció: 42, SunnyMarch, FilmNation EntertainmentAny: 2020Durada: 111País: Regne UnitMúsica: Abel KorzeniowskiFotografia: Sean BobbittIntèrprets: Benedict Cumberbatch, Merab Ninidze, Rachel Brosnahan, Jessie Buckley, Angus Wright, Kirill Pirogov, Elina Alminas, Joseph Balderrama, Russell Balogh, Deano Mitchison, Laurel Lefkow, Arthur Wilde, Andrey Kurganov, Željko Ivanek, Anton Lesser, Maria Mironova, Vladimir Chuprikov, Fred Haig, James Schofield Cox, Miles RichardsonDurant la Guerra Freda entre els Estats Units i Rússia, l'enginyer Greville Wynne s'infiltra com a espia en el MI6, servei d'intel·ligència britànic. Quan la crisi dels míssils cubans promet inclinar la balança a favor del país soviètic, Wynne començarà a treballar amb la CIA per filtrar informació sobre el pla que tenen en marxa els russos i així evitar una catàstrofe.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261226071651 +0100" channel="c33.cat" stop="20261226074704 +0100">
+    <title>Quèquicom</title>
+    <sub-title>El calendari de la fi del món</sub-title>
+    <desc>És cert que el 21 de desembre del 2012, segons el calendari maia, arribarà la fi del món? Però, i si els càlculs estan equivocats i no som a l'any que creiem? Per què Nadal se celebra la nit més curta de l'any? I com és que no coincideix amb el dia 1 de gener? Per què el dilluns es diu 'dilluns', i la setmana té set dies?Aquestes i altres preguntes sobre el calendari es resolen en aquesta edició del 'Quèquicom'.La reportera del programa Georgina Pujol en treu l'entrellat amb Francesc Clarà, expert en rellotges solars; Jordi Aloy, responsable del Planetari Cosmocaixa; Anton Aubanell, director de Creamat, i mossèn Francesc Nicolau, matemàtic i teòleg. Tots els calendaris tenen en comú una cosa: intenten ajustar l'any observant els fenòmens naturals. Des de temps remots, l'home ha estat molt pendent del Sol i del temps perquè d'això en depèn l'agricultura. Era molt important saber quan era el temps de collir i de sembrar. Per exemple, els antics egipcis van començar a observar que les crescudes del riu Nil eren periòdiques. I com que d'això en depenia la seva vida perquè hi havia inundacions, van descobrir que l'any té 365 dies. I ho van fer gràcies a l'estel Sírius, el més brillant del cel, ja que apareix arran de l'horitzó abans de la sortida diària del Sol. I de manera força precisa. Cap d'AnyEl celebrem l'1 de gener perquè Segeda, un poblet celtibèric (a prop de l'actual Calataiud) volia ampliar el seu territori, i el senat romà no s'ho va prendre bé. Per aquest motiu els romans els van declarar la guerra, i els van enviar un exèrcit de 30.000 homes, sota el comandament del cònsol d'aquell any, però no aconseguien guanyar-la, tot i que dominaven els territoris dels voltants.En aquells temps, l'inici de cada any se celebrava el 21 de març, quan a Roma es nomenava el càrrec de cònsol, però van avançar dos mesos les dates d'aquest nomenament per poder sotmetre el poble celtibèric de Segeda i després poder anar a Hispània i guanyar l'altr</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
-  <programme start="20261226025603 +0100" channel="c33.cat" stop="20261226032216 +0100">
-    <title>Plats bruts</title>
-    <sub-title>Tinc família</sub-title>
-    <desc>Tot l'enrenou que suposa la preparació i la realització d'un Nadal tradicional, amb el tió, l'escudella, els regals, el pessebre, etc,. ah!, i les baralles.</desc>
-    <category>SITCOM (COMÈDIA DE SITUACIÓ)</category>
+  <programme start="20261226074704 +0100" channel="c33.cat" stop="20261226081255 +0100">
+    <title>Quèquicom</title>
+    <sub-title>qqc i.... l'aigua</sub-title>
+    <desc>'Quèquicom i l'aigua' és un altre dels reportatges. En aquest cas es donen dades de quanta aigua dolça hi ha al món, s'explica com es pot saber si un riu està sa amb els insectes que pesquen a l'interior del riu; si consumeix més aigua la indústria, el sector agrícola o el consum domèstic; com es pot estalviar aigua a l'hora de regar; per què l'aigua del subsòl surt calenta; quins minerals porten dissoltes les diferents aigües que es poden comprar...'Quèquicom i...' és un format que reuneix tot el coneixement acumulat pel programa sobre una matèria en concret. Cada primer dimarts de mes els espectadors podran aprofundir en un tema específic a partir dels fragments que sobre aquella temàtica s'hagin emès en diversos episodis del programa. </desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
 </tv>
