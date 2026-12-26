@@ -3,40 +3,42 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226185758 +0100" channel="tv3uhd.cat" stop="20261226210000 +0100">
-    <title>Concert de Sant Esteve</title>
-    <sub-title>Concert de Sant Esteve 2026</sub-title>
-    <desc>La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
-    <category>CLÀSSICA</category>
+  <programme start="20261226221016 +0100" channel="tv3uhd.cat" stop="20261226232715 +0100">
+    <title>El monòleg de l'any</title>
+    <sub-title>Verificant el 2026</sub-title>
+    <desc>Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
+    <category>TALK-SHOW</category>
   </programme>
-  <programme start="20261226210000 +0100" channel="tv3uhd.cat" stop="20261226210546 +0100">
-    <title>Missatge del President de la Generalitat</title>
-    <sub-title>Sant Esteve 2026 - President Salvador Illa</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261226232715 +0100" channel="tv3uhd.cat" stop="20261227012222 +0100">
+    <title>Concert</title>
+    <sub-title>Els Pets: 'Agost' i 'Bon dia'</sub-title>
+    <desc>El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261226185758 +0100" channel="tvi.cat" stop="20261226210000 +0100">
-    <title>Concert de Sant Esteve</title>
-    <sub-title>Concert de Sant Esteve 2026</sub-title>
-    <desc>La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
-    <category>CLÀSSICA</category>
+  <programme start="20261226221016 +0100" channel="tvi.cat" stop="20261226232715 +0100">
+    <title>El monòleg de l'any</title>
+    <sub-title>Verificant el 2026</sub-title>
+    <desc>Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
+    <category>TALK-SHOW</category>
   </programme>
-  <programme start="20261226210000 +0100" channel="tvi.cat" stop="20261226210546 +0100">
-    <title>Missatge del President de la Generalitat</title>
-    <sub-title>Sant Esteve 2026 - President Salvador Illa</sub-title>
-    <category>ESPECIALS INFORMATIUS</category>
+  <programme start="20261226232715 +0100" channel="tvi.cat" stop="20261227012222 +0100">
+    <title>Concert</title>
+    <sub-title>Els Pets: 'Agost' i 'Bon dia'</sub-title>
+    <desc>El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261226183000 +0100" channel="324.cat" stop="20261226200000 +0100">
+  <programme start="20261226230000 +0100" channel="324.cat" stop="20261227003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261226200000 +0100" channel="324.cat" stop="20261226210000 +0100">
+  <programme start="20261227003000 +0100" channel="324.cat" stop="20261227010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,43 +46,44 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261226191043 +0100" channel="esport3.cat" stop="20261226203600 +0100">
-    <title>E3</title>
-    <sub-title>Mother &amp; Footballer</sub-title>
-    <desc>BCN Sports Film 2026 Premi al millor documental. Cinc futbolistes d'elit, entre les quals Irene Paredes i Marta Corredera, comparteixen les seves experiències personals com a mares i esportistes professionals. El documental posa de manifest les dificultats físiques, emocionals i laborals que comporta conciliar la maternitat amb el futbol d'alt nivell.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261226224450 +0100" channel="esport3.cat" stop="20261227000500 +0100">
+    <title>Billar a 3 bandes</title>
+    <sub-title>Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
+    <desc>28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261226203600 +0100" channel="esport3.cat" stop="20261226210444 +0100">
-    <title>E3</title>
-    <sub-title>- Esport global - Jesús Ramírez</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261227000500 +0100" channel="esport3.cat" stop="20261227002825 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226191819 +0100" channel="sx3.cat" stop="20261226192648 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Qui ha perdut el cap?</sub-title>
-    <desc>Dos extraterrestres científics i una mica eixelebrats han abduït en Shaun i en Pidsley a la seva nau i, per error, els han canviat el cervell. Ara tornen a voltar per la granja l'un amb el cos de l'altre! Si els extraterrestres no tornen aviat a posar les coses a lloc, això pot acabar com el rosari de l'aurora!</desc>
+  <programme start="20261226231255 +0100" channel="sx3.cat" stop="20261226232346 +0100">
+    <title>La tropa del corral</title>
+    <sub-title>En Prince i l'ocupant</sub-title>
+    <desc>Un gat de carrer ocupa el lloc d'en Prince a casa i el fa fora. Ara, la Tropa haurà d'endevinar qui és en Prince de veritat i qui és el farsant, que ha fet un tracte amb en Frankie perquè l'ajudi a canvi de bon menjar.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261226192648 +0100" channel="sx3.cat" stop="20261226205934 +0100">
-    <title>El detectiu Conan: compte enrere cap al cel</title>
-    <sub-title>El detectiu Conan: Compte enrere cap al cel</sub-title>
-    <desc>Després de tornar d'acampada el Detectiu Conan, i els seus amics visiten l'edifici més alt, que està a punt de ser acabat. Després de visitar la nòvia de Conan i el seu pare, el detectiu Mouri, coneixen la bella Dama Tokiwa, propietària d'aquest edifici d'alta tecnologia, i altres personatges d'aspecte sospitós, que busquen la concessió per desenvolupar el valuós immoble. El primer cas d'assassinat té lloc, al mateix temps, que apareix un Porsche vermell conduït pels coneguts homes de negre. Malgrat el misteriós assassinat, aquesta atractiva dona insisteix a inaugurar l'enorme edifici.</desc>
-    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
+  <programme start="20261226232346 +0100" channel="sx3.cat" stop="20261226233421 +0100">
+    <title>La tropa del corral</title>
+    <sub-title>Trobada extraterrestre</sub-title>
+    <desc>En Reggie truca la Tropa perquè investiguin un objecte misteriós que ha xuclat la closca de l'Agnes. La Maggie està convençuda que és una forma de vida alienígena i, en secret, se l'emporta a la granja perquè la reculli la nau d'abastament. Allà causarà un autèntic caos.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226190612 +0100" channel="c33.cat" stop="20261226200025 +0100">
-    <title>Amb tots vostès, Joan Pera</title>
-    <desc>Joan Pera està a punt de complir 60 anys dalt dels escenaris. 60 anys de passió pel drama, la tragèdia i, per damunt de tot, la comèdia. Al documental 'Amb tots vostès, Joan Pera', l'actor que ha fet riure generacions senceres es despulla davant de les càmeres i es disposa a complir un dels seus somnis a l'altre costat de l'Atlàntic.</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261226215956 +0100" channel="c33.cat" stop="20261226235728 +0100">
+    <title>Concert de Sant Esteve</title>
+    <sub-title>Concert de Sant Esteve 2026</sub-title>
+    <desc>La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
+    <category>CLÀSSICA</category>
   </programme>
-  <programme start="20261226200025 +0100" channel="c33.cat" stop="20261226205922 +0100">
-    <title>Tricicle 40</title>
-    <desc>Aquesta és la història de tres nois de Barcelona que a l'inici dels anys 80 es van llençar als escenaris i van acabar revolucionant la comèdia catalana. La seva és una història d'audàcia, d'èxit, de perfeccionisme, d'amistat... I de milers i milers de gags. TRICICLE40 és el retrat vibrant i ple d'humor de la darrera gran companyia de teatre gestual, a punt d'abaixar el teló per darrera vegada. </desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261226235728 +0100" channel="c33.cat" stop="20261227013443 +0100">
+    <title>Concert Oques Grasses al Palau Sant Jordi.¨La gent que estimo¨</title>
+    <sub-title>Documental del concert d'Oques Grasses</sub-title>
+    <category>POP-ROCK</category>
   </programme>
 </tv>
