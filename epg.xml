@@ -3,36 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227200000 +0100" channel="tv3uhd.cat" stop="20261227205000 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261227231500 +0100" channel="tv3uhd.cat" stop="20261228010000 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Pálido</sub-title>
+    <desc>PÁLIDO 'Due Justice'Direcció: Javier ReynaGuió: Javier ReynaProducció: Al Bravo Films, BondIt, Buffalo 8 Productions, Premiere Entertainment, Quenaco Films, Saban FilmsAny: 2023Durada: 97País: Estats UnitsMúsica: Marcus TrumppFotografia: Brandon RuizIntèrprets: Kellan Lutz, Efren Ramirez, Jeff Fahey, Cynthia Geary, Manu Intiraymi, Chelsea Lopez, Tonantzin Esparza, David Jofre, Hallie Shepherd, Niko Foster, Briana Bui, Lowell Deo, Raymond Power, Tamas Nadas, Meredith Binder, Megan Brotherton, Darryl Lemon, Kai Bagley, Christian Day, Madison Chew, Bryar Freed-Golden, Richard Carmen, Alfred Castillo, Robin Magdhalen, Julie Clark, Kyrie Chappell, Rene Bugatti, Allen Fitzpatrick, Edgar Martinez, Dale HoldrenLa vida de Max Kelly fa un gir de 180 graus quan una banda de delinqüents sense escrúpols i molt perillosos assassina la seva dona, el seu germà, agent de l'FBI, i li segresta la filla. Mentre la policia segueix la pista d'uns traficants d'òrgans, Kelly, advocat de dret immobiliari amb un passat militar obscur, decideix fer justícia pel seu compte i comença a eliminar membres de la banda criminal amb l'objectiu de trobar la seva filla. Però Ellis, el cap de la banda de delinqüents, l'acaba capturant.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261227205000 +0100" channel="tv3uhd.cat" stop="20261227225819 +0100">
-    <title>Bàsquet</title>
-    <sub-title>- Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261228010000 +0100" channel="tv3uhd.cat" stop="20261228040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227200000 +0100" channel="tvi.cat" stop="20261227204456 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
-  </programme>
-  <programme start="20261227204456 +0100" channel="tvi.cat" stop="20261227223735 +0100">
+  <programme start="20261227225548 +0100" channel="tvi.cat" stop="20261228002948 +0100">
     <title>Pel·lícula</title>
-    <sub-title>Suro</sub-title>
-    <desc>Coproducció de Lastor Media, Malmo Pictures, Nocturna Pictures i Irusoin, amb la participació de Televisió de Catalunya, TVE, Movistar +, Filmin i amb el finançament de l'ICAA, l'ICEC, Media i l'Ajuntament de Figueres.Guió i direcció: Mikel Gurrea. Co-guionista: Francisco Kosterlitz. Direcció de fotografia: Julián Elizalde. Música original: Clara Aguilar. Intèrprets: Vicky Luengo (Helena), Pol López (Ivan), Ilyass El Ouahdani (Karim), Josep Estragués 'Pitu' (Enric), David Parcet (Maurici), Vicente Botella (Chema), Josep Maria Gómez (Manel)SINOPSIS L'Helena i l'Ivan es proposen construir una nova vida envoltats de suros, però els seus diferents punts de vista sobre com viure a la terra emergeixen, desafiant el seu futur com a parella. </desc>
+    <sub-title>La mort de Guillem</sub-title>
+    <desc>LA MORT DE GUILLEMProductores: Som*Batabat, Lastor Media i Suica Films, en coproducció amb TV3 i À Punt, 2020Direcció: Carlos Marques-MarcetGuionistes: Alfred Pérez-Fargas i Roger DanèsDirecció de fotografia: Àlex García MartínezMúsica original: TarquimIntèrprets: Pablo Molinero (Guillem Agulló-pare), Gloria March (Carme Salvador-mare), Jany Collado (Guillem Agulló-fill), Mar Linares (Betlem Agulló-germana), Bàrbara Calatayud (Carmina Agulló-germana), Xavi Giménez (Toni Montesinos), Diego Braguinsky (Virgilio Latorre), Jordi Bateller (Taxema Laullón), Carles Martínez (José María Morató) i Miguel León (Voro)Sinopsi:Guillem Agulló i Salvador, un jove de divuit anys militant de l'esquerra independentista i contra el feixisme, és assassinat d'una punyalada al cor per un grup de neonazis l'11 d'abril del 1993. Destrossats, els seus pares, Guillem i Carme, lluitaran perquè no es manipuli la mort del seu fill i perquè no sigui considerada fruit d'una simple baralla entre bandes. El camí, ple d'obstacles i amenaces i enmig d'una guerra bruta mediàtica, estarà a punt de destrossar la família, que haurà d'aprendre a viure fent el dol per la mort d'un fill mentre lluita per la seva memòria, una memòria que de mica en mica esdevé el símbol d'una causa que ells mai no haurien pensat encapçalar.'La mort de Guillem' compta amb el suport de la Conselleria d'Educació, Cultura i Esport de la Generalitat Valenciana, l'Institut Valencià de Cultura i l'Institut Català de les Empreses Culturals, així com amb la col·laboració d'IB3, la Conselleria de Participació, Transparència, Cooperació Democràtica de la Generalitat Valenciana i Verkami. </desc>
     <category>PEL·LÍCULA / TELEFILM</category>
+  </programme>
+  <programme start="20261228002948 +0100" channel="tvi.cat" stop="20261228042229 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261227200000 +0100" channel="324.cat" stop="20261227215000 +0100">
-    <title>Telenotícies vespre</title>
+  <programme start="20261227230000 +0100" channel="324.cat" stop="20261228003000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227215000 +0100" channel="324.cat" stop="20261227230000 +0100">
+  <programme start="20261228003000 +0100" channel="324.cat" stop="20261228010000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -40,43 +44,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227201500 +0100" channel="esport3.cat" stop="20261227205032 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Prèvia Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc>Els partits de la Lliga Endesa masculina de bàsquet a TV3, Esport3 i 3Cat.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261227234511 +0100" channel="esport3.cat" stop="20261228000500 +0100">
+    <title>Zona zàping</title>
+    <sub-title>Resum de l'any 2026 (1ª part)</sub-title>
+    <desc>En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261227205032 +0100" channel="esport3.cat" stop="20261227211904 +0100">
-    <title>Espòiler</title>
-    <desc>'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261228000500 +0100" channel="esport3.cat" stop="20261228002133 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227191827 +0100" channel="sx3.cat" stop="20261227205952 +0100">
-    <title>El detectiu Conan: el fantasma de Baker Street</title>
-    <sub-title>El detectiu Conan: El fantasma de Baker Street</sub-title>
-    <desc>EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?</desc>
-    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
+  <programme start="20261227234537 +0100" channel="sx3.cat" stop="20261227235637 +0100">
+    <title>La tropa del corral</title>
+    <sub-title>Una tasca fàcil</sub-title>
+    <desc>El granger s'emporta la Tropa al poble com a reclam de la seva paradeta al mercat, però l'Albert necessita ajuda per desencallar la porta de la seva gàbia. Un per un, es van escapolint per ajudar-lo, però han de tornar corrents cada cop que el granger s'adona que no hi són tots. Com s'ho faran?</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261227205952 +0100" channel="sx3.cat" stop="20261227212045 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>Peixos martell</sub-title>
-    <desc>L'Aviva i el Chris endrecen i fan inventari dels discos de poder animal a la coberta de la Tortuga, quan el Martin veu un peix martell. De l'emoció tira sense voler tots els discos al mar. Els germans s'adonen de seguida que l'única manera de recuperar-los és fent servir el poder de peix martell.</desc>
+  <programme start="20261227235637 +0100" channel="sx3.cat" stop="20261228000742 +0100">
+    <title>La tropa del corral</title>
+    <sub-title>La gran cursa</sub-title>
+    <desc>Després de llegir La llebre i la tortuga, en Reggie desafia la Maggie a una cursa per veure si el conte és realitat o ficció. La Maggie accepta de seguida, convençuda que guanyarà, però podrà evitar que les distraccions li facin perdre el ritme? </desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261227195335 +0100" channel="c33.cat" stop="20261227205940 +0100">
-    <title>Còmics</title>
-    <sub-title>+ de 30 anys rient</sub-title>
-    <desc>Des dels seus orígens, fa més de 30 anys, TV3 ha inclòs molt humor a la graella de programació: del 'Filiprim' al 'Polònia', passant pel 'Sense títol' o 'Una altra cosa', 'Persones humanes', 'Malalts de tele' i sèries com 'Plats bruts'. El programa reviu molts dels millors moments dels espais d'humor de la cadena i reuneix en l'escenari alguns dels protagonistes d'una sèrie mítica... acompanyats per altres personatges que no s'haurien imaginat mai que podrien participar en un dels seus capítols</desc>
-    <category>GAGS. HUMOR</category>
+  <programme start="20261227233144 +0100" channel="c33.cat" stop="20261228001554 +0100">
+    <title>Ben Fogle: Retorn a la fi del món</title>
+    <sub-title>Austràlia</sub-title>
+    <desc>En Ben Fogle torna a la selva de Queensland per retrobar-se amb la Bette, una dona de vuitanta-un anys que viu sola envoltada de natura. Després d'una devastadora inundació, la Bette lluita per reconstruir la seva vida i la seva llar. Un relat de resiliència, amor per la natura i nous començaments fins i tot a la vellesa.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261227205940 +0100" channel="c33.cat" stop="20261227210208 +0100">
-    <title>SENSE FI CANAL 33</title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261228001554 +0100" channel="c33.cat" stop="20261228004129 +0100">
+    <title>Les meravelles del mar</title>
+    <sub-title>El musell de la foca i els franctiradors</sub-title>
+    <desc>El primer biòleg marí heavy metal del món, Tom Hird, conegut com 'en Peix Globus', es capbussa per investigar com de súpersensibles són els bigotis de les foques, posa a prova les seves habilitats de tir disparant en competició amb un peix arquer i ens mostra per què el peix guilla és l'Indiana Jones del mar. Per acabar amb el màxim d'impacte, investiga els potents cops de puny de la galera multicolor, tot disparant un canó del segle XVII.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
