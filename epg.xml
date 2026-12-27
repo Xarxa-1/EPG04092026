@@ -3,38 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227011916 +0100" channel="tv3uhd.cat" stop="20261227040000 +0100">
+  <programme start="20261227070000 +0100" channel="tv3uhd.cat" stop="20261227093323 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227040000 +0100" channel="tv3uhd.cat" stop="20261227044530 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>Blas Picon &amp; The Junk Express</sub-title>
-    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <category>JAZZ</category>
+  <programme start="20261227093323 +0100" channel="tv3uhd.cat" stop="20261227095625 +0100">
+    <title>Néixer de nou</title>
+    <sub-title>L'esperit de Nadal</sub-title>
+    <desc>El Nadal de Jesús, més que una data concreta, que ho és, és també una espiritualitat. Per Nadal recordem la iniciativa de Déu a favor de la humanitat. Una iniciativa que, a més de ser un fet històric, és una realitat present en el nostre dia a dia. Tot va començar d'aquesta manera... ho poden veure diumenge 27 de desembre del 2026</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227011916 +0100" channel="tvi.cat" stop="20261227040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <programme start="20261227040000 +0100" channel="tvi.cat" stop="20261227044530 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>- Blas Picón &amp; The Junk Express</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261227010000 +0100" channel="324.cat" stop="20261227060000 +0100">
+  <programme start="20261227070000 +0100" channel="tvi.cat" stop="20261227093323 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227060000 +0100" channel="324.cat" stop="20261227070000 +0100">
+  <programme start="20261227093323 +0100" channel="tvi.cat" stop="20261227095625 +0100">
+    <title>Néixer de nou</title>
+    <sub-title>L'esperit de Nadal</sub-title>
+    <desc>El Nadal de Jesús, més que una data concreta, que ho és, és també una espiritualitat. Per Nadal recordem la iniciativa de Déu a favor de la humanitat. Una iniciativa que, a més de ser un fet històric, és una realitat present en el nostre dia a dia. Tot va començar d'aquesta manera... ho poden veure diumenge 27 de desembre del 2026</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261227070000 +0100" channel="324.cat" stop="20261227100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261227100000 +0100" channel="324.cat" stop="20261227120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,44 +44,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227021906 +0100" channel="esport3.cat" stop="20261227031953 +0100">
-    <title>Núñez</title>
-    <sub-title>El patrimoni no fa la felicitat</sub-title>
-    <desc>Impulsat per l'èxit de Basilea, Núñez intenta fer del Barça el millor club d'Europa. Però malgrat els grans fitxatges d'estrelles com Schuster, Maradona i Quini i la quantitat astronòmica de diners invertits, sempre trobarà un impediment o altre que s'interposarà en el camí cap al seu somni. El segrest de Quini, el caràcter problemàtic de Schuster, l'hepatitis de Maradona i la seva posterior lesió, els problemes del vestidor amb les drogues... Fins que decideix prendre una decisió impopular, vendre al crack argentí, que al cap i a la fi el conduirà contra pronòstic a conquerir l'any següent la seva primera Lliga. Ara, només queda un pas per fer realitat el Barça triomfant que va prometre a les eleccions: guanyar la copa d'Europa en una final a Sevilla, contra un rival desconegut i amb la grada plena d'aficionats del Barça. El somni de Núñez, i de tot el barcelonisme, és més a tocar que mai.</desc>
-    <category>Docu-Entreteniment</category>
+  <programme start="20261227074048 +0100" channel="esport3.cat" stop="20261227092912 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / Final femenina</sub-title>
+    <desc>Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261227031953 +0100" channel="esport3.cat" stop="20261227042413 +0100">
-    <title>Núñez</title>
-    <sub-title>Del malson al dream team</sub-title>
-    <desc>El somni de la final de Sevilla esdevé un malson. El trauma de perdre la final de la Copa d'Europa a casa, contra un rival desconegut, i sense haver estat capaç de marcar ni un sol gol a la tanda de penals s'arrossega durant dos anys, fins a esclatar en la rebel·lió de la plantilla contra el president en el conegut com a Motí de l'Hesperia, avivat també pels problemes dels contractes amb Hisenda. Després de deu anys, a Núñez només li queda una carta abans de deixar el càrrec: apostar per una carta guanyadora, Johann Cruyff. Salvant tota mena d'obstacles, amb ell viurà els millors moments de la seva història com a president, però també els inicis d'una rivalitat que esquinçarà el club en el futur. Com a conseqüència d'aquesta rivalitat, tres dies abans del dia més important de la història del Barça, la final de Wembley, Núñez anuncia una decisió inesperada.</desc>
-    <category>Docu-Entreteniment</category>
+  <programme start="20261227092912 +0100" channel="esport3.cat" stop="20261227095031 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227023553 +0100" channel="sx3.cat" stop="20261227024553 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>La bossa d'en Bobby Bunny</sub-title>
-    <desc>A l'aventura d'avui, la colla d'amics fan una sortida al bosc. El Hooper s'emporta la bossa que té per guardar el pijama, que té forma de conillet i es diu Bobby Bunny. La Phoebe li demana que l'hi deixi i se l'hi emporta el vent. Llavors, tota la colla fan un globus de paper per buscar la bossa. La trobaran?</desc>
+  <programme start="20261227084126 +0100" channel="sx3.cat" stop="20261227085237 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla salva la Cursa d'Alcaldes</sub-title>
+    <desc>Ja arriba la cursa d'alcaldes anual, i l'alcalde Humdinger té un pla malèvol per mirar de guanyar fent trampes.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261227024553 +0100" channel="sx3.cat" stop="20261227025553 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>Entrebancs amb un tresor</sub-title>
-    <desc>A l'aventura d'avui, la Mà Amiga ha organitzat la recerca d'un tresor. La lidera el pirata Plom. La Phoebe li diu al Plom que es prepari per l'aventura, però el Plom, que està molt emocionat, vol marxar de seguida i s'equivoca de camí, i aviat s'adona que no sap on són. Serà capaç el pirata Plom de guiar els seus amics fins al tresor i després tornar cap a casa?</desc>
+  <programme start="20261227085237 +0100" channel="sx3.cat" stop="20261227090310 +0100">
+    <title>La Patrulla Peluda</title>
+    <sub-title>La Patrulla i el botí d'un bandit</sub-title>
+    <desc>Quan en Ryder troba el mapa d'un tresor enterrat, l'alcalde Humdinger n'aconsegueix una còpia i se'n va a buscar-lo per quedar-se'l.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261227013446 +0100" channel="c33.cat" stop="20261227025546 +0100">
-    <title>Binu, història de dues estrelles</title>
-    <desc>El Racó d'en Binu va ser el primer restaurant català en rebre dues estrelles Michelin fora de Barcelona. Avui, en Francesc i la Francina, propietaris del restaurant, resisteixen el pas del temps.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261227083955 +0100" channel="c33.cat" stop="20261227092358 +0100">
+    <title>Estàs igual!</title>
+    <sub-title>Les ovelles negres</sub-title>
+    <desc>El 2001, un grup de joves es coneixen a l'internat PIVE de Tona (Osona). No són precisament bons estudiants i ningú del seu entorn no sembla que aposti pel seu futur. Ningú, tret del seu tutor, que, a còpia d'esforç i d'originalitat, aconseguirà que aquestes 'ovelles negres' triomfin en el festival escolar d'aquell any. El número guanyador: una coreografia inspirada en la pel·lícula 'Sister Act'. Marc Carré, que té 36 anys i dirigeix una empresa pròpia, vol retrobar-se amb els seus amics i saber si al llarg de les seves vides han aconseguit treure's l'etiqueta d''ovelles negres'.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261227025546 +0100" channel="c33.cat" stop="20261227034856 +0100">
-    <title>La presidenta</title>
-    <desc>Una captivadora mirada entre bastidors a la revolucionària trajectòria de Zuzana Caputová, política, mare i filla al mateix temps, com a primera dona presidenta de la República d'Eslovàquia. Un extraordinari viatge al cor del poder polític. Som testimonis de la veritable passió de liderar una nació de Zuzana Caputová, que navega pel delicat equilibri entre el servei públic i la vida personal. Amb un enfocament íntim, la trama revela com Caputová s'ha hagut de moure per les complexitats del govern eslovac, superant desafiaments interns i externs, mentre manté la seva integritat i la seva visió de canvi.El documental gira al voltant del paper històric de Caputová com la primera dona a ocupar el càrrec de presidenta de la República d'Eslovàquia, però alhora no deixa de fer referència a les seves responsabilitats com a mare de dues filles. La pel·lícula s'inicia amb una revelació d'impacte: poc abans de la investidura de Caputová, els metges descobreixen un tumor al cervell de la seva filla. El director, Marek Sulík, transcendeix la vida política de Caputová, i ens mostra la seva transformació personal sota el pes del càrrec públic. Amb el seu estil observacional, evita el sensacionalisme i retrata de manera autèntica els ritmes i realitats de la vida política.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261227092358 +0100" channel="c33.cat" stop="20261227101315 +0100">
+    <title>De bon humor</title>
+    <sub-title>Riem tots del mateix?</sub-title>
+    <desc>Hi ha qui diu que el sentit de l'humor dels homes i de les dones és molt diferent. Sí? Segur? Des de petits als nens i les nenes els fan gràcia acudits i bromes diferents? Hi ha algun component biològic que fa que el sentit de l'humor masculí i femení sigui diferent o aquesta realitat es deu exclusivament a factors culturals?Amb dues de les actrius còmiques més divertides del moment, Agnès Busquets i Mireia Portas, parlarem del que els fa riure a elles i també parlarem... d'homes.I amb l'humorista més gamberro i irreverent, en Toni Moog, parlarem de noies i... Ep! També parlarem dels acudits verds... perquè... tenen colors els acudits?També sembla que, a mesura que ens fem grans, ens tornem més rondinaires i perdem el sentit de l'humor. Amb l'actor Joan Pera veurem què hi ha de cert en això, i què s'ha de fer per riure amb ganes a la tercera edat.I l'altre tòpic és el que diu que l'humor als pobles petits és diferent del de les grans ciutats. Humor urbanita versus humor de poble. L'entorn on vivim condiciona la nostra manera de riure? En Xuriguera i en Faixedes fan un humor rural des que van començar, i ens explicaran quina és la seva experiència. </desc>
+    <category>ALTRES</category>
   </programme>
 </tv>
