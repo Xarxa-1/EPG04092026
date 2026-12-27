@@ -3,40 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227070000 +0100" channel="tv3uhd.cat" stop="20261227093323 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261227153906 +0100" channel="tv3uhd.cat" stop="20261227172132 +0100">
+    <title>Tarda de cine</title>
+    <sub-title>Apnea</sub-title>
+    <desc>En Victor Ballhofer i en Sandro Altstätten, amics i copropietaris d'una escola de busseig, treuen el cadàver de la Daria Ballhofer del fons del llac de Constança. Tots els indicis fan sospitar d'un assassinat, i tant la Marlene com la Sina, mare i germana de la víctima, pensen que en Victor, el marit, n'és el culpable. Però les aparences poden enganyar i la investigació recorrerà molts camins diferents abans d'arribar a la resolució del cas.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261227093323 +0100" channel="tv3uhd.cat" stop="20261227095625 +0100">
-    <title>Néixer de nou</title>
-    <sub-title>L'esperit de Nadal</sub-title>
-    <desc>El Nadal de Jesús, més que una data concreta, que ho és, és també una espiritualitat. Per Nadal recordem la iniciativa de Déu a favor de la humanitat. Una iniciativa que, a més de ser un fet històric, és una realitat present en el nostre dia a dia. Tot va començar d'aquesta manera... ho poden veure diumenge 27 de desembre del 2026</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261227172132 +0100" channel="tv3uhd.cat" stop="20261227185652 +0100">
+    <title>Tarda de cine</title>
+    <sub-title>- El Messies</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227070000 +0100" channel="tvi.cat" stop="20261227093323 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261227153528 +0100" channel="tvi.cat" stop="20261227170137 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>La dona del segle</sub-title>
+    <desc>LA DONA DEL SEGLEProductores: Televisió de Catalunya, Distinto Films, RTVE, en coproducció amb Voramar Films i À Punt Mèdia, amb el suport del Departament de Cultura de la Generalitat de Catalunya. 2018Directora: Sílvia QuerProductora : Miriam PortéProductors executius : Gerard Marginedas, Pedro PastorProductors executius TVC: Oriol Sala-Patau i Cruz RodríguezProductotora Executiva RTVE: Maite PisoneroProductora Executiva À Punt Media: Ana AlemanyGuió: Margarita MelgarBasat en la novel·la ' la mujer del siglo' de Margarita MelgarDirector de fotografia : David ValldepérezComposició musical : Òscar SenénIntèrprets : Elena Martín ( Consuelo Deulofeu i Consuelo Musa), Nora Navas (Clara Morgadas ), Bruna Cusí (Teresa Pou ), Àlex Monner (Lluís Martí) ) Julio Manrique (Isidre Nonell) , Maria Morato (Antònia Pairó), Javier Beltrán (Juli Vallmitjana), Pablo Derqui (Faustino Morgadas)Als magatzems El Siglo, el paradís del luxe de la Barcelona del 1919, s'inaugura l'exposició d'Isidre Nonell, el pintor dels marginats, una aposta atrevida i polèmica de Clara Morgadas, la directora de l'establiment. Per error, confonen Consuelo Deulofeu amb una de les dependentes. La jove se'n surt tan bé d'aquest malentès que li acaben oferint feina. Però hi ha un problema: les ' sigleres ' són noies de casa bona, i ella és una òrfena a qui van abandonar a la Casa de la Caritat. La Consuelo no vol rendir-se sense intentar-ho i demana la seva documentació a la monja de l'orfenat. És llavors quan descobreix que és gitana i, per tant, mai podrà treballar a El Siglo. Acudeix al Sindicat de l'Agulla i demana a la seva companya d'orfenat Teresa Pou que li deixi la seva documentació a canvi d'una part del sou que rebrà a El Siglo. La Teresa accepta: és el moment de la vaga de la Canadenca i tothom passa necessitat. La Consuelo entra a treballar a El Siglo. </desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261227093323 +0100" channel="tvi.cat" stop="20261227095625 +0100">
-    <title>Néixer de nou</title>
-    <sub-title>L'esperit de Nadal</sub-title>
-    <desc>El Nadal de Jesús, més que una data concreta, que ho és, és també una espiritualitat. Per Nadal recordem la iniciativa de Déu a favor de la humanitat. Una iniciativa que, a més de ser un fet històric, és una realitat present en el nostre dia a dia. Tot va començar d'aquesta manera... ho poden veure diumenge 27 de desembre del 2026</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261227170137 +0100" channel="tvi.cat" stop="20261227175421 +0100">
+    <title>Temps de silenci</title>
+    <sub-title>Germans</sub-title>
+    <desc>La democràcia es posa en marxa. Lentament. Nous temps i nous costums. Els qui estaven acostumats a fer i desfer veuen ara com els que callaven ja no estan disposats a seguir-ho fent. En Francesc Xavier assisteix atònit a uns esdeveniments que no podia ni sospitar. I en Llorenç i la Isabel comencen a fer balanç de les seves vides...</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261227070000 +0100" channel="324.cat" stop="20261227100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261227143000 +0100" channel="324.cat" stop="20261227163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227100000 +0100" channel="324.cat" stop="20261227120000 +0100">
+  <programme start="20261227163000 +0100" channel="324.cat" stop="20261227183000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227074048 +0100" channel="esport3.cat" stop="20261227092912 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel Premier Sant Jordi / Final femenina</sub-title>
-    <desc>Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. </desc>
+  <programme start="20261227153157 +0100" channel="esport3.cat" stop="20261227162809 +0100">
+    <title>Tenis taula</title>
+    <sub-title>Trofeu Ciutat de Barcelona 2026</sub-title>
+    <desc>Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261227092912 +0100" channel="esport3.cat" stop="20261227095031 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261227162809 +0100" channel="esport3.cat" stop="20261227175500 +0100">
+    <title>E3</title>
+    <sub-title>Merckx</sub-title>
+    <desc>BCN Sports Film 2026 Menció especial del jurat. A través d'imatges d'arxiu i entrevistes, el documental repassa la trajectòria d'Eddy Merckx, el ciclista belga que va dominar el ciclisme mundial entre el 1967 i el 1975. Un retrat esportiu i humà d'un campió insaciable que, amb la seva obsessió per la victòria, va despertar tanta admiració com animadversió.</desc>
+    <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227084126 +0100" channel="sx3.cat" stop="20261227085237 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla salva la Cursa d'Alcaldes</sub-title>
-    <desc>Ja arriba la cursa d'alcaldes anual, i l'alcalde Humdinger té un pla malèvol per mirar de guanyar fent trampes.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261227154334 +0100" channel="sx3.cat" stop="20261227155604 +0100">
+    <title>Els secrets de Gaudí</title>
+    <sub-title>Els secrets de la llum: La Pedrera</sub-title>
+    <desc>Ens endinsem en un dels edificis de Gaudí que amaga més secrets, i molts tenen a veure amb la llum. És la Casa Milà, coneguda popularment amb el nom de la Pedrera. Així la van anomenar els primers que la van veure. Van caldre sis mil blocs de pedra per fer-la! Realment és l'edifici més diferent que hem vist en tota la sèrie. No us perdeu tots els secrets que s'amaguen a la coberta de l'edifici. En aquest capítol us en desvelem tots els secrets.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261227085237 +0100" channel="sx3.cat" stop="20261227090310 +0100">
-    <title>La Patrulla Peluda</title>
-    <sub-title>La Patrulla i el botí d'un bandit</sub-title>
-    <desc>Quan en Ryder troba el mapa d'un tresor enterrat, l'alcalde Humdinger n'aconsegueix una còpia i se'n va a buscar-lo per quedar-se'l.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261227155604 +0100" channel="sx3.cat" stop="20261227160943 +0100">
+    <title>Els secrets de Gaudí</title>
+    <sub-title>Els secrets de la forma: Cripta de la Colònia Güell i Sagrada Família</sub-title>
+    <desc>Les formes de l'arquitectura de Gaudí no són mai gratuïtes, sempre tenen una raó de ser. Amb Gaudí, res és perquè sí. Visitem la cripta de la colònia Güell i la Sagrada Família i descobrim que tot el que Gaudí va experimentar a la colònia ho va poder posar en pràctica després.Veurem de ben a prop les maquetes penjades del sostre que utilitzava Gaudí per crear els seus edificis. Els seus somnis no van tenir límits.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261227083955 +0100" channel="c33.cat" stop="20261227092358 +0100">
-    <title>Estàs igual!</title>
-    <sub-title>Les ovelles negres</sub-title>
-    <desc>El 2001, un grup de joves es coneixen a l'internat PIVE de Tona (Osona). No són precisament bons estudiants i ningú del seu entorn no sembla que aposti pel seu futur. Ningú, tret del seu tutor, que, a còpia d'esforç i d'originalitat, aconseguirà que aquestes 'ovelles negres' triomfin en el festival escolar d'aquell any. El número guanyador: una coreografia inspirada en la pel·lícula 'Sister Act'. Marc Carré, que té 36 anys i dirigeix una empresa pròpia, vol retrobar-se amb els seus amics i saber si al llarg de les seves vides han aconseguit treure's l'etiqueta d''ovelles negres'.</desc>
-    <category>ALTRES</category>
+  <programme start="20261227151432 +0100" channel="c33.cat" stop="20261227162724 +0100">
+    <title>Còmics</title>
+    <sub-title>Eugenio</sub-title>
+    <desc>Els seus acudits continuen d'actualitat gràcies, sobretot, a internet i les xarxes socials, molts anys després de triomfar amb les actuacions en locals i teatres, amb els cassettes i en aparicions televisives. Ningú ha explicat mai com ell les seves històries absurdes basades en l'observació de la realitat quotidiana. Repassem els millors acudits i, de la mà del seu fill, coneixem aspectes desconeguts de la seva vida personal</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
-  <programme start="20261227092358 +0100" channel="c33.cat" stop="20261227101315 +0100">
-    <title>De bon humor</title>
-    <sub-title>Riem tots del mateix?</sub-title>
-    <desc>Hi ha qui diu que el sentit de l'humor dels homes i de les dones és molt diferent. Sí? Segur? Des de petits als nens i les nenes els fan gràcia acudits i bromes diferents? Hi ha algun component biològic que fa que el sentit de l'humor masculí i femení sigui diferent o aquesta realitat es deu exclusivament a factors culturals?Amb dues de les actrius còmiques més divertides del moment, Agnès Busquets i Mireia Portas, parlarem del que els fa riure a elles i també parlarem... d'homes.I amb l'humorista més gamberro i irreverent, en Toni Moog, parlarem de noies i... Ep! També parlarem dels acudits verds... perquè... tenen colors els acudits?També sembla que, a mesura que ens fem grans, ens tornem més rondinaires i perdem el sentit de l'humor. Amb l'actor Joan Pera veurem què hi ha de cert en això, i què s'ha de fer per riure amb ganes a la tercera edat.I l'altre tòpic és el que diu que l'humor als pobles petits és diferent del de les grans ciutats. Humor urbanita versus humor de poble. L'entorn on vivim condiciona la nostra manera de riure? En Xuriguera i en Faixedes fan un humor rural des que van començar, i ens explicaran quina és la seva experiència. </desc>
-    <category>ALTRES</category>
+  <programme start="20261227162724 +0100" channel="c33.cat" stop="20261227173409 +0100">
+    <title>Còmics</title>
+    <sub-title>Tricicle</sub-title>
+    <desc>Com es poden dir tantes coses sense pronunciar ni una paraula? Joan Gràcia, Carles Sans i Paco Mir encarnen la universalitat de l'humor gestual ple de tendresa i de dobles sentits, que juga amb l'absurd però que alhora es pot reconèixer en la quotidianitat de tothom. El programa recrea alguns dels seus números més coneguts, per a la qual cosa ha reunit un trio de mims ocasionals insòlit i sorprenent</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
 </tv>
