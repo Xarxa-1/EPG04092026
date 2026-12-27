@@ -3,40 +3,36 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227153906 +0100" channel="tv3uhd.cat" stop="20261227172132 +0100">
-    <title>Tarda de cine</title>
-    <sub-title>Apnea</sub-title>
-    <desc>En Victor Ballhofer i en Sandro Altstätten, amics i copropietaris d'una escola de busseig, treuen el cadàver de la Daria Ballhofer del fons del llac de Constança. Tots els indicis fan sospitar d'un assassinat, i tant la Marlene com la Sina, mare i germana de la víctima, pensen que en Victor, el marit, n'és el culpable. Però les aparences poden enganyar i la investigació recorrerà molts camins diferents abans d'arribar a la resolució del cas.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261227200000 +0100" channel="tv3uhd.cat" stop="20261227205000 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227172132 +0100" channel="tv3uhd.cat" stop="20261227185652 +0100">
-    <title>Tarda de cine</title>
-    <sub-title>- El Messies</sub-title>
+  <programme start="20261227205000 +0100" channel="tv3uhd.cat" stop="20261227225819 +0100">
+    <title>Bàsquet</title>
+    <sub-title>- Barça-R. Madrid / Lliga / J14</sub-title>
     <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227153528 +0100" channel="tvi.cat" stop="20261227170137 +0100">
-    <title>Pel·lícula</title>
-    <sub-title>La dona del segle</sub-title>
-    <desc>LA DONA DEL SEGLEProductores: Televisió de Catalunya, Distinto Films, RTVE, en coproducció amb Voramar Films i À Punt Mèdia, amb el suport del Departament de Cultura de la Generalitat de Catalunya. 2018Directora: Sílvia QuerProductora : Miriam PortéProductors executius : Gerard Marginedas, Pedro PastorProductors executius TVC: Oriol Sala-Patau i Cruz RodríguezProductotora Executiva RTVE: Maite PisoneroProductora Executiva À Punt Media: Ana AlemanyGuió: Margarita MelgarBasat en la novel·la ' la mujer del siglo' de Margarita MelgarDirector de fotografia : David ValldepérezComposició musical : Òscar SenénIntèrprets : Elena Martín ( Consuelo Deulofeu i Consuelo Musa), Nora Navas (Clara Morgadas ), Bruna Cusí (Teresa Pou ), Àlex Monner (Lluís Martí) ) Julio Manrique (Isidre Nonell) , Maria Morato (Antònia Pairó), Javier Beltrán (Juli Vallmitjana), Pablo Derqui (Faustino Morgadas)Als magatzems El Siglo, el paradís del luxe de la Barcelona del 1919, s'inaugura l'exposició d'Isidre Nonell, el pintor dels marginats, una aposta atrevida i polèmica de Clara Morgadas, la directora de l'establiment. Per error, confonen Consuelo Deulofeu amb una de les dependentes. La jove se'n surt tan bé d'aquest malentès que li acaben oferint feina. Però hi ha un problema: les ' sigleres ' són noies de casa bona, i ella és una òrfena a qui van abandonar a la Casa de la Caritat. La Consuelo no vol rendir-se sense intentar-ho i demana la seva documentació a la monja de l'orfenat. És llavors quan descobreix que és gitana i, per tant, mai podrà treballar a El Siglo. Acudeix al Sindicat de l'Agulla i demana a la seva companya d'orfenat Teresa Pou que li deixi la seva documentació a canvi d'una part del sou que rebrà a El Siglo. La Teresa accepta: és el moment de la vaga de la Canadenca i tothom passa necessitat. La Consuelo entra a treballar a El Siglo. </desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261227200000 +0100" channel="tvi.cat" stop="20261227204456 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227170137 +0100" channel="tvi.cat" stop="20261227175421 +0100">
-    <title>Temps de silenci</title>
-    <sub-title>Germans</sub-title>
-    <desc>La democràcia es posa en marxa. Lentament. Nous temps i nous costums. Els qui estaven acostumats a fer i desfer veuen ara com els que callaven ja no estan disposats a seguir-ho fent. En Francesc Xavier assisteix atònit a uns esdeveniments que no podia ni sospitar. I en Llorenç i la Isabel comencen a fer balanç de les seves vides...</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261227204456 +0100" channel="tvi.cat" stop="20261227223735 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Suro</sub-title>
+    <desc>Coproducció de Lastor Media, Malmo Pictures, Nocturna Pictures i Irusoin, amb la participació de Televisió de Catalunya, TVE, Movistar +, Filmin i amb el finançament de l'ICAA, l'ICEC, Media i l'Ajuntament de Figueres.Guió i direcció: Mikel Gurrea. Co-guionista: Francisco Kosterlitz. Direcció de fotografia: Julián Elizalde. Música original: Clara Aguilar. Intèrprets: Vicky Luengo (Helena), Pol López (Ivan), Ilyass El Ouahdani (Karim), Josep Estragués 'Pitu' (Enric), David Parcet (Maurici), Vicente Botella (Chema), Josep Maria Gómez (Manel)SINOPSIS L'Helena i l'Ivan es proposen construir una nova vida envoltats de suros, però els seus diferents punts de vista sobre com viure a la terra emergeixen, desafiant el seu futur com a parella. </desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261227143000 +0100" channel="324.cat" stop="20261227163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261227200000 +0100" channel="324.cat" stop="20261227215000 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261227163000 +0100" channel="324.cat" stop="20261227183000 +0100">
+  <programme start="20261227215000 +0100" channel="324.cat" stop="20261227230000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,46 +40,43 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227153157 +0100" channel="esport3.cat" stop="20261227162809 +0100">
-    <title>Tenis taula</title>
-    <sub-title>Trofeu Ciutat de Barcelona 2026</sub-title>
-    <desc>Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
+  <programme start="20261227201500 +0100" channel="esport3.cat" stop="20261227205032 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Prèvia Barça-R. Madrid / Lliga / J14</sub-title>
+    <desc>Els partits de la Lliga Endesa masculina de bàsquet a TV3, Esport3 i 3Cat.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261227162809 +0100" channel="esport3.cat" stop="20261227175500 +0100">
-    <title>E3</title>
-    <sub-title>Merckx</sub-title>
-    <desc>BCN Sports Film 2026 Menció especial del jurat. A través d'imatges d'arxiu i entrevistes, el documental repassa la trajectòria d'Eddy Merckx, el ciclista belga que va dominar el ciclisme mundial entre el 1967 i el 1975. Un retrat esportiu i humà d'un campió insaciable que, amb la seva obsessió per la victòria, va despertar tanta admiració com animadversió.</desc>
+  <programme start="20261227205032 +0100" channel="esport3.cat" stop="20261227211904 +0100">
+    <title>Espòiler</title>
+    <desc>'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
     <category>REPORTATGES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227154334 +0100" channel="sx3.cat" stop="20261227155604 +0100">
-    <title>Els secrets de Gaudí</title>
-    <sub-title>Els secrets de la llum: La Pedrera</sub-title>
-    <desc>Ens endinsem en un dels edificis de Gaudí que amaga més secrets, i molts tenen a veure amb la llum. És la Casa Milà, coneguda popularment amb el nom de la Pedrera. Així la van anomenar els primers que la van veure. Van caldre sis mil blocs de pedra per fer-la! Realment és l'edifici més diferent que hem vist en tota la sèrie. No us perdeu tots els secrets que s'amaguen a la coberta de l'edifici. En aquest capítol us en desvelem tots els secrets.</desc>
-    <category>ALTRES</category>
+  <programme start="20261227191827 +0100" channel="sx3.cat" stop="20261227205952 +0100">
+    <title>El detectiu Conan: el fantasma de Baker Street</title>
+    <sub-title>El detectiu Conan: El fantasma de Baker Street</sub-title>
+    <desc>EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261227155604 +0100" channel="sx3.cat" stop="20261227160943 +0100">
-    <title>Els secrets de Gaudí</title>
-    <sub-title>Els secrets de la forma: Cripta de la Colònia Güell i Sagrada Família</sub-title>
-    <desc>Les formes de l'arquitectura de Gaudí no són mai gratuïtes, sempre tenen una raó de ser. Amb Gaudí, res és perquè sí. Visitem la cripta de la colònia Güell i la Sagrada Família i descobrim que tot el que Gaudí va experimentar a la colònia ho va poder posar en pràctica després.Veurem de ben a prop les maquetes penjades del sostre que utilitzava Gaudí per crear els seus edificis. Els seus somnis no van tenir límits.</desc>
-    <category>ALTRES</category>
+  <programme start="20261227205952 +0100" channel="sx3.cat" stop="20261227212045 +0100">
+    <title>Els germans Kratt</title>
+    <sub-title>Peixos martell</sub-title>
+    <desc>L'Aviva i el Chris endrecen i fan inventari dels discos de poder animal a la coberta de la Tortuga, quan el Martin veu un peix martell. De l'emoció tira sense voler tots els discos al mar. Els germans s'adonen de seguida que l'única manera de recuperar-los és fent servir el poder de peix martell.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261227151432 +0100" channel="c33.cat" stop="20261227162724 +0100">
+  <programme start="20261227195335 +0100" channel="c33.cat" stop="20261227205940 +0100">
     <title>Còmics</title>
-    <sub-title>Eugenio</sub-title>
-    <desc>Els seus acudits continuen d'actualitat gràcies, sobretot, a internet i les xarxes socials, molts anys després de triomfar amb les actuacions en locals i teatres, amb els cassettes i en aparicions televisives. Ningú ha explicat mai com ell les seves històries absurdes basades en l'observació de la realitat quotidiana. Repassem els millors acudits i, de la mà del seu fill, coneixem aspectes desconeguts de la seva vida personal</desc>
+    <sub-title>+ de 30 anys rient</sub-title>
+    <desc>Des dels seus orígens, fa més de 30 anys, TV3 ha inclòs molt humor a la graella de programació: del 'Filiprim' al 'Polònia', passant pel 'Sense títol' o 'Una altra cosa', 'Persones humanes', 'Malalts de tele' i sèries com 'Plats bruts'. El programa reviu molts dels millors moments dels espais d'humor de la cadena i reuneix en l'escenari alguns dels protagonistes d'una sèrie mítica... acompanyats per altres personatges que no s'haurien imaginat mai que podrien participar en un dels seus capítols</desc>
     <category>GAGS. HUMOR</category>
   </programme>
-  <programme start="20261227162724 +0100" channel="c33.cat" stop="20261227173409 +0100">
-    <title>Còmics</title>
-    <sub-title>Tricicle</sub-title>
-    <desc>Com es poden dir tantes coses sense pronunciar ni una paraula? Joan Gràcia, Carles Sans i Paco Mir encarnen la universalitat de l'humor gestual ple de tendresa i de dobles sentits, que juga amb l'absurd però que alhora es pot reconèixer en la quotidianitat de tothom. El programa recrea alguns dels seus números més coneguts, per a la qual cosa ha reunit un trio de mims ocasionals insòlit i sorprenent</desc>
-    <category>GAGS. HUMOR</category>
+  <programme start="20261227205940 +0100" channel="c33.cat" stop="20261227210208 +0100">
+    <title>SENSE FI CANAL 33</title>
+    <desc>Sense Descripció</desc>
   </programme>
 </tv>
