@@ -3,40 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261228010000 +0100" channel="tv3uhd.cat" stop="20261228040000 +0100">
+  <programme start="20261228100000 +0100" channel="tv3uhd.cat" stop="20261228120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228040000 +0100" channel="tv3uhd.cat" stop="20261228044453 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>Bullfrog Electric Blues Experience</sub-title>
-    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <category>JAZZ</category>
+  <programme start="20261228120000 +0100" channel="tv3uhd.cat" stop="20261228140000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261228010000 +0100" channel="tvi.cat" stop="20261228040000 +0100">
+  <programme start="20261228100000 +0100" channel="tvi.cat" stop="20261228120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228040000 +0100" channel="tvi.cat" stop="20261228044453 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>Bullfrog Electric Blues Experience</sub-title>
-    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <category>JAZZ</category>
+  <programme start="20261228120000 +0100" channel="tvi.cat" stop="20261228122531 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261228010000 +0100" channel="324.cat" stop="20261228060000 +0100">
+  <programme start="20261228100000 +0100" channel="324.cat" stop="20261228120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228060000 +0100" channel="324.cat" stop="20261228070000 +0100">
+  <programme start="20261228120000 +0100" channel="324.cat" stop="20261228140000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,44 +42,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261228015752 +0100" channel="esport3.cat" stop="20261228035211 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc>Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77). </desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261228111050 +0100" channel="esport3.cat" stop="20261228114948 +0100">
+    <title>La Mar de Bé</title>
+    <sub-title>Helsa</sub-title>
+    <desc>Helsa és el nom de la primera embarcació on pujarà en Quim Casellas per entrar en contacte amb l'ofici de pescador. Acompanyat d'en Joan Massaguer, patró i pescador de l'embarcació, descobrirà els secrets de la pesca de tresmall i les propietats de la sèpia. També parlarà amb en Pere Estradera, president del Grup d'Acció Local Pesquer de la Costa Brava (GALP) per conèixer com s'organitzen els pescadors i les pescadores del nostre territori. I acabarà a la cuina preparant una recepta per llepar-nos els dits: 'ceviche' de sèpia amb llet de tigre, esponja de blat de moro i pols de quicos. </desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261228035211 +0100" channel="esport3.cat" stop="20261228040559 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261228114948 +0100" channel="esport3.cat" stop="20261228122837 +0100">
+    <title>La Mar de Bé</title>
+    <sub-title>Palandriu</sub-title>
+    <desc>L'escamarlà és el producte estrella de la confraria de Llançà i, durant els mesos d'estiu, és una de les confraries de Catalunya que més treballa amb aquesta espècie. En aquest capítol, en Quim Casellas viurà una autèntica jornada de pesca d'escamarlans a bord del Palandriu amb el seu patró i armador, en Xavi Roquer. Sens dubte, els escamarlans seran els protagonistes de la proposta culinària d'en Quim, que serà original i amb un toc asiàtic: shabu shabu d'escamarlans i rap amb verdures de primavera. </desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261228033501 +0100" channel="sx3.cat" stop="20261228034501 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>El gran agraïment</sub-title>
-    <desc>En l'aventura poptàstica d'avui, els amics li fan una festa fantàstica a la Mà Amiga! Però, amb tantes coses per fer, la Phoebe sabrà treballar amb els seus amics per preparar-ho tot a temps?</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261228112006 +0100" channel="sx3.cat" stop="20261228125724 +0100">
+    <title>Les aventures de Tintín: El secret de l'Unicorn</title>
+    <desc>El curiós i insaciable jove periodista Tintín i el seu lleial gos Milú descobreixen que la maqueta d'un vaixell conté un gran secret. Arrossegat per un misteri centenari, en Tintín es troba en el punt de mira d'Ivan Ivanovitch Sakharine, un diabòlic malvat que es pensa que en Tintín ha robat un valuós tresor vinculat a un cruel pirata anomenat Rackham el Roig. Amb l'ajuda del seu gos Milú, el mordaç i rondinaire capità Haddock i els maldestres detectius Hernández i Fernández, en Tintín viatjarà per mig món, sempre més astut i a un pas per davant dels seus enemics, en una persecució per trobar el lloc on finalment descansa l'Unicorn, un vaixell enfonsat que pot contenir la clau d'una abundosa fortuna... i d'una antiga maledicció.</desc>
+    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261228034501 +0100" channel="sx3.cat" stop="20261228035506 +0100">
-    <title>Pop, la ciutat de paper</title>
-    <sub-title>La pel·lícula d'en Zip</sub-title>
-    <desc>A l'aventura poptàstica d'avui, els amics volen fer les seves pròpies pel·lícules, però a en Zip li costa pensar una idea. Podrà fer la pel·lícula a temps per la gran nit de cinema?</desc>
+  <programme start="20261228125724 +0100" channel="sx3.cat" stop="20261228131949 +0100">
+    <title>El detectiu Conan</title>
+    <sub-title>La superfície de l'aigua cristal·lina (primera part)</sub-title>
+    <desc>En Kogoro, la Ran i en Conan han anat a un poble de pescadors de la prefectura de Kyoto a investigar un cas d'assassinat. La víctima ha aparegut amb els cabells blancs i acompanyada d'uns objectes que fan pensar que el cas està relacionat amb la llegenda de l'Urashima Taro.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261228025530 +0100" channel="c33.cat" stop="20261228042422 +0100">
-    <title>McCurry, la recerca del color</title>
-    <desc>SINOPSI McCURRY, THE PURSUIT OF COLORMcCURRY, LA RECERCA DEL COLOR'McCurry, la recerca del color' és el primer retrat íntim d'un dels narradors visuals més cèlebres dels nostres temps, molt conegut per la seva famosa fotografia de la noia afganesa. El documental descriu el recorregut vital i professional del fotògraf Steve McCurry, des d'una infància difícil i traumàtica fins que va descobrir la vocació de fotògraf que el va impulsar a viatjar pel món gairebé sempre sol, fent fotografies que descriuen la complexitat de la vida humana. Les entrevistes exclusives amb familiars, amics, col·legues i amb el mateix fotògraf, donen vida a les històries que hi ha darrere d'algunes de les fotografies més icòniques del segle XX.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261228105638 +0100" channel="c33.cat" stop="20261228112504 +0100">
+    <title>Òpera en texans</title>
+    <sub-title>Rigoletto</sub-title>
+    <desc>Ja la tenim aquí. 'La donna è mobile'. El 'hit' més famós de tota la història de la música, de 400 anys d'òpera. 'Òpera en texans' munta un karaoke popular al parc de la Ciutadella. També presenta la versió sorprenent que n'han fet els Pepet i Marieta. Però 'Rigoletto' és molt més que 'La donna è mobile'. És un drama colossal, el drama d'un pare esguerrat que fa tot el possible per defensar la seva filla. Una òpera magnífica que obliga Verdi a transformar la manera d'escriure les òperes.</desc>
+    <category>ÒPERA</category>
   </programme>
-  <programme start="20261228042422 +0100" channel="c33.cat" stop="20261228051203 +0100">
-    <title>La Renaixença</title>
-    <sub-title>L'estetoscopi</sub-title>
-    <desc>L'estetoscopi té dos punts de vista: l'estri que porten els metges penjats al coll com qui porta un collaret o aquell aparell que et posen a l'esquena o a la panxa que et fa fotre un salt de tan fred que està. Ens visita Ypnosi, un grup que a les xarxes es descriu com a post eroski psycho funk. No sabem què és, però semblen simpàtics. Interpreten 'La història', amb Arnau Tordera i Laia Glück. A 'Històries per passejar el gos', portem la Lluna a l'incendi del circ de Niterói (el Brasil), el 1961.</desc>
+  <programme start="20261228112504 +0100" channel="c33.cat" stop="20261228120204 +0100">
+    <title>QuèQui</title>
+    <sub-title>Tinc gana o m'ho sembla?</sub-title>
+    <desc>L'obesitat és una malaltia crònica que ha esdevingut epidèmia. Descobrirem un nou medicament per combatre-la i parlarem de gana i sacietat amb el cuiner Arnau París.</desc>
     <category>ALTRES</category>
   </programme>
 </tv>
