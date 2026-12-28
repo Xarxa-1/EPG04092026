@@ -3,38 +3,37 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261228100000 +0100" channel="tv3uhd.cat" stop="20261228120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261228210000 +0100" channel="tv3uhd.cat" stop="20261228220557 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228120000 +0100" channel="tv3uhd.cat" stop="20261228140000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261228220557 +0100" channel="tv3uhd.cat" stop="20261228230651 +0100">
+    <title>El Foraster</title>
+    <sub-title>Capafonts</sub-title>
+    <desc>Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.</desc>
+    <category>VARIETATS</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261228100000 +0100" channel="tvi.cat" stop="20261228120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261228210000 +0100" channel="tvi.cat" stop="20261228220557 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228120000 +0100" channel="tvi.cat" stop="20261228122531 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261228220557 +0100" channel="tvi.cat" stop="20261228230651 +0100">
+    <title>El Foraster</title>
+    <sub-title>Capafonts</sub-title>
+    <desc>Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.</desc>
+    <category>VARIETATS</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261228100000 +0100" channel="324.cat" stop="20261228120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261228210000 +0100" channel="324.cat" stop="20261228230000 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228120000 +0100" channel="324.cat" stop="20261228140000 +0100">
+  <programme start="20261228230000 +0100" channel="324.cat" stop="20261229003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,45 +41,44 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261228111050 +0100" channel="esport3.cat" stop="20261228114948 +0100">
-    <title>La Mar de Bé</title>
-    <sub-title>Helsa</sub-title>
-    <desc>Helsa és el nom de la primera embarcació on pujarà en Quim Casellas per entrar en contacte amb l'ofici de pescador. Acompanyat d'en Joan Massaguer, patró i pescador de l'embarcació, descobrirà els secrets de la pesca de tresmall i les propietats de la sèpia. També parlarà amb en Pere Estradera, president del Grup d'Acció Local Pesquer de la Costa Brava (GALP) per conèixer com s'organitzen els pescadors i les pescadores del nostre territori. I acabarà a la cuina preparant una recepta per llepar-nos els dits: 'ceviche' de sèpia amb llet de tigre, esponja de blat de moro i pols de quicos. </desc>
-    <category>ALTRES</category>
+  <programme start="20261228213428 +0100" channel="esport3.cat" stop="20261228220321 +0100">
+    <title>Espòiler</title>
+    <desc>'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
+    <category>REPORTATGES</category>
   </programme>
-  <programme start="20261228114948 +0100" channel="esport3.cat" stop="20261228122837 +0100">
-    <title>La Mar de Bé</title>
-    <sub-title>Palandriu</sub-title>
-    <desc>L'escamarlà és el producte estrella de la confraria de Llançà i, durant els mesos d'estiu, és una de les confraries de Catalunya que més treballa amb aquesta espècie. En aquest capítol, en Quim Casellas viurà una autèntica jornada de pesca d'escamarlans a bord del Palandriu amb el seu patró i armador, en Xavi Roquer. Sens dubte, els escamarlans seran els protagonistes de la proposta culinària d'en Quim, que serà original i amb un toc asiàtic: shabu shabu d'escamarlans i rap amb verdures de primavera. </desc>
-    <category>ALTRES</category>
+  <programme start="20261228220321 +0100" channel="esport3.cat" stop="20261228225902 +0100">
+    <title>Un dia inesperat</title>
+    <desc>L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261228112006 +0100" channel="sx3.cat" stop="20261228125724 +0100">
-    <title>Les aventures de Tintín: El secret de l'Unicorn</title>
-    <desc>El curiós i insaciable jove periodista Tintín i el seu lleial gos Milú descobreixen que la maqueta d'un vaixell conté un gran secret. Arrossegat per un misteri centenari, en Tintín es troba en el punt de mira d'Ivan Ivanovitch Sakharine, un diabòlic malvat que es pensa que en Tintín ha robat un valuós tresor vinculat a un cruel pirata anomenat Rackham el Roig. Amb l'ajuda del seu gos Milú, el mordaç i rondinaire capità Haddock i els maldestres detectius Hernández i Fernández, en Tintín viatjarà per mig món, sempre més astut i a un pas per davant dels seus enemics, en una persecució per trobar el lloc on finalment descansa l'Unicorn, un vaixell enfonsat que pot contenir la clau d'una abundosa fortuna... i d'una antiga maledicció.</desc>
-    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
-  </programme>
-  <programme start="20261228125724 +0100" channel="sx3.cat" stop="20261228131949 +0100">
+  <programme start="20261228215908 +0100" channel="sx3.cat" stop="20261228222133 +0100">
     <title>El detectiu Conan</title>
     <sub-title>La superfície de l'aigua cristal·lina (primera part)</sub-title>
     <desc>En Kogoro, la Ran i en Conan han anat a un poble de pescadors de la prefectura de Kyoto a investigar un cas d'assassinat. La víctima ha aparegut amb els cabells blancs i acompanyada d'uns objectes que fan pensar que el cas està relacionat amb la llegenda de l'Urashima Taro.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
+  <programme start="20261228222133 +0100" channel="sx3.cat" stop="20261228224102 +0100">
+    <title>El detectiu Conan</title>
+    <sub-title>La superfície de l'aigua cristal·lina (segona part)</sub-title>
+    <desc>En Kogoro, la Ran i en Conan han anat a un poble de pescadors de la prefectura de Kyoto a investigar un cas d'assassinat que sembla estar relacionat amb la llegenda de l'Urashima Taro. Mentre investiguen, troben morta una de les sospitoses.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261228105638 +0100" channel="c33.cat" stop="20261228112504 +0100">
-    <title>Òpera en texans</title>
-    <sub-title>Rigoletto</sub-title>
-    <desc>Ja la tenim aquí. 'La donna è mobile'. El 'hit' més famós de tota la història de la música, de 400 anys d'òpera. 'Òpera en texans' munta un karaoke popular al parc de la Ciutadella. També presenta la versió sorprenent que n'han fet els Pepet i Marieta. Però 'Rigoletto' és molt més que 'La donna è mobile'. És un drama colossal, el drama d'un pare esguerrat que fa tot el possible per defensar la seva filla. Una òpera magnífica que obliga Verdi a transformar la manera d'escriure les òperes.</desc>
-    <category>ÒPERA</category>
+  <programme start="20261228213524 +0100" channel="c33.cat" stop="20261228220734 +0100">
+    <title>Jet lag</title>
+    <sub-title>Projeccions</sub-title>
+    <desc>Projeccions Guió: Lluís LlortTots, excepte la Carla, decideixen passar el cap de setmana junts amb les criatures a la muntanya però la seva intenció es veu frustrada per culpa del mal temps que farà que l'hagin de passar igualment junts però a casa. Les diferents maneres d'educar i les projeccions de cada família sobre els fills farà que el cap de setmana no sigui tan plàcid com havien previst.La Carla es prepara un càsting per una pel·lícula amb l'ajuda de la Diana.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261228112504 +0100" channel="c33.cat" stop="20261228120204 +0100">
-    <title>QuèQui</title>
-    <sub-title>Tinc gana o m'ho sembla?</sub-title>
-    <desc>L'obesitat és una malaltia crònica que ha esdevingut epidèmia. Descobrirem un nou medicament per combatre-la i parlarem de gana i sacietat amb el cuiner Arnau París.</desc>
+  <programme start="20261228220734 +0100" channel="c33.cat" stop="20261228225916 +0100">
+    <title>La Renaixença</title>
+    <sub-title>El trepant</sub-title>
+    <desc>El trepant, la perforadora, 'la Makita', o, simplement, el 'taladro'. Un bon objecte si el fa servir un professional, un infern si l'heu de fer servir sense tenir-ne ni idea. Primer de tot, canviar la broca! I per a què serveix cada broca? No ho sabem. També ens visiten les T de Teatre, mítica companyia teatral que ha portat èxits televisius com 'Jet Lag'. Ara tornen amb 'Magnesi per compassió', una nova sèrie de 3Cat. Per matar-ho del tot, el passeig del gos el fem per un terratrèmol a Lisboa!</desc>
     <category>ALTRES</category>
   </programme>
 </tv>
