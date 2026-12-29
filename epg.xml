@@ -3,79 +3,92 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261229122534 +0100" channel="tv3uhd.cat" stop="20261229124900 +0100">
-    <title>Mr. Bean</title>
-    <sub-title>COMPTE AMB EL NEN, MR. BEAN</sub-title>
-    <desc>Tota la diversió del parc d'atraccions espera a Mr. Bean fins que, inesperadament, es troba amb la feina de cuidar un nen petit. Ell, però, no s'acovarda i es disposa a passar un dia divertit, tot i haver de front a les carreres dels autos de xoc, a uns bolquers voladors i a un cotxe flotant. I encara té temps de guanyar al bingo i perdre un peix de colors. Afortunadament, el seu petit amic surt il.lès d'aquesta aventura i pot tornar amb la seva mare gràcies a un tir amb arc de Mr. Bean.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261229194457 +0100" channel="tv3uhd.cat" stop="20261229210000 +0100">
+    <title>Gala de les estrelles del futbol català</title>
+    <sub-title>Gala de les Estrelles del Futbol Català 2026</sub-title>
+    <desc>14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261229124900 +0100" channel="tv3uhd.cat" stop="20261229132329 +0100">
-    <title>Mr. Bean</title>
-    <sub-title>Bon Nadal Mr. Bean</sub-title>
-    <desc>Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20261229210000 +0100" channel="tv3uhd.cat" stop="20261229220427 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261229122517 +0100" channel="tvi.cat" stop="20261229132329 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261229194457 +0100" channel="tvi.cat" stop="20261229210000 +0100">
+    <title>Gala de les estrelles del futbol català</title>
+    <sub-title>Gala de les Estrelles del Futbol Català 2026</sub-title>
+    <desc>14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
+  <programme start="20261229210000 +0100" channel="tvi.cat" stop="20261229220427 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261229120000 +0100" channel="324.cat" stop="20261229140000 +0100">
+  <programme start="20261229200000 +0100" channel="324.cat" stop="20261229210000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261229140000 +0100" channel="324.cat" stop="20261229143000 +0100">
-    <title>Telenotícies comarques</title>
+  <programme start="20261229210000 +0100" channel="324.cat" stop="20261229230000 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261229121101 +0100" channel="esport3.cat" stop="20261229151028 +0100">
-    <title>Pàdel</title>
-    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261229190000 +0100" channel="esport3.cat" stop="20261229202500 +0100">
+    <title>Tot Costa</title>
+    <sub-title>El Barça torna a la feina amb el dubte de Joan Garcia</sub-title>
+    <desc>El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261229151028 +0100" channel="esport3.cat" stop="20261229153632 +0100">
-    <title>GR Barcelona</title>
-    <sub-title>Miradors que ens miren</sub-title>
-    <desc>'Estem rodejats de miradors silenciosos que només hi són si puges a veure'ls.'Hi ha llocs des d'on es pot contemplar la ciutat en la seva totalitat, sencera, des de les altures. Barcelona té el privilegi de comptar amb miradors impressionants que et descobreixen una realitat plena de matisos. Es començarà veient com desperta el dia des del Mirador del Carmel amb el fotògraf Sergi Periche, es seguirà vigilant el trànsit des de l'helicòpter del Civicat, es repassarà els miradors més coneguts de la ciutat (Colom, el Telefèric del Port, Montjuïc,el mirador de l'aeroport, el Tibidabo, terrasses d'hotels i la torre del rellotge de Gràcia), es pujarà a la teulada de Santa Maria del Mar amb Fra Vicenç, l'organista de la basílica, per presenciar la sintonia de campanes de Ciutat Vella, es farà running per la carretera de les aigües i s'acabarà a l'Observatori Fabra, sopant amb estrelles i mirant la lluna amb el seu telescopi centenari.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261229202500 +0100" channel="esport3.cat" stop="20261229212259 +0100">
+    <title>Bàsquet</title>
+    <sub-title>Kids&amp;Us Manresa-Balkan Botevgrad / Eurocup / J12</sub-title>
+    <desc>El conjunt del Bages defensa la quarta posició del grup, l'última que permet la classificació per als vuitens. Els manresans tenen 5 victòries i 6 derrotes. El Balkan Botevgrad només ha guanyat 2 partits i és el cuer. A Bulgària, els catalans van guanyar 65-76.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261229114443 +0100" channel="sx3.cat" stop="20261229130040 +0100">
-    <title>Col·legues al bosc</title>
-    <desc>COL·LEGUES AL BOSC (Open season)Idioma versió original: anglèsProducció: Sony Pictures, 2006 (Estats Units)Direcció: Roger Allers, Jill Culton i Anthony StacchiDurada: 85 minutsGuió: Steve Bencich i Ron J. FriedmanMúsica: Ramin DjawadiPel·lícula d'animacióBoog és un ós domesticat que viu amb Beth, la dona que se'n cuida. Boog, malgrat que no viu al bosc amb els altres óssos, és feliç, però tot canvia quan coneix Elliot, un cérvol salvatge molt xerraire a qui un caçador ha deixat sense una de les seves banyes.</desc>
-    <category>PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261229195607 +0100" channel="sx3.cat" stop="20261229201705 +0100">
+    <title>InfoK</title>
+    <sub-title>ESPECIAL PAU CASALS</sub-title>
+    <desc>'InfoK' és un informatiu diari infantil i juvenil que s'emet de dilluns a dijous a les 20.00 h. pel Super3, el canal infantil de Televisió de Catalunya, amb una durada de 15 minuts. Està en antena des del 23 d'abril de l'any 2001. Es tracta de la primera iniciativa d'aquest gènere a la televisió catalana i espanyola, inspirada en l'experiència de dos programes molt solvents i de llarga trajectòria com són 'Newsround', de la BBC, i 'Jeugdjournaal' de la cadena holandesa NOS.Les notícies que apareixen a l'InfoK intenten explicar: 1. Què passa al món? 2. Què passa al món dels nens? 3. Què fan els nens. Els continguts es presenten en format de peces breus -les notícies d'actualitat o semiactualitat d'interès per a l'audiència infantil- i en format de reportatge -informacions més elaborades que incorporen un tractament de postproducció i musical més treballat-. Hi ha algunes seccions diàries, com els clips, que són notícies breus i curioses, la previsió meteorològica i el tancament musical. També hi ha d'altres reportatges que tractem amb una certa periodicitat, com les recomanacions de llibres, les propostes d'activitats per fer durant el cap de setmana, les notícies explicades per l'anomenat nen-reporter i les crides a la participació (que inclouen enviament de fotos, vídeos o textos per part dels telespectadors). Equip:Direcció i presentació: Núria VilanovaProducció: Núria ViolanRealització: Marta TobajasCap d'edició: Jordi AguileraRedacció: Anna Arboix, Alaaddine Azzouzi, Nuria Casals, Oriol Company i Miquel PirisAjudant de realització: Javi GascónPostproducció vídeo: Lluís Xufré i Bep DomínguezGrafisme: Pep PresasProducció Executiva: Blanca Cot</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261229130040 +0100" channel="sx3.cat" stop="20261229132305 +0100">
-    <title>El detectiu Conan</title>
-    <sub-title>A la recerca del fantasma del gegant</sub-title>
-    <desc>Els membres de la Lliga de Detectius Júnior ajuden a trobar una gateta que s'ha perdut. Sense voler es converteixen en els testimonis d'una coartada en un cas d'assassinat. El sospitós diu que va veure un home gegant que ningú més ha vist.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261229201705 +0100" channel="sx3.cat" stop="20261229203910 +0100">
+    <title>Henry Danger</title>
+    <sub-title>Un problema de patates</sub-title>
+    <desc>Quan el pare d'en Henry aconsegueix una nova feina en una fàbrica de patates Frittle, la família s'enfronta a la possibilitat de mudar-se de ciutat.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261229120848 +0100" channel="c33.cat" stop="20261229123912 +0100">
-    <title>Quan arribin els marcians</title>
-    <sub-title>La fi de l'amor i Koko-Jean Davis</sub-title>
-    <desc>REPORTATGE: LA FI DE L'AMOR?En aquest planeta ja tot pot convertir-se en un bé de consum, un producte d'usar i tirar, també l'amor. La tecnologia ens fa més evident que mai que tenim moltíssima oferta per triar, hi ha qui comença témer que alguns ja no sàpiguen com enamorar-se. Ens situem amb un podcast especial de 'Les Golfes' en què Júlia Bacardit i Anna Pazos ens comparteixen lectures. L'artista visual Nataly Prada ens comparteix el seu projecte 'Match Gold', un documental creatiu sorgit a partir de crear-se nou perfils diferents al Tinder. L'assaig poètic de Pol Guasch, el premiat 'La part del foc' evoca l'amor, en diàleg amb les idees del pensador francès Maurice Blanchot. Amb tots ells mirem d'entendre com estimem ara mateix i si ho podrem continuar fent durant gaire temps més.L'ABDUCCIÓ: KOKO-JEAN DAVIS La que va ser cantant dels Excitements, Koko-Jean Davis, arriba amb les seves millors gales a la nau marciana amb un seguit de concerts que portarà el quartet a Barcelona el 10, a Tarragona el 17 i a Lleida el 18 de desembre. CAP DE SETMANA A LA TERRA  Les propostes d'aquesta setmana són: &amp;bull;Concert de Lluc Casares Septet a la Nova Jazz Cava de Terrassa el 3 de desembre.&amp;bull;Festival d'audiovisual per a joves 'Reteena'. Diversos espais, Barcelona, del 4 al 12 de desembre. &amp;bull;Exposició 'MIAS. The making of making (architecture)'. Disseny Hub, Barcelona. Fins al 9 de gener. &amp;bull;Pel·lícula 'Sis dies corrents', dirigida per Neus Ballús. </desc>
+  <programme start="20261229191050 +0100" channel="c33.cat" stop="20261229200108 +0100">
+    <title>This Is Art</title>
+    <sub-title>Emoció</sub-title>
+    <desc>En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  </programme>
+  <programme start="20261229200108 +0100" channel="c33.cat" stop="20261229202950 +0100">
+    <title>Tot torna</title>
+    <sub-title>1988</sub-title>
+    <desc>Repassem el 1988, l'any que se celebra el mil·lenari de Catalunya, Jordi Pujol s'enfronta a uns manifestants a Santa Coloma de Gramenet i els jugadors del Barça intenten fer fora Josep Lluís Núñez. Mentrestant, al 'Bona cuina', entre rimes d'en Pastallé, apareix, així tot d'una, Ferran Adrià, el cuiner.</desc>
     <category>ALTRES</category>
   </programme>
-  <programme start="20261229123912 +0100" channel="c33.cat" stop="20261229131546 +0100">
-    <title>Il·luminats</title>
-    <sub-title>Josep Vallverdú cent anys amb ulls de criatura</sub-title>
-    <desc>El mateix dia que l'escriptor fa cent anys, aquest 9 de juliol de 2023, IL·LUMINATS l'homenatja amb un capítol. Quaranta anys després d'haver llegit la novel·la 'El Roc Drapaire', que el va colpir de marrec, Jordi Lara escriu al seu autor, Josep Vallverdú, per viure una història singular: Lara visitarà Vallverdú per fer del personatge de Roc Drapaire, l'aprenent, i Vallverdú farà de Tano, el mestre drapaire. Una mirada literària, profundament humana, d'un escriptor que assisteix en vida a la commemoració del seu centenari.</desc>
-    <category>ALTRES</category>
+  <channel id="oca3.cat">
+    <display-name>OCA3</display-name>
+  </channel>
+  <programme start="20261229185950 +0100" channel="oca3.cat" stop="20261229203000 +0100">
+    <title>Tot Costa</title>
+    <desc>El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
 </tv>
