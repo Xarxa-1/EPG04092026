@@ -3,37 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261228210000 +0100" channel="tv3uhd.cat" stop="20261228220557 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261229040000 +0100" channel="tv3uhd.cat" stop="20261229044617 +0100">
+    <title>Cava de Blues</title>
+    <sub-title>Dusan's Flying Blues Band</sub-title>
+    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <category>JAZZ</category>
   </programme>
-  <programme start="20261228220557 +0100" channel="tv3uhd.cat" stop="20261228230651 +0100">
-    <title>El Foraster</title>
-    <sub-title>Capafonts</sub-title>
-    <desc>Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.</desc>
-    <category>VARIETATS</category>
+  <programme start="20261229044617 +0100" channel="tv3uhd.cat" stop="20261229054617 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>Hat</sub-title>
+    <desc>Veure el quartet Hat és una autèntica experiencia sensorial; una barreja de Jazz modern, amb elements de rock, d'avantguarda i, fins i tot, de pop on tots els membres participen col.lectivament, lluny d'individualismes i de virtuosismes. Sergi Sirvent als teclats, Jordi Matas a la guitarra, Marc Cuevas al baix i Òscar Domènech a la bateria ens ofereixen avui tota una explosió musical.</desc>
+    <category>JAZZ</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261228210000 +0100" channel="tvi.cat" stop="20261228220557 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261229040000 +0100" channel="tvi.cat" stop="20261229044617 +0100">
+    <title>Cava de Blues</title>
+    <sub-title>- Dusan's Flying Blues Band</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261228220557 +0100" channel="tvi.cat" stop="20261228230651 +0100">
-    <title>El Foraster</title>
-    <sub-title>Capafonts</sub-title>
-    <desc>Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.</desc>
-    <category>VARIETATS</category>
+  <programme start="20261229044617 +0100" channel="tvi.cat" stop="20261229054617 +0100">
+    <title>Jazz a l'estudi</title>
+    <sub-title>- Hat</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261228210000 +0100" channel="324.cat" stop="20261228230000 +0100">
-    <title>Telenotícies vespre</title>
+  <programme start="20261229010000 +0100" channel="324.cat" stop="20261229060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261228230000 +0100" channel="324.cat" stop="20261229003000 +0100">
+  <programme start="20261229060000 +0100" channel="324.cat" stop="20261229070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -41,44 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261228213428 +0100" channel="esport3.cat" stop="20261228220321 +0100">
-    <title>Espòiler</title>
-    <desc>'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <category>REPORTATGES</category>
+  <programme start="20261229042913 +0100" channel="esport3.cat" stop="20261229053313 +0100">
+    <title>Trial</title>
+    <sub-title>Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
+    <desc>La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261228220321 +0100" channel="esport3.cat" stop="20261228225902 +0100">
-    <title>Un dia inesperat</title>
-    <desc>L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20261229053313 +0100" channel="esport3.cat" stop="20261229062525 +0100">
+    <title>Billar a 3 bandes</title>
+    <sub-title>Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</sub-title>
+    <desc>28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261228215908 +0100" channel="sx3.cat" stop="20261228222133 +0100">
-    <title>El detectiu Conan</title>
-    <sub-title>La superfície de l'aigua cristal·lina (primera part)</sub-title>
-    <desc>En Kogoro, la Ran i en Conan han anat a un poble de pescadors de la prefectura de Kyoto a investigar un cas d'assassinat. La víctima ha aparegut amb els cabells blancs i acompanyada d'uns objectes que fan pensar que el cas està relacionat amb la llegenda de l'Urashima Taro.</desc>
+  <programme start="20261229042816 +0100" channel="sx3.cat" stop="20261229043946 +0100">
+    <title>La família Teixó-Guineu</title>
+    <sub-title>Un papa nou</sub-title>
+    <desc>La Trufa està molesta amb el seu pare perquè no vol jugar mai amb ella i sempre està enfeinat. Per això se li fica al cap canviar de pare. Acompanyada de la Guineta, va a veure els pares de tots els seus amics, pensant-se que seran molt més divertits que el seu.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261228222133 +0100" channel="sx3.cat" stop="20261228224102 +0100">
-    <title>El detectiu Conan</title>
-    <sub-title>La superfície de l'aigua cristal·lina (segona part)</sub-title>
-    <desc>En Kogoro, la Ran i en Conan han anat a un poble de pescadors de la prefectura de Kyoto a investigar un cas d'assassinat que sembla estar relacionat amb la llegenda de l'Urashima Taro. Mentre investiguen, troben morta una de les sospitoses.</desc>
+  <programme start="20261229043946 +0100" channel="sx3.cat" stop="20261229045115 +0100">
+    <title>La família Teixó-Guineu</title>
+    <sub-title>Cadascú per la seva banda</sub-title>
+    <desc>Avui venen els avis Guineu al cau de la família Teixó-Guineu. En Pinxo i en Timbal els han preparat un berenar a fora, però l'avi i l'àvia es fan morros perquè s'han discutit i no tenen cap intenció de passar el dia junts. Però a mesura que passen les hores es van ensopint, perquè en el fons es troben a faltar.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261228213524 +0100" channel="c33.cat" stop="20261228220734 +0100">
-    <title>Jet lag</title>
-    <sub-title>Projeccions</sub-title>
-    <desc>Projeccions Guió: Lluís LlortTots, excepte la Carla, decideixen passar el cap de setmana junts amb les criatures a la muntanya però la seva intenció es veu frustrada per culpa del mal temps que farà que l'hagin de passar igualment junts però a casa. Les diferents maneres d'educar i les projeccions de cada família sobre els fills farà que el cap de setmana no sigui tan plàcid com havien previst.La Carla es prepara un càsting per una pel·lícula amb l'ajuda de la Diana.</desc>
-    <category>TELESÈRIE</category>
-  </programme>
-  <programme start="20261228220734 +0100" channel="c33.cat" stop="20261228225916 +0100">
+  <programme start="20261229042215 +0100" channel="c33.cat" stop="20261229050928 +0100">
     <title>La Renaixença</title>
-    <sub-title>El trepant</sub-title>
-    <desc>El trepant, la perforadora, 'la Makita', o, simplement, el 'taladro'. Un bon objecte si el fa servir un professional, un infern si l'heu de fer servir sense tenir-ne ni idea. Primer de tot, canviar la broca! I per a què serveix cada broca? No ho sabem. També ens visiten les T de Teatre, mítica companyia teatral que ha portat èxits televisius com 'Jet Lag'. Ara tornen amb 'Magnesi per compassió', una nova sèrie de 3Cat. Per matar-ho del tot, el passeig del gos el fem per un terratrèmol a Lisboa!</desc>
+    <sub-title>La lligacama</sub-title>
+    <desc>Sabeu que la lligacama servia per aguantar les mitges i mitjons de tothom durant l'edat mitjana? Fins al segle XX no eren elàstics i queien. Tot tan sensual com la imatge que en tenim avui dia. Dediquem el capítol a la lligacama. Ve a veure'ns Litus Ballbé, un exjugador professional d'hoquei herba que va decidir deixar-ho tot per ordenar-se capellà. Dels Jocs Olímpics de Londres 2012 a l'església. Sortim a passejar la Guspi fins al sisme de la Candelera. No anem gaire lluny, perquè va passar a Queralbs... però l'any 1428.</desc>
+    <category>ALTRES</category>
+  </programme>
+  <programme start="20261229050928 +0100" channel="c33.cat" stop="20261229052850 +0100">
+    <title>Les Feres</title>
+    <sub-title>Mar Pujol</sub-title>
+    <desc>Mar Pujol interpreta en directe cançons del seu repertori a Santa Llúcia de Sobremunt. La cantautora de Lluçanès construeix els seus temes a partir del binomi essencial format per una guitarra i una veu. Folk confessional, que es fixa en l'observació de la quotidianitat i en els sentiments més purs. I que es desplega al seu primer EP autoeditat, 'Trepa', en senzills escollits o al llarga durada, 'Cançons de rebost'  Mar Pujol: veu i guitarra Bruna González: violoncel i cors Magalí Datzira: cors   Cançons: -Ploranera -Cabell d'àngel -Per cada u -L'hora justa -ÌÍ  Localització: Enregistrat a Santa Llúcia de Sobremunt Data: 19 de maig del 2024  </desc>
     <category>ALTRES</category>
   </programme>
 </tv>
