@@ -3,87 +3,79 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261229040000 +0100" channel="tv3uhd.cat" stop="20261229044617 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>Dusan's Flying Blues Band</sub-title>
-    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <category>JAZZ</category>
+  <programme start="20261229122534 +0100" channel="tv3uhd.cat" stop="20261229124900 +0100">
+    <title>Mr. Bean</title>
+    <sub-title>COMPTE AMB EL NEN, MR. BEAN</sub-title>
+    <desc>Tota la diversió del parc d'atraccions espera a Mr. Bean fins que, inesperadament, es troba amb la feina de cuidar un nen petit. Ell, però, no s'acovarda i es disposa a passar un dia divertit, tot i haver de front a les carreres dels autos de xoc, a uns bolquers voladors i a un cotxe flotant. I encara té temps de guanyar al bingo i perdre un peix de colors. Afortunadament, el seu petit amic surt il.lès d'aquesta aventura i pot tornar amb la seva mare gràcies a un tir amb arc de Mr. Bean.</desc>
+    <category>TELESÈRIE</category>
   </programme>
-  <programme start="20261229044617 +0100" channel="tv3uhd.cat" stop="20261229054617 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>Hat</sub-title>
-    <desc>Veure el quartet Hat és una autèntica experiencia sensorial; una barreja de Jazz modern, amb elements de rock, d'avantguarda i, fins i tot, de pop on tots els membres participen col.lectivament, lluny d'individualismes i de virtuosismes. Sergi Sirvent als teclats, Jordi Matas a la guitarra, Marc Cuevas al baix i Òscar Domènech a la bateria ens ofereixen avui tota una explosió musical.</desc>
-    <category>JAZZ</category>
+  <programme start="20261229124900 +0100" channel="tv3uhd.cat" stop="20261229132329 +0100">
+    <title>Mr. Bean</title>
+    <sub-title>Bon Nadal Mr. Bean</sub-title>
+    <desc>Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.</desc>
+    <category>TELESÈRIE</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261229040000 +0100" channel="tvi.cat" stop="20261229044617 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>- Dusan's Flying Blues Band</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <programme start="20261229044617 +0100" channel="tvi.cat" stop="20261229054617 +0100">
-    <title>Jazz a l'estudi</title>
-    <sub-title>- Hat</sub-title>
+  <programme start="20261229122517 +0100" channel="tvi.cat" stop="20261229132329 +0100">
+    <title>Notícies 3CatInfo</title>
     <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261229010000 +0100" channel="324.cat" stop="20261229060000 +0100">
+  <programme start="20261229120000 +0100" channel="324.cat" stop="20261229140000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261229060000 +0100" channel="324.cat" stop="20261229070000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261229140000 +0100" channel="324.cat" stop="20261229143000 +0100">
+    <title>Telenotícies comarques</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261229042913 +0100" channel="esport3.cat" stop="20261229053313 +0100">
-    <title>Trial</title>
-    <sub-title>Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
-    <desc>La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
+  <programme start="20261229121101 +0100" channel="esport3.cat" stop="20261229151028 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
     <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261229053313 +0100" channel="esport3.cat" stop="20261229062525 +0100">
-    <title>Billar a 3 bandes</title>
-    <sub-title>Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</sub-title>
-    <desc>28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261229151028 +0100" channel="esport3.cat" stop="20261229153632 +0100">
+    <title>GR Barcelona</title>
+    <sub-title>Miradors que ens miren</sub-title>
+    <desc>'Estem rodejats de miradors silenciosos que només hi són si puges a veure'ls.'Hi ha llocs des d'on es pot contemplar la ciutat en la seva totalitat, sencera, des de les altures. Barcelona té el privilegi de comptar amb miradors impressionants que et descobreixen una realitat plena de matisos. Es començarà veient com desperta el dia des del Mirador del Carmel amb el fotògraf Sergi Periche, es seguirà vigilant el trànsit des de l'helicòpter del Civicat, es repassarà els miradors més coneguts de la ciutat (Colom, el Telefèric del Port, Montjuïc,el mirador de l'aeroport, el Tibidabo, terrasses d'hotels i la torre del rellotge de Gràcia), es pujarà a la teulada de Santa Maria del Mar amb Fra Vicenç, l'organista de la basílica, per presenciar la sintonia de campanes de Ciutat Vella, es farà running per la carretera de les aigües i s'acabarà a l'Observatori Fabra, sopant amb estrelles i mirant la lluna amb el seu telescopi centenari.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261229042816 +0100" channel="sx3.cat" stop="20261229043946 +0100">
-    <title>La família Teixó-Guineu</title>
-    <sub-title>Un papa nou</sub-title>
-    <desc>La Trufa està molesta amb el seu pare perquè no vol jugar mai amb ella i sempre està enfeinat. Per això se li fica al cap canviar de pare. Acompanyada de la Guineta, va a veure els pares de tots els seus amics, pensant-se que seran molt més divertits que el seu.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261229114443 +0100" channel="sx3.cat" stop="20261229130040 +0100">
+    <title>Col·legues al bosc</title>
+    <desc>COL·LEGUES AL BOSC (Open season)Idioma versió original: anglèsProducció: Sony Pictures, 2006 (Estats Units)Direcció: Roger Allers, Jill Culton i Anthony StacchiDurada: 85 minutsGuió: Steve Bencich i Ron J. FriedmanMúsica: Ramin DjawadiPel·lícula d'animacióBoog és un ós domesticat que viu amb Beth, la dona que se'n cuida. Boog, malgrat que no viu al bosc amb els altres óssos, és feliç, però tot canvia quan coneix Elliot, un cérvol salvatge molt xerraire a qui un caçador ha deixat sense una de les seves banyes.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
-  <programme start="20261229043946 +0100" channel="sx3.cat" stop="20261229045115 +0100">
-    <title>La família Teixó-Guineu</title>
-    <sub-title>Cadascú per la seva banda</sub-title>
-    <desc>Avui venen els avis Guineu al cau de la família Teixó-Guineu. En Pinxo i en Timbal els han preparat un berenar a fora, però l'avi i l'àvia es fan morros perquè s'han discutit i no tenen cap intenció de passar el dia junts. Però a mesura que passen les hores es van ensopint, perquè en el fons es troben a faltar.</desc>
+  <programme start="20261229130040 +0100" channel="sx3.cat" stop="20261229132305 +0100">
+    <title>El detectiu Conan</title>
+    <sub-title>A la recerca del fantasma del gegant</sub-title>
+    <desc>Els membres de la Lliga de Detectius Júnior ajuden a trobar una gateta que s'ha perdut. Sense voler es converteixen en els testimonis d'una coartada en un cas d'assassinat. El sospitós diu que va veure un home gegant que ningú més ha vist.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261229042215 +0100" channel="c33.cat" stop="20261229050928 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La lligacama</sub-title>
-    <desc>Sabeu que la lligacama servia per aguantar les mitges i mitjons de tothom durant l'edat mitjana? Fins al segle XX no eren elàstics i queien. Tot tan sensual com la imatge que en tenim avui dia. Dediquem el capítol a la lligacama. Ve a veure'ns Litus Ballbé, un exjugador professional d'hoquei herba que va decidir deixar-ho tot per ordenar-se capellà. Dels Jocs Olímpics de Londres 2012 a l'església. Sortim a passejar la Guspi fins al sisme de la Candelera. No anem gaire lluny, perquè va passar a Queralbs... però l'any 1428.</desc>
+  <programme start="20261229120848 +0100" channel="c33.cat" stop="20261229123912 +0100">
+    <title>Quan arribin els marcians</title>
+    <sub-title>La fi de l'amor i Koko-Jean Davis</sub-title>
+    <desc>REPORTATGE: LA FI DE L'AMOR?En aquest planeta ja tot pot convertir-se en un bé de consum, un producte d'usar i tirar, també l'amor. La tecnologia ens fa més evident que mai que tenim moltíssima oferta per triar, hi ha qui comença témer que alguns ja no sàpiguen com enamorar-se. Ens situem amb un podcast especial de 'Les Golfes' en què Júlia Bacardit i Anna Pazos ens comparteixen lectures. L'artista visual Nataly Prada ens comparteix el seu projecte 'Match Gold', un documental creatiu sorgit a partir de crear-se nou perfils diferents al Tinder. L'assaig poètic de Pol Guasch, el premiat 'La part del foc' evoca l'amor, en diàleg amb les idees del pensador francès Maurice Blanchot. Amb tots ells mirem d'entendre com estimem ara mateix i si ho podrem continuar fent durant gaire temps més.L'ABDUCCIÓ: KOKO-JEAN DAVIS La que va ser cantant dels Excitements, Koko-Jean Davis, arriba amb les seves millors gales a la nau marciana amb un seguit de concerts que portarà el quartet a Barcelona el 10, a Tarragona el 17 i a Lleida el 18 de desembre. CAP DE SETMANA A LA TERRA  Les propostes d'aquesta setmana són: &amp;bull;Concert de Lluc Casares Septet a la Nova Jazz Cava de Terrassa el 3 de desembre.&amp;bull;Festival d'audiovisual per a joves 'Reteena'. Diversos espais, Barcelona, del 4 al 12 de desembre. &amp;bull;Exposició 'MIAS. The making of making (architecture)'. Disseny Hub, Barcelona. Fins al 9 de gener. &amp;bull;Pel·lícula 'Sis dies corrents', dirigida per Neus Ballús. </desc>
     <category>ALTRES</category>
   </programme>
-  <programme start="20261229050928 +0100" channel="c33.cat" stop="20261229052850 +0100">
-    <title>Les Feres</title>
-    <sub-title>Mar Pujol</sub-title>
-    <desc>Mar Pujol interpreta en directe cançons del seu repertori a Santa Llúcia de Sobremunt. La cantautora de Lluçanès construeix els seus temes a partir del binomi essencial format per una guitarra i una veu. Folk confessional, que es fixa en l'observació de la quotidianitat i en els sentiments més purs. I que es desplega al seu primer EP autoeditat, 'Trepa', en senzills escollits o al llarga durada, 'Cançons de rebost'  Mar Pujol: veu i guitarra Bruna González: violoncel i cors Magalí Datzira: cors   Cançons: -Ploranera -Cabell d'àngel -Per cada u -L'hora justa -ÌÍ  Localització: Enregistrat a Santa Llúcia de Sobremunt Data: 19 de maig del 2024  </desc>
+  <programme start="20261229123912 +0100" channel="c33.cat" stop="20261229131546 +0100">
+    <title>Il·luminats</title>
+    <sub-title>Josep Vallverdú cent anys amb ulls de criatura</sub-title>
+    <desc>El mateix dia que l'escriptor fa cent anys, aquest 9 de juliol de 2023, IL·LUMINATS l'homenatja amb un capítol. Quaranta anys després d'haver llegit la novel·la 'El Roc Drapaire', que el va colpir de marrec, Jordi Lara escriu al seu autor, Josep Vallverdú, per viure una història singular: Lara visitarà Vallverdú per fer del personatge de Roc Drapaire, l'aprenent, i Vallverdú farà de Tano, el mestre drapaire. Una mirada literària, profundament humana, d'un escriptor que assisteix en vida a la commemoració del seu centenari.</desc>
     <category>ALTRES</category>
   </programme>
 </tv>
