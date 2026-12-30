@@ -3,41 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261230153520 +0100" channel="tv3uhd.cat" stop="20261230161716 +0100">
-    <title>Terra de fortuna</title>
-    <sub-title>La vall de Dirdal</sub-title>
-    <desc>La Phillips Petroleum busca un lloc a la costa per construir-hi un enorme dipòsit de petroli. Una de les zones candidates és la vall de Dirdal, on hi ha la granja de la família Hellevik. L'Anna posa en pràctica els coneixements adquirits a l'ajuntament... amb conseqüències tràgiques.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261230220626 +0100" channel="tv3uhd.cat" stop="20261230233143 +0100">
+    <title>Joc de cartes</title>
+    <sub-title>El millor concursant amb caràcter de Tarragona</sub-title>
+    <desc>Les segones oportunitats sempre tenen un ingredient especial, sobretot quan hi ha comptes pendents. En aquest programa, en Marc Ribas reuneix quatre restauradors que ja coneixen Joc de cartes i que tornen disposats a demostrar que, més enllà de la seva cuina, són els que tenen més caràcter de la demarcació de Tarragona. Els protagonistes són la Gemma, de Casa Lupe, i l'Aida, de Les Palmeres, totes dues de les Cases d'Alcanar; el Xavi, de Casa Macarrilla, a Cambrils; i el Joan, de L'Hermita, a Altafulla. Quatre concursants que no havien coincidit mai en una mateixa competició i que ara s'enfrontaran cara a cara. Les visites, les valoracions i les puntuacions faran viure moments de molta intensitat. Amb l'experiència d'haver passat pel programa, tots quatre saben què els espera, però només un demostrarà que és el concursant amb més caràcter de Tarragona.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261230161716 +0100" channel="tv3uhd.cat" stop="20261230170950 +0100">
-    <title>Terra de fortuna</title>
-    <sub-title>Esperança i engany</sub-title>
-    <desc>En Christian i en Martin decideixen fundar una empresa de busseig, però necessiten capital per començar. L'Ingrid i en Fredrik Nyman elaboren un pla per ajudar el seu fill. Al mateix temps, un vell amic de la Toril torna a la ciutat.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261230233143 +0100" channel="tv3uhd.cat" stop="20261231004847 +0100">
+    <title>Joc de cartes</title>
+    <sub-title>- El millor restaurant d'especialitat de Tarragona</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261230153104 +0100" channel="tvi.cat" stop="20261230161131 +0100">
-    <title>La Riera</title>
-    <sub-title>Un cadàver incòmode</sub-title>
-    <desc>En Claudi es veu obligat a ajudar en Guillem i en Balló a solucionar el problema del difunt inesperat. Per la seva banda, els Flaquer, que no suporten estar enfadats, han d'escoltar els consells dels seus fills si volen arreglar el problema. El secret d'en Lluís i la Marina va deixant de ser-ho. D'una manera lenta, però implacable... I mossèn Bernat explica a en Mauri que ha trobat el pare Isidre.</desc>
-    <category>TELENOVEL·LA</category>
+  <programme start="20261230220130 +0100" channel="tvi.cat" stop="20261230225037 +0100">
+    <title>Gran Nord</title>
+    <sub-title>La cuita del sol</sub-title>
+    <desc>Ha arribat l'esdeveniment esportiu de l'any a Nord: la cuita del sol. Un cursa d'alta muntanya en què els corredors empaiten el sol muntanya amunt. Una cursa en què no només hi ha en joc un premi en metàl·lic, sinó una rivalitat llegendària amb Sud, els veïns de l'altre costat de la frontera. Una cursa amb la qual el Pep podrà demostrar als seus pares -de visita a Nord-, als seus veïns i a ell mateix qui és en realitat...</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261230161131 +0100" channel="tvi.cat" stop="20261230165214 +0100">
-    <title>La Riera</title>
-    <sub-title>La Lídia d'assabenta dels plans d'en Claudi</sub-title>
-    <desc>La Lídia sabrà que en Claudi ha venut la seva part del negoci. En Balló li explica la resta i ella explota. Mentrestant, en Casellas no es veu amb cor de compartir la seva malaltia amb la Laura. A la cuina, es va coent una conxorxa per ajudar en Carlos a fer vacances. I la Txell decideix enfrontar-se als seus fantasmes i se'n va a parlar amb en Mauri.</desc>
-    <category>TELENOVEL·LA</category>
+  <programme start="20261230225037 +0100" channel="tvi.cat" stop="20261230233803 +0100">
+    <title>Històries de l'escola</title>
+    <sub-title>Les distàncies</sub-title>
+    <desc>Retrat de l'activitat dels professionals de CAPs rurals, on es practica una medicina més pròxima i amb més temps d'atenció al pacient, però que té altres condicionants, com el fet d'haver de cobrir un ampli territori o la necessitat de desplaçar-se molts quilòmetres en cas d'urgència. </desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261230143000 +0100" channel="324.cat" stop="20261230163000 +0100">
-    <title>Telenotícies migdia</title>
+  <programme start="20261230210000 +0100" channel="324.cat" stop="20261230230000 +0100">
+    <title>Telenotícies vespre</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230163000 +0100" channel="324.cat" stop="20261230170000 +0100">
+  <programme start="20261230230000 +0100" channel="324.cat" stop="20261231003000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -45,46 +44,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261230152033 +0100" channel="esport3.cat" stop="20261230161233 +0100">
-    <title>A tocar de l'aigua</title>
-    <sub-title>El Segre VI; el Set, Utxesa i el Cinca</sub-title>
-    <desc>En aquest darrer capítol d''A tocar de l'aigua', recorrerem la part baixa del riu Segre. A Leida, visitarem la Seu Vella, aquest monument gòtic impressionant edificat dalt del turó que presideix la ciutat, amb uns bells finestrals ogivals al claustre, des dels quals es pot contemplar la preciosa vista de la plana; també al terme de Lleida, hi ha el Parc de la Mitjana, de gran interès ecològic. També seguirem el curs del riu Set i el tram català del Cinca, fins a l'aiguabarreig amb el Segre.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261230220317 +0100" channel="esport3.cat" stop="20261230223522 +0100">
+    <title>Zona zàping</title>
+    <sub-title>Resum de l'any 2026 (1ª part)</sub-title>
+    <desc>En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261230161233 +0100" channel="esport3.cat" stop="20261230165914 +0100">
-    <title>País d'altura</title>
-    <sub-title>Vall d'Aran</sub-title>
-    <desc>Muntanyes de postal, pobles amb noms que semblen inventats i una natura desbocada. A la Vall d'Aran hi caben el romànic, la neu, les olles araneses i fins i tot algun ieti despistat.</desc>
-    <category>ENTRETENIMENT</category>
+  <programme start="20261230223522 +0100" channel="esport3.cat" stop="20261230230000 +0100">
+    <title>Zona zàping</title>
+    <sub-title>Resum de l'any 2026 (2ª part)</sub-title>
+    <desc>Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261230155905 +0100" channel="sx3.cat" stop="20261230160545 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Agafa'l!</sub-title>
-    <desc>En Bitzer, el gos que vigila el ramat d'en Shaun, s'ha enamorat d'una gosseta del càmping que hi ha a la vora de la granja. Quin vigilarà, ara, les ovelles?! Si no hi ha algú que posi una mica d'ordre, això acabarà sent un orgue de xais! Sort que en Shaun sap com fer-ho perquè en Bitzer torni a la feina...</desc>
+  <programme start="20261230215954 +0100" channel="sx3.cat" stop="20261230222219 +0100">
+    <title>El detectiu Conan</title>
+    <sub-title>El gat de la sort ho ha vist tot</sub-title>
+    <desc>En Conan, en Kogoro i la Ran han anat a veure ocells. A través dels binocles descobreixen el cadàver d'un home ajagut a l'interior d'una casa. La víctima, un aspirant a músic que vivia a l'estranger, havia tornat al Japó just el dia abans i, segons la declaració del seu germà, algunes de les guitarres de la seva col·lecció han desaparegut.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261230160545 +0100" channel="sx3.cat" stop="20261230161145 +0100">
-    <title>El xai Shaun</title>
-    <sub-title>Romàntic i desesperat</sub-title>
-    <desc>Avui el granger vol organitzar un sopar romàntic per una noia que li agrada molt, però té un petit problema... No sap cuinar! A més, per acabar-ho d'adobar, en Bitzer, de cambrer, és un zero a l'esquerra. Et sembla que hi poden fer alguna cosa, en Shaun i companyia? Aviat ho sabrem!</desc>
+  <programme start="20261230222219 +0100" channel="sx3.cat" stop="20261230224249 +0100">
+    <title>El detectiu Conan</title>
+    <sub-title>En Buchi torna un favor.</sub-title>
+    <desc>En Takagi rep una trucada d'un home que diu que li vol donar certa informació per tornar-li un favor. Però quan va al parc on han quedat, l'home apareix assassinat amb una nota a la butxaca. En Kogoro i en Conan, que en aquell moment l'acompanyen, decideixen investigar el cas.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261230153150 +0100" channel="c33.cat" stop="20261230163218 +0100">
-    <title>Una altra història</title>
-    <sub-title>Monestir de Sant Pere de Rodes a Girona</sub-title>
-    <desc>Els pelegrins durant l'Edat Mitjana arribaven a Sant Pere de Rodes després de mesos de viatge. Una altra història es trasllada a aquest monument amb les millors vistes sobre el Cap de Creus amb l'Albert Om i l'equip d'historiadors. Els hi esperen unes relíquies que expliquen perquè la festa major de Castelló d'Empúries va canviar de dia després de la Guerra Civil, un casc de la dansa de la mort de Verges o les primeres capses que va comercialitzar les galetes Birba.</desc>
-    <category>CONCURS</category>
+  <programme start="20261230220644 +0100" channel="c33.cat" stop="20261230225842 +0100">
+    <title>La Renaixença</title>
+    <sub-title>La cremallera</sub-title>
+    <desc>La cremallera, tu, invent de doble fil. Molt bon invent quan funciona, però quan s'encalla i s'obre per sota, és la cosa més terrible del món. Sou de botons o de cremallera? Avui ens visita en Natxo Tarrés, llegenda viva de l'escena música catalana, amb unes cançons que han passat de generació en generació. Per rematar-ho, passagem un gos d'adopció per l'enterrament del papa Pius XII, un pontífex que va explotar dins del taüt!</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261230163218 +0100" channel="c33.cat" stop="20261230170054 +0100">
-    <title>Quèquicom</title>
-    <sub-title>QQC i... El control del pes</sub-title>
-    <desc>Quina és la fórmula per mantenir un pes correcte i saludable? Al QQCi... coneixerem quins són els aliments i les pautes indispensables per seguir una bona dieta i controlar el pes, i confeccionarem una cistella de la compra ideal. A més, també veurem com funciona el cos quan ingerim quantitats de glucosa que no són necessàries.</desc>
-    <category>MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261230225842 +0100" channel="c33.cat" stop="20261231002130 +0100">
+    <title>Sopa de Cabra, tornar enrere</title>
+    <desc>'Sopa de Cabra, tornar enrere' (2025) és una producció de 3Cat amb la col·laboració de La Manchester.Durant quatre dècades, Sopa de Cabra ha estat un dels grups de rock més exitosos i aclamats de Catalunya. Aquest documental relata la convivència dins el grup al llarg de tota la seva trajectòria de la mà dels seus quatre integrants vius que expliquen sense filtres com ha estat el camí compartit. Un recorregut que va començar en una casa ocupada de Girona i que els ha portat a convertir-se en protagonistes de la història musical del país. Com han aconseguit resistir com a banda després de tants anys? Fitxa tècnica: Direcció: Jordi Call Guió: Marc Serena i Jordi CallRealització i direcció de fotografia: Marc González Producció executiva 3Cat: David Bassa Cabanas, Silvia Pairó Vila Producció executiva La Manchester: Guillem Cabra Direcció de producció La Manchester: Alba Grifell Coordinació de continguts 3Cat: Montse Armengou Martín Producció delegada 3Cat: Joan Carles VillacrecesResponsable d'imatge 3Cat: Xavier Garcia Balañà © 2025 Una producció de 3Cat amb la col·laboració de La Manchester</desc>
+    <category>DOCUMENTAL</category>
   </programme>
 </tv>
