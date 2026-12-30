@@ -3,40 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261230003157 +0100" channel="tv3uhd.cat" stop="20261230021225 +0100">
-    <title>Concert</title>
-    <sub-title>Concert 'Llach - Gener 76'</sub-title>
-    <desc>El gener del 2026 va fer cinquanta anys dels concerts històrics de Lluís Llach al Palau dels Esports de Barcelona, unes actuacions que van transcendir la dimensió estrictament musical per convertir-se en una fita de llibertat, compromís i esperança col·lectiva, i que van donar lloc al disc 'Barcelona Gener 76'. Mig segle després, el Barnasants ens fa reviure aquest esperit en el concert 'Llach - Gener 76', amb direcció musical de Manel Camp i veus com Gemma Humet, Joan Reig i Borja Penalba, entre d'altres.Per garantir la màxima fidelitat i autenticitat, la direcció musical ha anat a càrrec de Manel Camp, autor dels arranjaments originals dels concerts del 1976. La seva presència assegura una connexió directa amb la sonoritat d'aquella època i, alhora, una adaptació subtil a les estètiques actuals. També forma part del projecte Santi Arisa, bateria del grup original que va acompanyar Llach l'any 1976. Amb ells, la memòria d'aquell equip –en què també hi havia Laura Almerich, Tete Matutano, Quique Cano i Quico Romeu– reviu en un nou context. Completen la formació Lluís Ribalta (bateria), Borja Penalba (guitarres i veus), Jordi Gas (baix i veus), Anna Bosch (teclats) i Sofia Intrago (flauta). Les veus principals són Gemma Humet i Joan Reig (Els Pets, Mesclat...), reconeguts 'llachians', que reinterpreten amb respecte, sensibilitat i força el mateix repertori que ara fa 50 anys va cantar Lluís Llach al Palau d'Esports.Fitxa artística:Manel Camp, direcció musical i pianoLluís Ribalta i Santi Arisa, bateriaBorja Penalba, guitarres i veusJordi Gas, baix i veusAnna Bosch, teclatsSofia Itriago, flautaGemma Humet i Joan Reig, veus principalsFermí Puig, Carles Girbau, Xavier Pintanel, idea, guió i direccióEsther Lázaro, direcció escènica i assessorament de guió BarnaSants. Cicle de cançó d'autor, produccióAgraïments: Txell Miras i Palau de la Música Catalana</desc>
-    <category>CANTAUTORS</category>
-  </programme>
-  <programme start="20261230021225 +0100" channel="tv3uhd.cat" stop="20261230030234 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 3</sub-title>
-    <desc>Els objectes destacats de la setmana han sigut: la calculadora, la barbacoa, el con i la làpida, dos objectes útils per començar la setmana i, per acabar-la, dos de més justets. També ens ha visitat el cuiner i veí nostre Nandu Jubany, en Daniel Martin, investigador encarregat de bategar noves espècies de cucs, l'Arturo Gaya, membre del mític conjunt Quico el Célio, el Noi i el Mut de Ferreries, i la Bruna Girvent, investigadora en IA, com podeu veure, són programes de nivell!</desc>
-    <category>ALTRES</category>
-  </programme>
-  <channel id="tvi.cat">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261230003157 +0100" channel="tvi.cat" stop="20261230021224 +0100">
-    <title>Concert</title>
-    <sub-title>- Concert 'Llach - Gener 76'</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <programme start="20261230021224 +0100" channel="tvi.cat" stop="20261230030233 +0100">
-    <title>La Renaixença</title>
-    <sub-title>- Millors moments - setmana 3</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261230010000 +0100" channel="324.cat" stop="20261230060000 +0100">
+  <programme start="20261230070000 +0100" channel="tv3uhd.cat" stop="20261230100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230060000 +0100" channel="324.cat" stop="20261230070000 +0100">
+  <programme start="20261230100000 +0100" channel="tv3uhd.cat" stop="20261230120000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <channel id="tvi.cat">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261230070000 +0100" channel="tvi.cat" stop="20261230095958 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261230095958 +0100" channel="tvi.cat" stop="20261230115959 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261230070000 +0100" channel="324.cat" stop="20261230100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261230100000 +0100" channel="324.cat" stop="20261230120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,44 +42,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261230012210 +0100" channel="esport3.cat" stop="20261230013857 +0100">
+  <programme start="20261230070515 +0100" channel="esport3.cat" stop="20261230081251 +0100">
+    <title>Gales esportives</title>
+    <sub-title>Gala de les Estrelles del Futbol Català 2026</sub-title>
+    <desc>14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
+  <programme start="20261230081251 +0100" channel="esport3.cat" stop="20261230082938 +0100">
     <title>3CatInfo Esports</title>
     <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230013857 +0100" channel="esport3.cat" stop="20261230032531 +0100">
-    <title>Bàsquet</title>
-    <sub-title>Kids&amp;Us Manresa-Balkan Botevgrad / Eurocup / J12</sub-title>
-    <desc>El conjunt del Bages defensa la quarta posició del grup, l'última que permet la classificació per als vuitens. Els manresans tenen 5 victòries i 6 derrotes. El Balkan Botevgrad només ha guanyat 2 partits i és el cuer. A Bulgària, els catalans van guanyar 65-76.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
-  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261230012724 +0100" channel="sx3.cat" stop="20261230014615 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Rastrejant fins al final!</sub-title>
-    <desc>El Goh ha treballat de valent per convertir-se en rastrejador del Projecte Mew, i ara li arriba l'última missió: capturar el Regieleki i el Regidrago. Evidentment, no és l'únic entrenador que competeix pel premi. També hi ha el Gary. Potser se les van tenir una mica el primer cop que es van trobar, però ara posen la col·laboració per sobre de la competició i decideixen treballar junts. Gràcies als bons consells de la Layla i l'Sterling, el Goh i el Gary es converteixen en un gran equip, i capturar el Regieleki i el Regidrago deixa de ser un somni. Finalment, el professor Amarant anuncia el resultat oficial, i el Gary, l'Horace i el Goh ingressen al Projecte Mew com a rastrejadors.</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261230080405 +0100" channel="sx3.cat" stop="20261230081318 +0100">
+    <title>Titó</title>
+    <sub-title> Excursió a tirar la carta als Reis</sub-title>
+    <desc>Avui anirem amb la Tat a tirar la carta als Reis. Ens trobarem amb els carters reials i ajudarem el Ruquicorn, que encara ha d'escriure la carta. Per cert, en John C arribarà a temps per tirar la seva carta?</desc>
+    <category>ALTRES</category>
   </programme>
-  <programme start="20261230014615 +0100" channel="sx3.cat" stop="20261230020612 +0100">
-    <title>Viatges Pokémon</title>
-    <sub-title>Amics, rivals, deixeu-me el vostre esperit!</sub-title>
-    <desc>El Torneig dels Vuit Mestres s'acosta. Mentre l'Ash s'entrena de valent rep una trucada del professor Oak, que l'anima a visitar tots els seus Pokémon al laboratori. Així doncs, l'Ash i el Goh marxen cap a Poble Paleta. Allà, l'equip actual de l'Ash es comença a entrenar amb la resta de Pokémon. Quan els nostres herois van a buscar el Gengar al bosc es troben inesperadament el Pau, el rival de l'Ash de Sinnoh! Tot i que el Pau no participa a la Sèrie Mundial de Coronació, accedeix a combatre contra l'Ash fent servir tres Pokémon seus: el Gyarados, el Garchomp i el Metagross, tots ells Pokémon utilitzats per algun dels Vuit Mestres. Malgrat que les habilitats del Pau són formidables, l'Ash guanya quan el Gengar desplega un fogós moviment nou!</desc>
-    <category>SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261230081318 +0100" channel="sx3.cat" stop="20261230082514 +0100">
+    <title>Titó</title>
+    <sub-title>Excursió amb la sopa de galets</sub-title>
+    <desc>És Nadal! I aquestes festes segurament fareu algun dinar amb la família i potser menjareu sopa de galets. Voleu saber d'on surten els galets? A l'excursió d'avui ho descobrirem!</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261230003645 +0100" channel="c33.cat" stop="20261230013613 +0100">
-    <title>Pau Casals, l'home que va fer sentir el silenci</title>
-    <desc>'Pau Casals, l'home que va fer sentir el silenci' (2011), un documental de RBA Audiovisuales en coproducció amb TELEVISIÓ DE CATALUNYA i amb la col·laboració de Fundació Pau Casals, Memorial Democràtic i l'ICEC. Va fer sonar la música més sublim i la va fer callar allà on la pau, la justícia i la llibertat no eren respectades. La música no podia elevar els esperits mentre la gent patia, era humiliada o moria. Però, ¿podia potser donar una llum d'esperança, l'esperança que un món millor és possible?Pau Casals va ser un músic importantíssim, que ocupa un lloc molt destacat a la història de la música. Però també va ser un símbol perquè va encarnar com ningú i abans que tots la figura de l'artista compromès. Ho va fer fins al punt de sacrificar el seu art, de fer callar la música durant anys i fer sentir un silenci que va ser eloqüent com un clam de llibertat.Pau Casals va viure convençut que la música podia portar a un món millor, més fraternal i just. Un món nou que la realitat del segle més violent de la història va negar-li un cop i un altre. La lluita entre aquest ideal esperançat i aquesta realitat dolorosa va ser la vida de Pau Casals. En ella se centra aquest documental, fet amb la col·laboració de la Fundació Pau Casals, la participació directa de la viuda del mestre, Marta Casals Istomin, testimonis de grans músics i una detallada documentació que presenta materials poc coneguts dels arxius personals, alguns fins ara inèdits.Producció executiva: Jordi Sellas i Francisco Vargas EcheverríaProducció executiva TVC: Jordi Ambròs Producció: Susanna AlcorizaProducció delegada TVC: Ruth Llòria Direcció i guió: Jaume BoixAssessorament històric: Núria BallesterRealització: Miguel E. LópezDirecció de producció: Cristina BoschDirecció de fotografia: Raül FabregatMúsics: Eulàlia Subirà, Marina González, Bruna González, Minerva Comerma, Helena Castells, Gemma Dalmau, Clara Dalmau, Pere Puertas, Quim Puertas, Pau Codina, Jordi Claret i Fe</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261230072842 +0100" channel="c33.cat" stop="20261230081544 +0100">
+    <title>El Foraster</title>
+    <sub-title>Espinelves</sub-title>
+    <desc>Aquesta setmana el Foraster visita Espinelves (202 habitants), a Osona, el poble que cada any dóna el tret de sortida a les festes de Nadal amb la fira de l'avet. Com diuen aquí, el Nadal comença a Espinelves. Més de setanta mil persones recorreran els tres carrers engalanats del poble a la recerca del seu avet, però abans que arribi tota la gentada, el Foraster compartirà amb tots els veïns d'Espinelves els dies previs a la setmana més important de l'any. Descobrirà que els avets van bé per als refredats i, fins i tot, aprendrà a arrencar-los amb les mans, però sobretot coneixerà una persona única, segurament el capellà més singular de Catalunya: un mossèn que fa misses cronometrades i que s'escalfa amb fustes que no provenen precisament del bosc. Un capellà únic per a una fira única.</desc>
+    <category>VARIETATS</category>
   </programme>
-  <programme start="20261230013613 +0100" channel="c33.cat" stop="20261230030714 +0100">
-    <title>Sagrada família, el repte de Gaudí</title>
-    <sub-title>Sagrada Família, el repte de Gaudí</sub-title>
-    <desc>Sagrada Família, el repte de Gaudí (2022), una producción de Produccions Quart en coproducció amb Atomis Media i Gedeon Programmes, amb la participació de Televisió de Catalunya, Arte, M+, Tourespaña, i el suport de l'ICEC.Dirigit per Marc Jampolsky, reconegut internacionalment pels seus documentals sobre grans monuments històrics com Versalles o el Vaticà, 'Sagrada Família, el repte de Gaudí' relata la desmesura artística de Gaudí en la recta final de la construcció del temple, l'únic del món començat al segle XIX que encara es continua aixecant al XX. Equip:Direcció: Marc JampolskyGuió: Marc Jampolsky i Marie ThiryRealització: Raul FernándezProducció: Abigaïl Schaaff, Isavel Raventós, Stephane MillereProducció executiva TV3: Jordi Ambròs HortensiEdició continguts TV3: Montse Armengou MartínRealització TV3: Jacob Peña GómezProducció delegada TV3: Daniel Barea DelgadoDirector de fotografia: Raul FernándezMuntatge: Giller PerruDirector de producció: Rejané Gay, Diane Riethof i Jorge VelascoMúsica: Bruno CourtinLingüista: David ArnauGrafisme: Christophe DentinVeu en off: Luis Posadas</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261230081544 +0100" channel="c33.cat" stop="20261230084159 +0100">
+    <title>Caçadors de bolets</title>
+    <sub-title>Mamis Hoquei</sub-title>
+    <desc>Aquesta setmana anem al parc natural de Sant Llorenç del Munt, al Vallès Occidental, acompanyant unes mares jugadores d'hoquei. Són cinc representants de l'equip Matadepera 88, amb diferents nivells de cultura boletaire. Unes en saben molt (i ho demostren) i les altres n'estan aprenent. Al final, però, totes acaben amb uns cistells espectaculars, plens d'ous de reig, carlets, llenegues i rovellons.</desc>
+    <category>DOCUMENTAL DOCUDRAMA</category>
   </programme>
 </tv>
