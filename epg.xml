@@ -3,38 +3,41 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261230070000 +0100" channel="tv3uhd.cat" stop="20261230100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261230153520 +0100" channel="tv3uhd.cat" stop="20261230161716 +0100">
+    <title>Terra de fortuna</title>
+    <sub-title>La vall de Dirdal</sub-title>
+    <desc>La Phillips Petroleum busca un lloc a la costa per construir-hi un enorme dipòsit de petroli. Una de les zones candidates és la vall de Dirdal, on hi ha la granja de la família Hellevik. L'Anna posa en pràctica els coneixements adquirits a l'ajuntament... amb conseqüències tràgiques.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
-  <programme start="20261230100000 +0100" channel="tv3uhd.cat" stop="20261230120000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261230161716 +0100" channel="tv3uhd.cat" stop="20261230170950 +0100">
+    <title>Terra de fortuna</title>
+    <sub-title>Esperança i engany</sub-title>
+    <desc>En Christian i en Martin decideixen fundar una empresa de busseig, però necessiten capital per començar. L'Ingrid i en Fredrik Nyman elaboren un pla per ajudar el seu fill. Al mateix temps, un vell amic de la Toril torna a la ciutat.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261230070000 +0100" channel="tvi.cat" stop="20261230095958 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261230153104 +0100" channel="tvi.cat" stop="20261230161131 +0100">
+    <title>La Riera</title>
+    <sub-title>Un cadàver incòmode</sub-title>
+    <desc>En Claudi es veu obligat a ajudar en Guillem i en Balló a solucionar el problema del difunt inesperat. Per la seva banda, els Flaquer, que no suporten estar enfadats, han d'escoltar els consells dels seus fills si volen arreglar el problema. El secret d'en Lluís i la Marina va deixant de ser-ho. D'una manera lenta, però implacable... I mossèn Bernat explica a en Mauri que ha trobat el pare Isidre.</desc>
+    <category>TELENOVEL·LA</category>
   </programme>
-  <programme start="20261230095958 +0100" channel="tvi.cat" stop="20261230115959 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261230161131 +0100" channel="tvi.cat" stop="20261230165214 +0100">
+    <title>La Riera</title>
+    <sub-title>La Lídia d'assabenta dels plans d'en Claudi</sub-title>
+    <desc>La Lídia sabrà que en Claudi ha venut la seva part del negoci. En Balló li explica la resta i ella explota. Mentrestant, en Casellas no es veu amb cor de compartir la seva malaltia amb la Laura. A la cuina, es va coent una conxorxa per ajudar en Carlos a fer vacances. I la Txell decideix enfrontar-se als seus fantasmes i se'n va a parlar amb en Mauri.</desc>
+    <category>TELENOVEL·LA</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261230070000 +0100" channel="324.cat" stop="20261230100000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261230143000 +0100" channel="324.cat" stop="20261230163000 +0100">
+    <title>Telenotícies migdia</title>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230100000 +0100" channel="324.cat" stop="20261230120000 +0100">
+  <programme start="20261230163000 +0100" channel="324.cat" stop="20261230170000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,45 +45,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261230070515 +0100" channel="esport3.cat" stop="20261230081251 +0100">
-    <title>Gales esportives</title>
-    <sub-title>Gala de les Estrelles del Futbol Català 2026</sub-title>
-    <desc>14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.</desc>
-    <category>RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261230152033 +0100" channel="esport3.cat" stop="20261230161233 +0100">
+    <title>A tocar de l'aigua</title>
+    <sub-title>El Segre VI; el Set, Utxesa i el Cinca</sub-title>
+    <desc>En aquest darrer capítol d''A tocar de l'aigua', recorrerem la part baixa del riu Segre. A Leida, visitarem la Seu Vella, aquest monument gòtic impressionant edificat dalt del turó que presideix la ciutat, amb uns bells finestrals ogivals al claustre, des dels quals es pot contemplar la preciosa vista de la plana; també al terme de Lleida, hi ha el Parc de la Mitjana, de gran interès ecològic. També seguirem el curs del riu Set i el tram català del Cinca, fins a l'aiguabarreig amb el Segre.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261230081251 +0100" channel="esport3.cat" stop="20261230082938 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261230161233 +0100" channel="esport3.cat" stop="20261230165914 +0100">
+    <title>País d'altura</title>
+    <sub-title>Vall d'Aran</sub-title>
+    <desc>Muntanyes de postal, pobles amb noms que semblen inventats i una natura desbocada. A la Vall d'Aran hi caben el romànic, la neu, les olles araneses i fins i tot algun ieti despistat.</desc>
+    <category>ENTRETENIMENT</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261230080405 +0100" channel="sx3.cat" stop="20261230081318 +0100">
-    <title>Titó</title>
-    <sub-title> Excursió a tirar la carta als Reis</sub-title>
-    <desc>Avui anirem amb la Tat a tirar la carta als Reis. Ens trobarem amb els carters reials i ajudarem el Ruquicorn, que encara ha d'escriure la carta. Per cert, en John C arribarà a temps per tirar la seva carta?</desc>
-    <category>ALTRES</category>
+  <programme start="20261230155905 +0100" channel="sx3.cat" stop="20261230160545 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Agafa'l!</sub-title>
+    <desc>En Bitzer, el gos que vigila el ramat d'en Shaun, s'ha enamorat d'una gosseta del càmping que hi ha a la vora de la granja. Quin vigilarà, ara, les ovelles?! Si no hi ha algú que posi una mica d'ordre, això acabarà sent un orgue de xais! Sort que en Shaun sap com fer-ho perquè en Bitzer torni a la feina...</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261230081318 +0100" channel="sx3.cat" stop="20261230082514 +0100">
-    <title>Titó</title>
-    <sub-title>Excursió amb la sopa de galets</sub-title>
-    <desc>És Nadal! I aquestes festes segurament fareu algun dinar amb la família i potser menjareu sopa de galets. Voleu saber d'on surten els galets? A l'excursió d'avui ho descobrirem!</desc>
-    <category>ALTRES</category>
+  <programme start="20261230160545 +0100" channel="sx3.cat" stop="20261230161145 +0100">
+    <title>El xai Shaun</title>
+    <sub-title>Romàntic i desesperat</sub-title>
+    <desc>Avui el granger vol organitzar un sopar romàntic per una noia que li agrada molt, però té un petit problema... No sap cuinar! A més, per acabar-ho d'adobar, en Bitzer, de cambrer, és un zero a l'esquerra. Et sembla que hi poden fer alguna cosa, en Shaun i companyia? Aviat ho sabrem!</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261230072842 +0100" channel="c33.cat" stop="20261230081544 +0100">
-    <title>El Foraster</title>
-    <sub-title>Espinelves</sub-title>
-    <desc>Aquesta setmana el Foraster visita Espinelves (202 habitants), a Osona, el poble que cada any dóna el tret de sortida a les festes de Nadal amb la fira de l'avet. Com diuen aquí, el Nadal comença a Espinelves. Més de setanta mil persones recorreran els tres carrers engalanats del poble a la recerca del seu avet, però abans que arribi tota la gentada, el Foraster compartirà amb tots els veïns d'Espinelves els dies previs a la setmana més important de l'any. Descobrirà que els avets van bé per als refredats i, fins i tot, aprendrà a arrencar-los amb les mans, però sobretot coneixerà una persona única, segurament el capellà més singular de Catalunya: un mossèn que fa misses cronometrades i que s'escalfa amb fustes que no provenen precisament del bosc. Un capellà únic per a una fira única.</desc>
-    <category>VARIETATS</category>
+  <programme start="20261230153150 +0100" channel="c33.cat" stop="20261230163218 +0100">
+    <title>Una altra història</title>
+    <sub-title>Monestir de Sant Pere de Rodes a Girona</sub-title>
+    <desc>Els pelegrins durant l'Edat Mitjana arribaven a Sant Pere de Rodes després de mesos de viatge. Una altra història es trasllada a aquest monument amb les millors vistes sobre el Cap de Creus amb l'Albert Om i l'equip d'historiadors. Els hi esperen unes relíquies que expliquen perquè la festa major de Castelló d'Empúries va canviar de dia després de la Guerra Civil, un casc de la dansa de la mort de Verges o les primeres capses que va comercialitzar les galetes Birba.</desc>
+    <category>CONCURS</category>
   </programme>
-  <programme start="20261230081544 +0100" channel="c33.cat" stop="20261230084159 +0100">
-    <title>Caçadors de bolets</title>
-    <sub-title>Mamis Hoquei</sub-title>
-    <desc>Aquesta setmana anem al parc natural de Sant Llorenç del Munt, al Vallès Occidental, acompanyant unes mares jugadores d'hoquei. Són cinc representants de l'equip Matadepera 88, amb diferents nivells de cultura boletaire. Unes en saben molt (i ho demostren) i les altres n'estan aprenent. Al final, però, totes acaben amb uns cistells espectaculars, plens d'ous de reig, carlets, llenegues i rovellons.</desc>
-    <category>DOCUMENTAL DOCUDRAMA</category>
+  <programme start="20261230163218 +0100" channel="c33.cat" stop="20261230170054 +0100">
+    <title>Quèquicom</title>
+    <sub-title>QQC i... El control del pes</sub-title>
+    <desc>Quina és la fórmula per mantenir un pes correcte i saludable? Al QQCi... coneixerem quins són els aliments i les pautes indispensables per seguir una bona dieta i controlar el pes, i confeccionarem una cistella de la compra ideal. A més, també veurem com funciona el cos quan ingerim quantitats de glucosa que no són necessàries.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
 </tv>
