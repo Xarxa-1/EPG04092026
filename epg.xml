@@ -3,38 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261231013934 +0100" channel="tv3uhd.cat" stop="20261231040000 +0100">
+  <programme start="20261231070000 +0100" channel="tv3uhd.cat" stop="20261231100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261231040000 +0100" channel="tv3uhd.cat" stop="20261231044834 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>The Big Jamboree</sub-title>
-    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <category>JAZZ</category>
+  <programme start="20261231100000 +0100" channel="tv3uhd.cat" stop="20261231120000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261231013934 +0100" channel="tvi.cat" stop="20261231040000 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <programme start="20261231040000 +0100" channel="tvi.cat" stop="20261231044834 +0100">
-    <title>Cava de Blues</title>
-    <sub-title>- The Big Jamboree</sub-title>
-    <desc>Sense Descripció</desc>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261231010000 +0100" channel="324.cat" stop="20261231060000 +0100">
+  <programme start="20261231070000 +0100" channel="tvi.cat" stop="20261231100000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261231060000 +0100" channel="324.cat" stop="20261231070000 +0100">
+  <programme start="20261231100000 +0100" channel="tvi.cat" stop="20261231120000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261231070000 +0100" channel="324.cat" stop="20261231100000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20261231100000 +0100" channel="324.cat" stop="20261231120000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -42,43 +42,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261231021827 +0100" channel="esport3.cat" stop="20261231034241 +0100">
-    <title>Tot Costa</title>
-    <sub-title>Tres dies pel derbi</sub-title>
-    <desc>Quan falten tres dies pel derbi, l'analitzem amb Carlos Kameni. En fem tertúlia amb Anaïs Martí, Ferran Correas i Bernat Soler. A més, entrevistem Carles Martínez, entrenador català del Bayern Leverkusen, actual líder de la Bundeslliga.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261231085945 +0100" channel="esport3.cat" stop="20261231100748 +0100">
+    <title>Gales esportives</title>
+    <sub-title>Gala de les Estrelles del Futbol Català 2026</sub-title>
+    <desc>14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20261231034241 +0100" channel="esport3.cat" stop="20261231035848 +0100">
-    <title>3CatInfo Esports</title>
-    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20261231100748 +0100" channel="esport3.cat" stop="20261231103315 +0100">
+    <title>Salpem!</title>
+    <sub-title>Roses</sub-title>
+    <desc>'Salpem!' proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.</desc>
+    <category>MAGAZINE ESPECIALITZAT</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261231022701 +0100" channel="sx3.cat" stop="20261231024739 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Rogercop</sub-title>
-    <desc>El dia que se celebra la jornada de pares a l'institut, la Chloé perd un braçalet molt valuós i no triga ni un segon a culpar la Marinette. L'alcalde, molt nerviós,intenta obligar el Roger, l'agent de policia, a escorcollar la Marinette, i això desencadena una nova aventura amb un nou malvat que amenaça la pau a París. </desc>
+  <programme start="20261231093356 +0100" channel="sx3.cat" stop="20261231094608 +0100">
+    <title>Els barrufets (3D)</title>
+    <sub-title>La renovació</sub-title>
+    <desc>El Barrufet Presumit somia que els barrufets porten vestits de diferents colors i teixits. Quan es desperta, corre a explicar-li al Barrufet Sastre que el seu somni es podria fer realitat. Tots dos, entusiasmats, li fan la proposta al Gran Barrufet, que els autoritza a dissenyar un vestit nou per als barrufets. Però el que havia de ser un projecte en equip s'acaba convertint en una lluita d'egos entre el Sastre i el Presumit.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261231024739 +0100" channel="sx3.cat" stop="20261231030817 +0100">
-    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title>Horrificator</sub-title>
-    <desc>En aquest episodi, tota la classe de la Marinette ha decidit fer una pel·lícula per presentar-la a un concurs. Però el que havia de ser una col·laboració entre tots acabarà sent un desastre, i la protagonista del curt acabarà caient a les urpes del malvat Esfinx.</desc>
+  <programme start="20261231094608 +0100" channel="sx3.cat" stop="20261231095708 +0100">
+    <title>Els barrufets (3D)</title>
+    <sub-title>Barruf al futur!, 1a part</sub-title>
+    <desc>Sense voler, la Flor fa caure la Barrufeta dins d'un barril de fems que transporta el Pagès. Per mirar d'esmenar l'error i que la Barrufeta no l'atonyini, li demana ajuda a l'Inventor, que crea una màquina del temps amb què podrà retrocedir al moment previ a la catàstrofe. Després de diversos intents infructuosos, tots dos van a parar a l'edat de pedra, on trobaran uns troglodites sospitosament semblants als barrufets.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261231022237 +0100" channel="c33.cat" stop="20261231034455 +0100">
-    <title>La veu de Thaïs</title>
-    <desc>Documental històric-biogràfic sobre Elena Jordi, la primera directora de cinema d'Espanya. Utilitzant una veu en off femenina, fotografies i metratge d'arxiu, el documental és un retrat biogràfic d'Elena Jordi, centrant-se en la seva vida a Barcelona i en la producció de Thaïs, l'única pel·lícula que va dirigir. Les entrevistes amb especialistes i familiars, acompanyen l'espectador a descobrir qui era aquesta dona, convertint-se, al final, en una reflexió sobre l'oblit del nostre patrimoni històric, cultural i humà.</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
-  </programme>
-  <programme start="20261231034455 +0100" channel="c33.cat" stop="20261231050731 +0100">
-    <title>Sopa de Cabra, tornar enrere</title>
-    <desc>'Sopa de Cabra, tornar enrere' (2025) és una producció de 3Cat amb la col·laboració de La Manchester.Durant quatre dècades, Sopa de Cabra ha estat un dels grups de rock més exitosos i aclamats de Catalunya. Aquest documental relata la convivència dins el grup al llarg de tota la seva trajectòria de la mà dels seus quatre integrants vius que expliquen sense filtres com ha estat el camí compartit. Un recorregut que va començar en una casa ocupada de Girona i que els ha portat a convertir-se en protagonistes de la història musical del país. Com han aconseguit resistir com a banda després de tants anys? Fitxa tècnica: Direcció: Jordi Call Guió: Marc Serena i Jordi CallRealització i direcció de fotografia: Marc González Producció executiva 3Cat: David Bassa Cabanas, Silvia Pairó Vila Producció executiva La Manchester: Guillem Cabra Direcció de producció La Manchester: Alba Grifell Coordinació de continguts 3Cat: Montse Armengou Martín Producció delegada 3Cat: Joan Carles VillacrecesResponsable d'imatge 3Cat: Xavier Garcia Balañà © 2025 Una producció de 3Cat amb la col·laboració de La Manchester</desc>
+  <programme start="20261231085039 +0100" channel="c33.cat" stop="20261231095118 +0100">
+    <title>Gàdor i els taurons</title>
+    <desc>En la seva croada personal en defensa dels taurons, la científica marina Gàdor Muntaner s'embarca en un viatge a la recerca de l'animal que troba tan fascinant. El viatge de la Gàdor ens porta a un mar i dos oceans. Acompanyada per l'instructor de busseig i càmera submarí Jordi Atienza, el periple de la Gàdor comença a la Mediterrània, a Mallorca, on fa immersió a la reserva marina de l'Illa del Toro. Aquí, el tauró blau, o tintorera, està en perill d'extinció. Després visita la Baixa Califòrnia, a Mèxic, on va escriure la seva tesi sobre els contaminants que afecten el gran tauró blanc i va fundar una ONG. Aquí, a l'oceà Pacífic, encara es pesquen taurons. La Gàdor treballa amb els pescadors locals perquè canviïn el model de negoci, per convèncer-los que val més un tauró viu que un tauró mort. La Gàdor acaba el seu viatge a les Maldives, a l'oceà Índic, on va veure el seu primer tauró, un moment que li va canviar la vida. I a la seva mare, que l'acompanyava, també. Allà es retroba amb el seu amic Mohamed i té l'objectiu final de comprovar com ha augmentat la població de taurons tigre a causa de la protecció que n'han fet. Seria el lloc on les coses es fan millor, si no fos que en altres zones dels atols hi ha illes flotants de plàstics. </desc>
     <category>DOCUMENTAL</category>
+  </programme>
+  <programme start="20261231095118 +0100" channel="c33.cat" stop="20261231104136 +0100">
+    <title>This Is Art</title>
+    <sub-title>Emoció</sub-title>
+    <desc>En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
 </tv>
