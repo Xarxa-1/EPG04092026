@@ -3,40 +3,38 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261230220626 +0100" channel="tv3uhd.cat" stop="20261230233143 +0100">
-    <title>Joc de cartes</title>
-    <sub-title>El millor concursant amb caràcter de Tarragona</sub-title>
-    <desc>Les segones oportunitats sempre tenen un ingredient especial, sobretot quan hi ha comptes pendents. En aquest programa, en Marc Ribas reuneix quatre restauradors que ja coneixen Joc de cartes i que tornen disposats a demostrar que, més enllà de la seva cuina, són els que tenen més caràcter de la demarcació de Tarragona. Els protagonistes són la Gemma, de Casa Lupe, i l'Aida, de Les Palmeres, totes dues de les Cases d'Alcanar; el Xavi, de Casa Macarrilla, a Cambrils; i el Joan, de L'Hermita, a Altafulla. Quatre concursants que no havien coincidit mai en una mateixa competició i que ara s'enfrontaran cara a cara. Les visites, les valoracions i les puntuacions faran viure moments de molta intensitat. Amb l'experiència d'haver passat pel programa, tots quatre saben què els espera, però només un demostrarà que és el concursant amb més caràcter de Tarragona.</desc>
-    <category>ALTRES</category>
+  <programme start="20261231013934 +0100" channel="tv3uhd.cat" stop="20261231040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230233143 +0100" channel="tv3uhd.cat" stop="20261231004847 +0100">
-    <title>Joc de cartes</title>
-    <sub-title>- El millor restaurant d'especialitat de Tarragona</sub-title>
-    <desc>Sense Descripció</desc>
+  <programme start="20261231040000 +0100" channel="tv3uhd.cat" stop="20261231044834 +0100">
+    <title>Cava de Blues</title>
+    <sub-title>The Big Jamboree</sub-title>
+    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <category>JAZZ</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261230220130 +0100" channel="tvi.cat" stop="20261230225037 +0100">
-    <title>Gran Nord</title>
-    <sub-title>La cuita del sol</sub-title>
-    <desc>Ha arribat l'esdeveniment esportiu de l'any a Nord: la cuita del sol. Un cursa d'alta muntanya en què els corredors empaiten el sol muntanya amunt. Una cursa en què no només hi ha en joc un premi en metàl·lic, sinó una rivalitat llegendària amb Sud, els veïns de l'altre costat de la frontera. Una cursa amb la qual el Pep podrà demostrar als seus pares -de visita a Nord-, als seus veïns i a ell mateix qui és en realitat...</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20261231013934 +0100" channel="tvi.cat" stop="20261231040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20261230225037 +0100" channel="tvi.cat" stop="20261230233803 +0100">
-    <title>Històries de l'escola</title>
-    <sub-title>Les distàncies</sub-title>
-    <desc>Retrat de l'activitat dels professionals de CAPs rurals, on es practica una medicina més pròxima i amb més temps d'atenció al pacient, però que té altres condicionants, com el fet d'haver de cobrir un ampli territori o la necessitat de desplaçar-se molts quilòmetres en cas d'urgència. </desc>
-    <category>ALTRES</category>
+  <programme start="20261231040000 +0100" channel="tvi.cat" stop="20261231044834 +0100">
+    <title>Cava de Blues</title>
+    <sub-title>- The Big Jamboree</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261230210000 +0100" channel="324.cat" stop="20261230230000 +0100">
-    <title>Telenotícies vespre</title>
+  <programme start="20261231010000 +0100" channel="324.cat" stop="20261231060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230230000 +0100" channel="324.cat" stop="20261231003000 +0100">
+  <programme start="20261231060000 +0100" channel="324.cat" stop="20261231070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,43 +42,41 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261230220317 +0100" channel="esport3.cat" stop="20261230223522 +0100">
-    <title>Zona zàping</title>
-    <sub-title>Resum de l'any 2026 (1ª part)</sub-title>
-    <desc>En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <category>ALTRES</category>
+  <programme start="20261231021827 +0100" channel="esport3.cat" stop="20261231034241 +0100">
+    <title>Tot Costa</title>
+    <sub-title>Tres dies pel derbi</sub-title>
+    <desc>Quan falten tres dies pel derbi, l'analitzem amb Carlos Kameni. En fem tertúlia amb Anaïs Martí, Ferran Correas i Bernat Soler. A més, entrevistem Carles Martínez, entrenador català del Bayern Leverkusen, actual líder de la Bundeslliga.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20261230223522 +0100" channel="esport3.cat" stop="20261230230000 +0100">
-    <title>Zona zàping</title>
-    <sub-title>Resum de l'any 2026 (2ª part)</sub-title>
-    <desc>Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
-    <category>ALTRES</category>
+  <programme start="20261231034241 +0100" channel="esport3.cat" stop="20261231035848 +0100">
+    <title>3CatInfo Esports</title>
+    <desc>Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261230215954 +0100" channel="sx3.cat" stop="20261230222219 +0100">
-    <title>El detectiu Conan</title>
-    <sub-title>El gat de la sort ho ha vist tot</sub-title>
-    <desc>En Conan, en Kogoro i la Ran han anat a veure ocells. A través dels binocles descobreixen el cadàver d'un home ajagut a l'interior d'una casa. La víctima, un aspirant a músic que vivia a l'estranger, havia tornat al Japó just el dia abans i, segons la declaració del seu germà, algunes de les guitarres de la seva col·lecció han desaparegut.</desc>
+  <programme start="20261231022701 +0100" channel="sx3.cat" stop="20261231024739 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Rogercop</sub-title>
+    <desc>El dia que se celebra la jornada de pares a l'institut, la Chloé perd un braçalet molt valuós i no triga ni un segon a culpar la Marinette. L'alcalde, molt nerviós,intenta obligar el Roger, l'agent de policia, a escorcollar la Marinette, i això desencadena una nova aventura amb un nou malvat que amenaça la pau a París. </desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261230222219 +0100" channel="sx3.cat" stop="20261230224249 +0100">
-    <title>El detectiu Conan</title>
-    <sub-title>En Buchi torna un favor.</sub-title>
-    <desc>En Takagi rep una trucada d'un home que diu que li vol donar certa informació per tornar-li un favor. Però quan va al parc on han quedat, l'home apareix assassinat amb una nota a la butxaca. En Kogoro i en Conan, que en aquell moment l'acompanyen, decideixen investigar el cas.</desc>
+  <programme start="20261231024739 +0100" channel="sx3.cat" stop="20261231030817 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Horrificator</sub-title>
+    <desc>En aquest episodi, tota la classe de la Marinette ha decidit fer una pel·lícula per presentar-la a un concurs. Però el que havia de ser una col·laboració entre tots acabarà sent un desastre, i la protagonista del curt acabarà caient a les urpes del malvat Esfinx.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261230220644 +0100" channel="c33.cat" stop="20261230225842 +0100">
-    <title>La Renaixença</title>
-    <sub-title>La cremallera</sub-title>
-    <desc>La cremallera, tu, invent de doble fil. Molt bon invent quan funciona, però quan s'encalla i s'obre per sota, és la cosa més terrible del món. Sou de botons o de cremallera? Avui ens visita en Natxo Tarrés, llegenda viva de l'escena música catalana, amb unes cançons que han passat de generació en generació. Per rematar-ho, passagem un gos d'adopció per l'enterrament del papa Pius XII, un pontífex que va explotar dins del taüt!</desc>
-    <category>ALTRES</category>
+  <programme start="20261231022237 +0100" channel="c33.cat" stop="20261231034455 +0100">
+    <title>La veu de Thaïs</title>
+    <desc>Documental històric-biogràfic sobre Elena Jordi, la primera directora de cinema d'Espanya. Utilitzant una veu en off femenina, fotografies i metratge d'arxiu, el documental és un retrat biogràfic d'Elena Jordi, centrant-se en la seva vida a Barcelona i en la producció de Thaïs, l'única pel·lícula que va dirigir. Les entrevistes amb especialistes i familiars, acompanyen l'espectador a descobrir qui era aquesta dona, convertint-se, al final, en una reflexió sobre l'oblit del nostre patrimoni històric, cultural i humà.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20261230225842 +0100" channel="c33.cat" stop="20261231002130 +0100">
+  <programme start="20261231034455 +0100" channel="c33.cat" stop="20261231050731 +0100">
     <title>Sopa de Cabra, tornar enrere</title>
     <desc>'Sopa de Cabra, tornar enrere' (2025) és una producció de 3Cat amb la col·laboració de La Manchester.Durant quatre dècades, Sopa de Cabra ha estat un dels grups de rock més exitosos i aclamats de Catalunya. Aquest documental relata la convivència dins el grup al llarg de tota la seva trajectòria de la mà dels seus quatre integrants vius que expliquen sense filtres com ha estat el camí compartit. Un recorregut que va començar en una casa ocupada de Girona i que els ha portat a convertir-se en protagonistes de la història musical del país. Com han aconseguit resistir com a banda després de tants anys? Fitxa tècnica: Direcció: Jordi Call Guió: Marc Serena i Jordi CallRealització i direcció de fotografia: Marc González Producció executiva 3Cat: David Bassa Cabanas, Silvia Pairó Vila Producció executiva La Manchester: Guillem Cabra Direcció de producció La Manchester: Alba Grifell Coordinació de continguts 3Cat: Montse Armengou Martín Producció delegada 3Cat: Joan Carles VillacrecesResponsable d'imatge 3Cat: Xavier Garcia Balañà © 2025 Una producció de 3Cat amb la col·laboració de La Manchester</desc>
     <category>DOCUMENTAL</category>
