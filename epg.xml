@@ -3,40 +3,40 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261231223728 +0100" channel="tv3uhd.cat" stop="20261231233211 +0100">
-    <title>Polònia</title>
-    <sub-title>Les altres campanades, a 'Polònia'</sub-title>
-    <desc>'Polònia' especial Cap d'Any. Enguany, els presentadors de les campanades tornen a ser Laura Escanes i Miki Núñez, però a 'Polònia' hem tingut accés a les proves dels presentadors descartats. Així, veiem com acomiaden l'any diferents parelles: Feijóo (David Marcé) i Abascal (Noé Blancafort), Nogueras (Alba Florejachs) i Rufián (Xavi Espinosa) o Quim Monzó (Pep Plaza) i Pere Gimferrer (Cesc Casanovas), entre d'altres. A més, entre presentació i presentació, aprofitem per veure un resum amb els millors esquetxos de l'any. Recordem, per exemple, 'L'odissea' de Puigdemont (Queco Novell) per tornar a Catalunya, 'Una bola y negra', la nova pel·lícula dels Fatxis, els alter ego del Javis, o l'anunci de 'Destrossa dels Vents', un casal de vacances per als joves del moviment Blocus. També hi ha musicals sobre els temes que han marcat el 2026, com 'My house', sobre l'àtic d'Ayuso (Lara Díez); 'Maricarmen', per repassar les protestes de l'habitatge; 'Javier, el votant de Vox', on Sílvia Orriols (Nesa Vidaurrázaga) busca nous militants per Aliança Catalana, o 'Sense pressa', paròdia d''Under pressure', amb Oriol Junqueras (Cesc Casanovas) acusant Salvador Illa (Queco Novell) de no tenir pressa per aprovar els pressupostos de la Generalitat. I naturalment, no ens oblidem de les eleccions del 29N, amb musicals com 'Bye bye, Feijóo', on els membres de Vox i la dreta mediàtica demanen les carteres de ministres que els corresponen, o el 'Depende' electoral, en què tots els candidats demanen el vot per al seu partit. </desc>
-    <category>GAGS. HUMOR</category>
-  </programme>
-  <programme start="20261231233211 +0100" channel="tv3uhd.cat" stop="20261231235700 +0100">
-    <title>Campanades de Cap d'Any</title>
-    <sub-title>Que vinguin els anys</sub-title>
-    <category>ESPECIALS</category>
-  </programme>
-  <channel id="tvi.cat">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261231223727 +0100" channel="tvi.cat" stop="20261231233210 +0100">
-    <title>Polònia</title>
-    <sub-title>Les altres campanades, a 'Polònia'</sub-title>
-    <desc>'Polònia' especial Cap d'Any. Enguany, els presentadors de les campanades tornen a ser Laura Escanes i Miki Núñez, però a 'Polònia' hem tingut accés a les proves dels presentadors descartats. Així, veiem com acomiaden l'any diferents parelles: Feijóo (David Marcé) i Abascal (Noé Blancafort), Nogueras (Alba Florejachs) i Rufián (Xavi Espinosa) o Quim Monzó (Pep Plaza) i Pere Gimferrer (Cesc Casanovas), entre d'altres. A més, entre presentació i presentació, aprofitem per veure un resum amb els millors esquetxos de l'any. Recordem, per exemple, 'L'odissea' de Puigdemont (Queco Novell) per tornar a Catalunya, 'Una bola y negra', la nova pel·lícula dels Fatxis, els alter ego del Javis, o l'anunci de 'Destrossa dels Vents', un casal de vacances per als joves del moviment Blocus. També hi ha musicals sobre els temes que han marcat el 2026, com 'My house', sobre l'àtic d'Ayuso (Lara Díez); 'Maricarmen', per repassar les protestes de l'habitatge; 'Javier, el votant de Vox', on Sílvia Orriols (Nesa Vidaurrázaga) busca nous militants per Aliança Catalana, o 'Sense pressa', paròdia d''Under pressure', amb Oriol Junqueras (Cesc Casanovas) acusant Salvador Illa (Queco Novell) de no tenir pressa per aprovar els pressupostos de la Generalitat. I naturalment, no ens oblidem de les eleccions del 29N, amb musicals com 'Bye bye, Feijóo', on els membres de Vox i la dreta mediàtica demanen les carteres de ministres que els corresponen, o el 'Depende' electoral, en què tots els candidats demanen el vot per al seu partit. </desc>
-    <category>GAGS. HUMOR</category>
-  </programme>
-  <programme start="20261231233210 +0100" channel="tvi.cat" stop="20261231235700 +0100">
-    <title>Campanades de Cap d'Any</title>
-    <sub-title>Que vinguin els anys</sub-title>
-    <category>ESPECIALS</category>
-  </programme>
-  <channel id="324.cat">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261231230000 +0100" channel="324.cat" stop="20270101002000 +0100">
+  <programme start="20270101023512 +0100" channel="tv3uhd.cat" stop="20270101040000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20270101002000 +0100" channel="324.cat" stop="20270101010000 +0100">
+  <programme start="20270101040000 +0100" channel="tv3uhd.cat" stop="20270101044547 +0100">
+    <title>Cava de Blues</title>
+    <sub-title>Biel's Lower &amp; East Combo</sub-title>
+    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <category>JAZZ</category>
+  </programme>
+  <channel id="tvi.cat">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20270101023512 +0100" channel="tvi.cat" stop="20270101040000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20270101040000 +0100" channel="tvi.cat" stop="20270101044547 +0100">
+    <title>Cava de Blues</title>
+    <sub-title>Biel's Lower &amp; East Combo</sub-title>
+    <desc>Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <category>JAZZ</category>
+  </programme>
+  <channel id="324.cat">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20270101010000 +0100" channel="324.cat" stop="20270101060000 +0100">
+    <title>Notícies 3CatInfo</title>
+    <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <category>INFORMATIU DIÀRI</category>
+  </programme>
+  <programme start="20270101060000 +0100" channel="324.cat" stop="20270101070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -44,45 +44,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261231224757 +0100" channel="esport3.cat" stop="20261231235700 +0100">
+  <programme start="20270101033347 +0100" channel="esport3.cat" stop="20270101050327 +0100">
+    <title>Billar a 3 bandes</title>
+    <sub-title>Dani Sánchez - Dong-eun Lim / PBA Tour</sub-title>
+    <desc>El català Dani Sánchez disputa una de les partides destacades del circuit professional de billar a tres bandes contra el sud-coreà Dong-eun Lim.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
+  </programme>
+  <programme start="20270101050327 +0100" channel="esport3.cat" stop="20270101060037 +0100">
     <title>Onze</title>
     <sub-title>Un Onze de Cine</sub-title>
     <desc>Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
     <category>MAGAZINE</category>
   </programme>
-  <programme start="20261231235700 +0100" channel="esport3.cat" stop="20270101001403 +0100">
-    <title>Campanades de Cap d'Any</title>
-    <sub-title>Campanades 2027</sub-title>
-    <category>ESPECIALS</category>
-  </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261231230618 +0100" channel="sx3.cat" stop="20261231232710 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>Ai ai</sub-title>
-    <desc>Mentre els membres de l'equip Kratt es distreuen jugant a pirates per l'oceà Índic, descobreixen un nàufrag molt estrany, un animal que sembla d'un altre món. Els germans se'n van de missió per esbrinar de quin lloc és originari i així sabran on tornar-lo, i mentrestant la resta de la colla es queda a la Nau Tortuga cuidant el nàufrag i provant de descobrir de quin animal es tracta. </desc>
+  <programme start="20270101035039 +0100" channel="sx3.cat" stop="20270101041117 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>El Cavaller Negre</sub-title>
+    <desc>L'Armand d'Argencourt perd les eleccions municipals davant del senyor Bourgeois. Aprofitant el disgust del perdedor, l'Esfinx l'akumatitza en el Cavaller Negre, un avantpassat seu que havia governat París amb mà de ferro i que vol reclutar un exèrcit de cavallers. Mentrestant a l'institut han d'elegir el delegat de classe, que des de fa molts cursos és la Chloé, que s'aferra al càrrec.</desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20261231232710 +0100" channel="sx3.cat" stop="20261231234719 +0100">
-    <title>Els germans Kratt</title>
-    <sub-title>Potes de lèmur</sub-title>
-    <desc>L'Equip Kratt arriba a Madagascar i aterra en una zona del sud de l'illa que rep el nom d'Espinar semidesèrtic, on descobreixen els lèmurs sifaques. Aprenen moltes coses d'aquests curiosos animals i sobretot els meravella la manera de desplaçar-se: fent bots verticals i saltant d'arbre en arbre. Una vegada més, però, s'han d'enfrontar amb el terrible xef Gormand, especialista a fer plats amb espècies en perill d'extinció, com ara els sifaques.</desc>
+  <programme start="20270101041117 +0100" channel="sx3.cat" stop="20270101043217 +0100">
+    <title>Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title>Kung Food</sub-title>
+    <desc>L'oncle de la Marinette, un cuiner molt famós a la Xina, arriba a París per participar en un concurs mundial de xefs. Però com sempre, l'enveja i la mala fet de la Chloé provocarà problemes que l'Esfinx sabrà aprofitar en benefici seu. </desc>
     <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261231230047 +0100" channel="c33.cat" stop="20261231232531 +0100">
-    <title>Mr. Bean</title>
-    <sub-title>Bon Nadal Mr. Bean</sub-title>
-    <desc>Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20270101035246 +0100" channel="c33.cat" stop="20270101041624 +0100">
+    <title>Més Dinamita</title>
+    <sub-title>Teleaddictes</sub-title>
+    <desc>Una mena de metacapítol on els personatges de l'episodi, gràcies a les noves tecnologies, segueixen els esquetxos que ells mateixos estan protagonitzant.</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
-  <programme start="20261231232531 +0100" channel="c33.cat" stop="20261231235029 +0100">
-    <title>Mr. Bean</title>
-    <sub-title>TORNEM A L'ESCOLA, MR. BEAN</sub-title>
-    <desc>Un dia d'Educació per a Adults fa tornar Mr. Bean a la seva escola local, on té diverses lliçons per aprendre. El caos és gairebé equivalent a la confusió que es forma per entrar, per casualitat, a una classe d'art. Després de ser esbronçat pel professor de judo, Mr. Bean s'adona que ha perdut uns pantalons d'anar a caçar. La seva alegria quan, per fi, troba els pantalons s'acaba ràpid en veure que el seu estimat cotxe ha estat aixafat per un tanc. Però, fins i tot llavors, troba que la vida té les seves compensacions</desc>
-    <category>TELESÈRIE</category>
+  <programme start="20270101041624 +0100" channel="c33.cat" stop="20270101044028 +0100">
+    <title>Més Dinamita</title>
+    <sub-title>Els deus del destí</sub-title>
+    <desc>Els déus de l'atzar, farts de ser uns funcionaris avorrits, decideixen prendre les seves pròpies decisions i modificar la vida del pobre Dr. Padrós (Jordi Bosch).</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
 </tv>
