@@ -3,39 +3,36 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20270101102529 +0100" channel="tv3uhd.cat" stop="20270101124037 +0100">
-    <title>Concert</title>
-    <sub-title>André Rieu: Merry Christmas</sub-title>
-    <category>ESPECIALS</category>
+  <programme start="20270101192342 +0100" channel="tv3uhd.cat" stop="20270101210000 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
-  <programme start="20270101124037 +0100" channel="tv3uhd.cat" stop="20270101135422 +0100">
-    <title>El monòleg de l'any</title>
-    <sub-title>Verificant el 2026</sub-title>
-    <desc>Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
-    <category>TALK-SHOW</category>
+  <programme start="20270101210000 +0100" channel="tv3uhd.cat" stop="20270101220403 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20270101102349 +0100" channel="tvi.cat" stop="20270101113554 +0100">
-    <title>Notícies 3CatInfo</title>
-    <desc>Sense Descripció</desc>
+  <programme start="20270101192342 +0100" channel="tvi.cat" stop="20270101210000 +0100">
+    <title>Atrapa'm si pots</title>
+    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <category>CONCURS</category>
   </programme>
-  <programme start="20270101113554 +0100" channel="tvi.cat" stop="20270101124037 +0100">
-    <title>Concert de Nadal amb l'Escolania de Montserrat - Sagrada Família</title>
-    <sub-title>Concert de Nadal amb l'Escolania de Montserrat a la Sagrada Família</sub-title>
-    <desc>Dins els actes de celebració de l'encesa de la Torre de la Mare de Déu de la Sagrada Família, TV3 emetrà el concert de Nadal de l'Escolania de Montserrat, amb l'acompanyament de l'organista Mercè Sanchis, la participació del violoncel·lista Lluís Heras i sota la direcció de Llorenç Castelló.El programa del concert consta d'una primera part que porta per títol 'L'Escolania canta a la Mare de Déu', que ofereix cant gregorià i altres mostres del 'Llibre Vermell de Montserrat' i dels mestres de l'escolania Anselm Viola (1738-1798), A?ngel Rodamilans (1874-1936) i Ireneu Segarra (1917-2005), que va ser justament director de l'Escolania de Montserrat. A més, hi ha una particular versió de l''Ave Maria' de Schubert que ha compost Bernat Vivancos (1973), que també es va formar a l'escolania i n'ha estat director.La segona part del concert, 'Nadal a l'Escolania', incorpora un motet de Fèlix Mendelssohn (1809-1847) i un altre de Narci?s Casanoves (1747-1799), també mestre de l'escolania. El concert culmina amb l'obra 'Welcome', del mateix Bernat Vivancos. Finalment, com a mostra d'agraïment i simbolitzant l'esperit nadalenc, arriba el popular tema 'Santa Nit', de F. X. Gruber (harmonitzat per Vivancos), i acaba amb el tradicional 'Virolai', amb l'acompanyament de les intervencions del públic nombrós que aplaudeix efusivament l'escolania i el seu director, Llorenç Castelló. El concert de Nadal de l'Escolania de Montserrat des de la Sagrada Família és una producció del Departament de Programes Culturals de TV3, amb la realització de Toni Juanet, la producció de Diana Domínguez Vall-lamora i la direcció d'Àlex Robles Fitó.</desc>
-    <category>ALTRES</category>
+  <programme start="20270101210000 +0100" channel="tvi.cat" stop="20270101220403 +0100">
+    <title>Telenotícies vespre</title>
+    <category>INFORMATIU DIÀRI</category>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20270101100000 +0100" channel="324.cat" stop="20270101120000 +0100">
+  <programme start="20270101183000 +0100" channel="324.cat" stop="20270101200000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20270101120000 +0100" channel="324.cat" stop="20270101143000 +0100">
+  <programme start="20270101200000 +0100" channel="324.cat" stop="20270101210000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -43,44 +40,45 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20270101103152 +0100" channel="esport3.cat" stop="20270101114028 +0100">
-    <title>El viatge de l'Unai</title>
-    <desc>'EL VIATGE DE L'UNAI' (2016), una producció d'Ohm Productions en coproducció amb Televisió de Catalunya.La història real d'un nen de deu anys, l'Unai, i la seva família en un viatge extraordinari al voltant del món. El pare, fotògraf de natura, té la missió de buscar set animals emblemàtics per fotografiar-los i mostrar la delicada situació en què es troben. Durant més d'un any, l'Unai segueix els passos del pare compartint amb la seva germana i la mare unes experiències vitals úniques, que transmeten un amor incondicional per la natura. Llops, elefants, pumes, bisons, pingüins, calaus i cocodrils són els animals protagonistes d'un viatge apassionant per tots els continents.Direcció i fotografia: Andoni CanelaGuió: Julio Mazarico, Meritxell Margarit i Unai CanelaRealització: Andoni Canela i Roger LleixàProductor: Quim FolgueraProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Joan PavonMuntatge: Roger LleixàDirector de producció: Quim FolgueraMúsica: Albert GuinovartGrafisme: Cristina ZambranoVeu en off: Unai Canela</desc>
-    <category>DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20270101192914 +0100" channel="esport3.cat" stop="20270101202330 +0100">
+    <title>Onze</title>
+    <sub-title>Un Onze de Cine</sub-title>
+    <desc>Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
+    <category>MAGAZINE</category>
   </programme>
-  <programme start="20270101114028 +0100" channel="esport3.cat" stop="20270101124604 +0100">
-    <title>Sol a Groenlàndia</title>
-    <desc>'Sol a Groenlàndia' (2025) una producció de OHM Proyectos de Implantación en coproducció amb Wanda Films i 3Cat, i la col·laboració de Rumbak. L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre filma els bous i descobreix la vida salvatge de l'Àrtic. A l'hivern, l'Unai es trasllada a l'oceà glaçat per intentar trobar l'os polar. Passa diverses setmanes tot sol en un poblat abandonat, però no aconsegueix veure'n cap. El seu pare, un experimentat fotògraf de natura, arriba per ajudar-lo. Finalment, junts, aconsegueixen observar i filmar els ossos polars. Equip:Direcció i guió: Unai Canela Realització: Unai Canela i Andoni Canela Productor: José María Morales Productor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó Vila Coordinació de continguts 3Cat: Ricard Belis Garcia Productor delegat 3Cat: Daniel Barea Delgado Director fotografia: Andoni Canela Muntatge: Unai CanelaDirector de producció: Miguel Morales Música: Kirill Valeev, Marina Iñesta, Biel Pons, Damià Lingüista: Anna Sadurní Grafisme: Adrià Rodríguez Veu en off: Unai Canela  </desc>
-    <category>DOCUMENTAL DE CREACIÓ</category>
+  <programme start="20270101202330 +0100" channel="esport3.cat" stop="20270101211818 +0100">
+    <title>Oriol Cardona</title>
+    <sub-title>Oriol Cardona, camí als Jocs</sub-title>
+    <desc>'Oriol Cardona, camí dels Jocs' retrata el somni olímpic del gran referent català de l'esquí de muntanya en el seu camí cap als Jocs d'Hivern de Milà-Cortina 2026. A través d'un equip tècnic que no s'ha reunit mai presencialment, amb Kilian Jornet, Andrés Arroyo i Víctor López, el documental s'endinsa en una preparació tan innovadora com exigent. La peça mostra també un stage clau a Noruega, on Cardona s'entrena amb Jornet i aprèn a portar el seu rendiment fins al límit. El relat s'entrellaça amb el drama esportiu d'Ana Alonso, atropellada el 2025, que protagonitza una recuperació a contrarellotge per poder competir en els Jocs. Amb opcions reals de medalla, el film és una història d'ambició, dolor i resiliència que reivindica el caràcter competitiu de l'esquí de muntanya català en l'escenari olímpic.</desc>
+    <category>DOCUMENTAL</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20270101101744 +0100" channel="sx3.cat" stop="20270101113843 +0100">
-    <title>Espies de veritat: la pel·lícula</title>
-    <sub-title>Espies de veritat: La pel·lícula</sub-title>
-    <desc>ESPIES DE VERITAT: LA PEL·LÍCULA (Totally spies: The movie)Direcció: Pascal Jardin, Lee Seok-hoonGuió: Vincent Chalvon-Demersay, Michelle Lamoreaux, Robert Lamoreaux, David MichelProducció: Marathon Media Group, Studio 37, Mikado, Groupe Un, CNCPaís: França / Corea del SudAny: 2009Durada: 83 minutsMúsica: Maxime Barzel, Paul-Étienne CôtéGènere: AnimacióLa WOOHP ha fitxat tres adolescents de Beverly Hills per fer d'agents secrets: l'Alex, la Clover i la Sam... Ja les coneixes! Després d'un entrenament que els farà trencar més d'una ungla i deixar anar més d'un crit al cel, arriba la primera missió de les Espies de Veritat: localitzar en Peppy Wolfman, tot un mestre amb les mascotes. Aviat descobriran que ell i uns quants companys de classe més han estat víctimes d'una abducció després de ser 'fabulitzats'. En Fabu té uns plans molt sinistres per Beverly Hills... i pel planeta sencer! El món pot acabar sent una mica massa 'fabulós'... Si les nostres heroïnes no ho impedeixen, esclar!</desc>
+  <programme start="20270101185805 +0100" channel="sx3.cat" stop="20270101203628 +0100">
+    <title>Les aventures de Tintín: El secret de l'Unicorn</title>
+    <desc>El curiós i insaciable jove periodista Tintín i el seu lleial gos Milú descobreixen que la maqueta d'un vaixell conté un gran secret. Arrossegat per un misteri centenari, en Tintín es troba en el punt de mira d'Ivan Ivanovitch Sakharine, un diabòlic malvat que es pensa que en Tintín ha robat un valuós tresor vinculat a un cruel pirata anomenat Rackham el Roig. Amb l'ajuda del seu gos Milú, el mordaç i rondinaire capità Haddock i els maldestres detectius Hernández i Fernández, en Tintín viatjarà per mig món, sempre més astut i a un pas per davant dels seus enemics, en una persecució per trobar el lloc on finalment descansa l'Unicorn, un vaixell enfonsat que pot contenir la clau d'una abundosa fortuna... i d'una antiga maledicció.</desc>
     <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20270101113843 +0100" channel="sx3.cat" stop="20270101114631 +0100">
-    <title>Betapodcast</title>
-    <sub-title>Les tradicions més curioses de Cap d'Any</sub-title>
-    <desc>Sabies que no a tot arreu mengen 12 grans de raïm per celebrar Cap d'Any? Avui descobrim les tradicions de Cap d'Any més curioses de tot el món.</desc>
-    <category>ALTRES</category>
+  <programme start="20270101203628 +0100" channel="sx3.cat" stop="20270101210000 +0100">
+    <title>Henry Danger</title>
+    <sub-title>Lletrejar no és fàcil</sub-title>
+    <desc>El Capità Man accepta el repte del doctor Minyak en un concurs de lletrejar, tot i que la seva poca traça amb les paraules l'obliga a buscar una manera ben peculiar de competir.</desc>
+    <category>SÈRIE DRAMÀTICA</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20270101112725 +0100" channel="c33.cat" stop="20270101121849 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 1</sub-title>
-    <desc>Aquesta setmana parlem de la xineta, de la radiografia, del tallagespa i del pinzell. És impossible dir-vos quin és el millor, de manera que haureu de veure tots els episodis i decidir segons el vostre criteri. També parlem amb un músic i poeta com és en Guillem Ramisa, una sardanista com és la Nàdia Cordó, un actor com és l'Ernest Villegas, i un esquilador d'ovelles com és l'Andreu Castellà. Com? Que un esquilador d'ovelles entre tant d'artista no us esperàveu? I qui us ha dit que esquilar una ovella no és un art, eh! </desc>
-    <category>ALTRES</category>
+  <programme start="20270101183600 +0100" channel="c33.cat" stop="20270101194037 +0100">
+    <title>Còmics</title>
+    <sub-title>La Trinca</sub-title>
+    <desc>Alegres, desenfadats, lluny de la circumspecció i la seriositat de la Nova Cançó, el trio de Canet de Mar va posar lletra i música a històries, tradicions i bromes molt arrelades a Catalunya. Irònics i crítics però sobretot festius, van evolucionar de la cançó fins als espectacles teatrals i programes d'entreteniment a la televisió, sempre amb un mateix estil i un mateix objectiu: la pura conya marinera</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
-  <programme start="20270101121849 +0100" channel="c33.cat" stop="20270101130858 +0100">
-    <title>La Renaixença</title>
-    <sub-title>Millors moments - setmana 3</sub-title>
-    <desc>Els objectes destacats de la setmana han sigut: la calculadora, la barbacoa, el con i la làpida, dos objectes útils per començar la setmana i, per acabar-la, dos de més justets. També ens ha visitat el cuiner i veí nostre Nandu Jubany, en Daniel Martin, investigador encarregat de bategar noves espècies de cucs, l'Arturo Gaya, membre del mític conjunt Quico el Célio, el Noi i el Mut de Ferreries, i la Bruna Girvent, investigadora en IA, com podeu veure, són programes de nivell!</desc>
-    <category>ALTRES</category>
+  <programme start="20270101194037 +0100" channel="c33.cat" stop="20270101205304 +0100">
+    <title>Còmics</title>
+    <sub-title>Capri</sub-title>
+    <desc>Sens dubte, el primer gran monologuista de Catalunya, a partir del seva encarnació del prototip de 'català emprenyat'. Una personalitat complexa, turmentada i amb un humor àcid, lúcid, irresistiblement divertit i d'actualitat permanent. Revivim els seus millors moments i recreem a l'escenari una seqüència del 'Doctor Caparrós', la sèrie televisiva que protagonitzava, amb uns 'actors' molt especials</desc>
+    <category>GAGS. HUMOR</category>
   </programme>
 </tv>
