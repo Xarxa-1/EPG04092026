@@ -3,36 +3,39 @@
   <channel id="tv3uhd.cat">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20270101192342 +0100" channel="tv3uhd.cat" stop="20270101210000 +0100">
-    <title>Atrapa'm si pots</title>
-    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <category>CONCURS</category>
+  <programme start="20270101231954 +0100" channel="tv3uhd.cat" stop="20270102010431 +0100">
+    <title>Teatre</title>
+    <sub-title>- El favor</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20270101210000 +0100" channel="tv3uhd.cat" stop="20270101220403 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20270102010431 +0100" channel="tv3uhd.cat" stop="20270102015529 +0100">
+    <title>La Renaixença</title>
+    <sub-title>Millors moments - setmana 10</sub-title>
+    <desc>Aquesta setmana parlem de la placa solar, del cub de Rubik, del got de plàstic reutilitzable i de la pipa de fumar. Amb aquestes quatre coses hi ha qui en té prou per passar set o deu anys. De fet, fins i tot sense placa anirien tirant. De convidats tenim a en Francesc Mauri, en Marc Casabosch, en Jonathan Nuevo i Al·lèrgiques al pol·len. Amb aquesta colla pla que ens agradaria passar set o deu anys. Que macos tots plegats.</desc>
+    <category>ALTRES</category>
   </programme>
   <channel id="tvi.cat">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20270101192342 +0100" channel="tvi.cat" stop="20270101210000 +0100">
-    <title>Atrapa'm si pots</title>
-    <desc>'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <category>CONCURS</category>
+  <programme start="20270101231953 +0100" channel="tvi.cat" stop="20270102010430 +0100">
+    <title>Teatre</title>
+    <sub-title>- El favor</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
-  <programme start="20270101210000 +0100" channel="tvi.cat" stop="20270101220403 +0100">
-    <title>Telenotícies vespre</title>
-    <category>INFORMATIU DIÀRI</category>
+  <programme start="20270102010430 +0100" channel="tvi.cat" stop="20270102015529 +0100">
+    <title>La Renaixença</title>
+    <sub-title>- Millors moments - setmana 10</sub-title>
+    <desc>Sense Descripció</desc>
   </programme>
   <channel id="324.cat">
     <display-name>324</display-name>
   </channel>
-  <programme start="20270101183000 +0100" channel="324.cat" stop="20270101200000 +0100">
+  <programme start="20270102010000 +0100" channel="324.cat" stop="20270102060000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
   </programme>
-  <programme start="20270101200000 +0100" channel="324.cat" stop="20270101210000 +0100">
+  <programme start="20270102060000 +0100" channel="324.cat" stop="20270102070000 +0100">
     <title>Notícies 3CatInfo</title>
     <desc>Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <category>INFORMATIU DIÀRI</category>
@@ -40,45 +43,46 @@
   <channel id="esport3.cat">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20270101192914 +0100" channel="esport3.cat" stop="20270101202330 +0100">
-    <title>Onze</title>
-    <sub-title>Un Onze de Cine</sub-title>
-    <desc>Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
-    <category>MAGAZINE</category>
+  <programme start="20270102001040 +0100" channel="esport3.cat" stop="20270102031122 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc>Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
-  <programme start="20270101202330 +0100" channel="esport3.cat" stop="20270101211818 +0100">
-    <title>Oriol Cardona</title>
-    <sub-title>Oriol Cardona, camí als Jocs</sub-title>
-    <desc>'Oriol Cardona, camí dels Jocs' retrata el somni olímpic del gran referent català de l'esquí de muntanya en el seu camí cap als Jocs d'Hivern de Milà-Cortina 2026. A través d'un equip tècnic que no s'ha reunit mai presencialment, amb Kilian Jornet, Andrés Arroyo i Víctor López, el documental s'endinsa en una preparació tan innovadora com exigent. La peça mostra també un stage clau a Noruega, on Cardona s'entrena amb Jornet i aprèn a portar el seu rendiment fins al límit. El relat s'entrellaça amb el drama esportiu d'Ana Alonso, atropellada el 2025, que protagonitza una recuperació a contrarellotge per poder competir en els Jocs. Amb opcions reals de medalla, el film és una història d'ambició, dolor i resiliència que reivindica el caràcter competitiu de l'esquí de muntanya català en l'escenari olímpic.</desc>
-    <category>DOCUMENTAL</category>
+  <programme start="20270102031122 +0100" channel="esport3.cat" stop="20270102045922 +0100">
+    <title>Pàdel</title>
+    <sub-title>Pàdel Premier Sant Jordi / Final femenina</sub-title>
+    <desc>Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. </desc>
+    <category>RETRANSMISSIONS ESPORTS</category>
   </programme>
   <channel id="sx3.cat">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20270101185805 +0100" channel="sx3.cat" stop="20270101203628 +0100">
-    <title>Les aventures de Tintín: El secret de l'Unicorn</title>
-    <desc>El curiós i insaciable jove periodista Tintín i el seu lleial gos Milú descobreixen que la maqueta d'un vaixell conté un gran secret. Arrossegat per un misteri centenari, en Tintín es troba en el punt de mira d'Ivan Ivanovitch Sakharine, un diabòlic malvat que es pensa que en Tintín ha robat un valuós tresor vinculat a un cruel pirata anomenat Rackham el Roig. Amb l'ajuda del seu gos Milú, el mordaç i rondinaire capità Haddock i els maldestres detectius Hernández i Fernández, en Tintín viatjarà per mig món, sempre més astut i a un pas per davant dels seus enemics, en una persecució per trobar el lloc on finalment descansa l'Unicorn, un vaixell enfonsat que pot contenir la clau d'una abundosa fortuna... i d'una antiga maledicció.</desc>
-    <category>PEL·LÍCULA DIBUIXOS ANIMATS</category>
+  <programme start="20270102005905 +0100" channel="sx3.cat" stop="20270102011728 +0100">
+    <title>Viatges Pokémon</title>
+    <sub-title>El valor: una part estratègica del combat!</sub-title>
+    <desc>Continua el combat de semifinals del Torneig dels Vuit Mestres entre l'Ash i la Cíntia. A l'Ash li queden tres Pokémon i a la Cíntia, quatre. La Cíntia, després de canviar de Pokémon uns quants cos per agafar avantatge, fa sortir el Garchomp, i l'Ash fa sortir el Dracovish. Ben aviat, la Cíntia treu el Roserade, que cau derrotat davant del Dracovish. Però resulta que el Dracovish ha acabat enverinat i, tot i això, no es vol retirar. Com evolucionarà el combat?</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
-  <programme start="20270101203628 +0100" channel="sx3.cat" stop="20270101210000 +0100">
-    <title>Henry Danger</title>
-    <sub-title>Lletrejar no és fàcil</sub-title>
-    <desc>El Capità Man accepta el repte del doctor Minyak en un concurs de lletrejar, tot i que la seva poca traça amb les paraules l'obliga a buscar una manera ben peculiar de competir.</desc>
-    <category>SÈRIE DRAMÀTICA</category>
+  <programme start="20270102011728 +0100" channel="sx3.cat" stop="20270102013617 +0100">
+    <title>Viatges Pokémon</title>
+    <sub-title>Treballant i avançant!</sub-title>
+    <desc>Continua el segon combat de les semifinals del Torneig dels Vuit Mestres, que enfronta l'Ash contra la Cíntia, la Campiona de Sinnoh. El combat complet de sis contra sis prometia molta emoció i així ha sigut. Amb cinc dels Pokémons de l'Ash eliminats, ara li toca al Lucario. Primer contra el Togekiss Dinamax de la Cíntia, i com que el guanya, ara a la Cíntia només li queda el Garchomp. Només queda un duel per decidir qui serà el segon finalista del torneig.</desc>
+    <category>SÈRIE DIBUIXOS ANIMATS</category>
   </programme>
   <channel id="c33.cat">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20270101183600 +0100" channel="c33.cat" stop="20270101194037 +0100">
-    <title>Còmics</title>
-    <sub-title>La Trinca</sub-title>
-    <desc>Alegres, desenfadats, lluny de la circumspecció i la seriositat de la Nova Cançó, el trio de Canet de Mar va posar lletra i música a històries, tradicions i bromes molt arrelades a Catalunya. Irònics i crítics però sobretot festius, van evolucionar de la cançó fins als espectacles teatrals i programes d'entreteniment a la televisió, sempre amb un mateix estil i un mateix objectiu: la pura conya marinera</desc>
-    <category>GAGS. HUMOR</category>
+  <programme start="20270102010037 +0100" channel="c33.cat" stop="20270102012518 +0100">
+    <title>Els dies clau</title>
+    <sub-title>1 de gener del 2002: l'entrada en vigor de l'euro</sub-title>
+    <desc>Miquel Ramon, Albert Closas o Miren Etxezarrreta són alguns dels protagonistes d'aquest capítol. Periodistes i economistes ens ajuden a recordar com es va dur a terme la unitat monetària d'Europa just en un moment històric en què se'n qüestiona la unitat.</desc>
+    <category>DOCUMENTAL DE DIVULGACIÓ</category>
   </programme>
-  <programme start="20270101194037 +0100" channel="c33.cat" stop="20270101205304 +0100">
-    <title>Còmics</title>
-    <sub-title>Capri</sub-title>
-    <desc>Sens dubte, el primer gran monologuista de Catalunya, a partir del seva encarnació del prototip de 'català emprenyat'. Una personalitat complexa, turmentada i amb un humor àcid, lúcid, irresistiblement divertit i d'actualitat permanent. Revivim els seus millors moments i recreem a l'escenari una seqüència del 'Doctor Caparrós', la sèrie televisiva que protagonitzava, amb uns 'actors' molt especials</desc>
-    <category>GAGS. HUMOR</category>
+  <programme start="20270102012518 +0100" channel="c33.cat" stop="20270102032619 +0100">
+    <title>Pel·lícula</title>
+    <sub-title>Segrestat</sub-title>
+    <desc>SEGRESTAT 'Rapito'Direcció: Marco BellocchioGuió: Marco Bellocchio, Susanna Nicchiarelli, Edoardo Albinati, Daniela CeselliProducció: Kavac Film, IBC Movie, Ad Vitam Production, Match Factory Productions, RaiAny: 2023Durada: 134País: ItàliaMúsica: Fabio Massimo CapogrossoFotografia: Francesco Di GiacomoIntèrprets: Filippo Timi, Fabrizio Gifuni, Barbara Ronchi, Paolo Pierobon, Fausto Russo Alesi, Enea Sala, Leonardo Maltese, Andrea Gherpelli, Samuele Teneggi, Corrado Invernizzi, Aurora Camatti, Paolo Calabresi, Bruno Cariello, Renato Sarti, Fabrizio Contri, Federica FracassiUn film de Marco Bellocchio, lliurement inspirat en l'assaig històric 'Il caso Mortara' (1996), del periodista i escriptor Daniele Scalise, que reconstrueix la història real d'Edgardo Mortara, un infant de sis anys que l'any 1858 va ser arrabassat als seus pares, Salomone Mortara i Marianna Padovani, membres de la comunitat jueva de Bolonya, pertanyent aleshores a l'Estat Pontifici.L'ordre provenia del papa Pius IX, a través del tribunal del Sant Ofici, sota el pretext que a l'edat de sis mesos, pretesament en perill de mort, havia estat batejat en secret per una mainadera catòlica.Edgardo va ser internat en un col·legi de catecúmens i van posar a la família la condició de convertir-se al cristianisme si volien que l'infant pogués tornar a casa.</desc>
+    <category>PEL·LÍCULA / TELEFILM</category>
   </programme>
 </tv>
